@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762031
+  date: 2026-01-30T08:33:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:51.908+00:00
+createdBy: editor
+enabled: true
+name: acacia_fence_side.png
+path: textures/block/schematic/acacia_fence_side.png
+publicData:
+  category: textures
+  description: "A reddish-brown wooden texture depicts a central vertical post with\
+    \ two horizontal rails extending from its side, representing a segment of an acacia\
+    \ fence."
+  extension: .png
+  mimeType: image/png
+size: 257
+storageId: 71890c85-bb75-401c-87e6-f4e0ea9a32fb
+worldId: '@shared:m'

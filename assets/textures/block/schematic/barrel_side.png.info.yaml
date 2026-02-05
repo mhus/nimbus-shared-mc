@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.443+00:00
+createdBy: editor
+enabled: true
+name: barrel_side.png
+path: textures/block/schematic/barrel_side.png
+publicData:
+  category: textures
+  description: "This game asset presents a repeating texture of reddish-brown wooden\
+    \ planks, subtly shaded to suggest curvature, horizontally bound by dark grey\
+    \ metal bands, designed to represent the side of a barrel."
+  extension: .png
+  mimeType: image/png
+size: 289
+storageId: 7fe96f72-e81d-40de-b7ae-7241f649dbb3
+worldId: '@shared:m'

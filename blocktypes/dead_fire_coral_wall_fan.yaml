@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821421
+  date: 2026-01-31T01:03:41.000+00:00
+_schema: 1.0.0
+blockId: dead_fire_coral_wall_fan
+createdAt: 2026-01-31T01:03:41.995+00:00
+enabled: true
+publicData:
+  _id: dead_fire_coral_wall_fan
+  description: Minecraft Dead Fire Coral Wall Fan
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/dead_fire_coral_wall_fan.png
+            transparent: false
+  title: Dead Fire Coral Wall Fan
+  type: PLANT
+updatedAt: 2026-01-31T01:03:41.995+00:00
+worldId: '@shared:m'

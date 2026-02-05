@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819520
+  date: 2026-01-31T00:32:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:32:00.393+00:00
+createdBy: AI-Generator
+enabled: true
+name: warped_fence.png
+path: textures/blocks/warped_fence.png
+publicData:
+  author: DALL-E
+  description: "This abstract game asset features a soft, blurred orange-yellow background\
+    \ with lighter, glowing vertical and horizontal streaks forming a subtle grid,\
+    \ suggesting a stylized or ethereal barrier texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Warped Fence block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 804
+storageId: fdf7bcc3-6c86-4bf0-ae08-95ed590bebab
+worldId: '@shared:m'

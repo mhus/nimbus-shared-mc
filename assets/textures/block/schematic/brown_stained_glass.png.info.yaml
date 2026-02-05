@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.190+00:00
+createdBy: editor
+enabled: true
+name: brown_stained_glass.png
+path: textures/block/schematic/brown_stained_glass.png
+publicData:
+  category: textures
+  description: "This pixel art tile features a dark grey frame with light corner details\
+    \ surrounding a central, irregular reddish-brown shape, representing a block of\
+    \ brown stained glass."
+  extension: .png
+  mimeType: image/png
+size: 273
+storageId: b3ac6719-e5f1-4c37-9a90-7251b2c3e54b
+worldId: '@shared:m'

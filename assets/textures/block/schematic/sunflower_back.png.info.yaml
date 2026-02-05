@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.226+00:00
+createdBy: editor
+enabled: true
+name: sunflower_back.png
+path: textures/block/schematic/sunflower_back.png
+publicData:
+  category: textures
+  description: "A pixel art icon depicts a stylized sunflower from the back, featuring\
+    \ a dark green center surrounded by bright yellow, jagged petals radiating outwards\
+    \ against a muted green background."
+  extension: .png
+  mimeType: image/png
+size: 384
+storageId: acb5fe88-9eee-4cb9-8575-8739fb9676c3
+worldId: '@shared:m'

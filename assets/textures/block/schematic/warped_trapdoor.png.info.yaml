@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.125+00:00
+createdBy: editor
+enabled: true
+name: warped_trapdoor.png
+path: textures/block/schematic/warped_trapdoor.png
+publicData:
+  category: textures
+  description: "This blurry, pixelated game asset depicts a warped trapdoor, rendered\
+    \ in shades of muted purple with subtle darker vertical and horizontal lines suggesting\
+    \ an aged or otherworldly texture."
+  extension: .png
+  mimeType: image/png
+size: 249
+storageId: 3ea69166-3a30-430e-8b0f-eadfdc71bc19
+worldId: '@shared:m'

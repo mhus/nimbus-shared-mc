@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802821
+  date: 2026-01-30T19:53:41.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:41.237+00:00
+createdBy: editor
+enabled: true
+name: black_bed-6.png
+path: textures/old1/black_bed-6.png
+publicData:
+  author: DALL-E
+  description: "This game asset features a blurry, dark blue-grey rectangular form\
+    \ with subtle lighter highlights on its upper and lower edges, abstractly representing\
+    \ a pixelated black bed."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Black Bed texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 552
+storageId: 5f5e53d8-098b-400f-900c-3d88891fee83
+worldId: '@shared:m'

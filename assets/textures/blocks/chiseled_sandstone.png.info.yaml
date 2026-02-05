@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807808
+  date: 2026-01-30T21:16:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:16:48.903+00:00
+createdBy: AI-Generator
+enabled: true
+name: chiseled_sandstone.png
+path: textures/blocks/chiseled_sandstone.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurry, reddish-brown chiseled sandstone texture,\
+    \ featuring a subtle grid of lighter square patterns, likely intended for a decorative\
+    \ building block or surface in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chiseled Sandstone block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 744
+storageId: 111e6372-3702-4f54-b9f9-4eaf75c6e1d9
+worldId: '@shared:m'

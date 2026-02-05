@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807639
+  date: 2026-01-30T21:13:59.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:13:59.330+00:00
+createdBy: AI-Generator
+enabled: true
+name: chipped_anvil.png
+path: textures/blocks/chipped_anvil.png
+publicData:
+  author: DALL-E
+  description: "This image displays a highly blurred, abstract pattern featuring soft\
+    \ transitions between light red and pale yellow hues, making any specific game\
+    \ asset or object indistinguishable."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chipped Anvil block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 795
+storageId: 8ff24e3d-c0a5-48a9-9e2a-395ee83c9993
+worldId: '@shared:m'

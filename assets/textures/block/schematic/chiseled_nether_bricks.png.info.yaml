@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.196+00:00
+createdBy: editor
+enabled: true
+name: chiseled_nether_bricks.png
+path: textures/block/schematic/chiseled_nether_bricks.png
+publicData:
+  category: textures
+  description: "This dark reddish-brown block features a subtle, lighter-toned carved\
+    \ design resembling a stylized skull or face, indicating a decorative chiseled\
+    \ nether brick from a block-based game."
+  extension: .png
+  mimeType: image/png
+size: 274
+storageId: 7022471e-63b7-4633-a439-b4ff1766d178
+worldId: '@shared:m'

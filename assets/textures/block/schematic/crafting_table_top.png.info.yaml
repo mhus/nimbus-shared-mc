@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.507+00:00
+createdBy: editor
+enabled: true
+name: crafting_table_top.png
+path: textures/block/schematic/crafting_table_top.png
+publicData:
+  category: textures
+  description: "A pixelated brown square features a darker brown 3x3 grid at its center,\
+    \ depicting the top surface of a crafting table for in-game item creation."
+  extension: .png
+  mimeType: image/png
+size: 284
+storageId: 825a9caf-b0f9-4b53-8e8a-50b41549555c
+worldId: '@shared:m'

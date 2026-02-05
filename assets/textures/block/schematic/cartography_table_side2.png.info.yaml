@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.548+00:00
+createdBy: editor
+enabled: true
+name: cartography_table_side2.png
+path: textures/block/schematic/cartography_table_side2.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a side view of a cartography table, featuring\
+    \ warm brown wood, a light-colored drawer or stack of papers with three subtle\
+    \ yellow details, and a glimpse of a map with blue water and green land in the\
+    \ upper right corner."
+  extension: .png
+  mimeType: image/png
+size: 332
+storageId: 74796b57-2b04-4b89-ab39-dfaf72e4ccd4
+worldId: '@shared:m'

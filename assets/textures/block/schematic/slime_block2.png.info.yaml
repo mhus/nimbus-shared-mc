@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.209+00:00
+createdBy: editor
+enabled: true
+name: slime_block2.png
+path: textures/block/schematic/slime_block2.png
+publicData:
+  category: textures
+  description: "This pixel art game asset depicts a square block predominantly in\
+    \ shades of blue and teal, featuring a prominent, lighter blue spiral pattern\
+    \ in the center, suggesting a mystical, elemental, or possibly a cool-"
+  extension: .png
+  mimeType: image/png
+size: 292
+storageId: 5355cc33-9a3c-4041-b552-22ceabef7634
+worldId: '@shared:m'

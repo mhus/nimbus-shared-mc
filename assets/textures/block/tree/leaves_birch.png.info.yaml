@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029731
+  date: 2026-01-21T21:08:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:08:51.778+00:00
+createdBy: editor
+enabled: true
+name: leaves_birch.png
+path: textures/block/tree/leaves_birch.png
+publicData:
+  category: textures
+  color: "#79293d"
+  description: "The image shows a blurred, abstract texture of overlapping shapes\
+    \ in varying shades of red and pink. It appears to be a stylized representation\
+    \ of leaves."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 375
+storageId: ce8c7c60-b6f3-48b9-a829-021d938fe37e
+worldId: '@shared:m'

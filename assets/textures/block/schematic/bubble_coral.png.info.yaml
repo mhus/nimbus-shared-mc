@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.272+00:00
+createdBy: editor
+enabled: true
+name: bubble_coral.png
+path: textures/block/schematic/bubble_coral.png
+publicData:
+  category: textures
+  description: "This asset depicts a blurred, vibrant purple cluster of rounded, polygonal\
+    \ shapes, representing a stylized bubble coral likely for an underwater game environment."
+  extension: .png
+  mimeType: image/png
+size: 270
+storageId: 2b942666-c271-4420-8bf9-ef41878f8a6b
+worldId: '@shared:m'

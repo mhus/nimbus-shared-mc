@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769821030
+  date: 2026-01-31T00:57:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:57:10.787+00:00
+createdBy: AI-Generator
+enabled: true
+name: yellow_candle_cake.png
+path: textures/blocks/yellow_candle_cake.png
+publicData:
+  author: DALL-E
+  description: "A small, rectangular, golden-yellow game asset displays a uniform\
+    \ grid of darker yellow square-like shapes on a lighter yellow background, suggesting\
+    \ a textured or patterned surface possibly representing a detail from a cake or\
+    \ candle."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Yellow Candle Cake block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 782
+storageId: 6bd05ba3-60ac-4aaa-8155-d8c170df7bee
+worldId: '@shared:m'

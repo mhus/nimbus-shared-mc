@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804698
+  date: 2026-01-30T20:24:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:24:58.678+00:00
+createdBy: AI-Generator
+enabled: true
+name: attached_pumpkin_stem.png
+path: textures/blocks/attached_pumpkin_stem.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry image depicts a small, dark green,\
+    \ cross-like pumpkin stem centered on a lighter orange patch, set against a vibrant\
+    \ orange background, representing the top of a pumpkin."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Attached Pumpkin Stem block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 824
+storageId: 5e55be07-fe64-4024-8a5e-1998bd971d51
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.762+00:00
+createdBy: editor
+enabled: true
+name: gray_glazed_terracotta.png
+path: textures/block/schematic/gray_glazed_terracotta.png
+publicData:
+  category: textures
+  description: "A dark gray, pixelated game asset features subtle lighter gray diagonal\
+    \ lines forming a repeating chevron-like pattern, representing a glazed terracotta\
+    \ block or decorative tile."
+  extension: .png
+  mimeType: image/png
+size: 271
+storageId: ecf3d7a6-6485-4107-a772-7a0806d4cd1c
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.177+00:00
+createdBy: editor
+enabled: true
+name: structure_block_save.png
+path: textures/block/schematic/structure_block_save.png
+publicData:
+  category: textures
+  description: "A pixelated icon depicts a glowing light purple diamond shape centered\
+    \ within a darker square outline, all set against a subtle dark grey background,\
+    \ representing a save function for a structure block."
+  extension: .png
+  mimeType: image/png
+size: 193
+storageId: a954da1e-1827-46c1-ab04-53ca047cedf0
+worldId: '@shared:m'

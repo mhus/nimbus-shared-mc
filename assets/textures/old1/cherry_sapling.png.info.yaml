@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802935
+  date: 2026-01-30T19:55:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:35.707+00:00
+createdBy: editor
+enabled: true
+name: cherry_sapling.png
+path: textures/old1/cherry_sapling.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a cherry sapling with a small brown\
+    \ trunk, green foliage, and tiny red cherry blossoms or fruit, representing a\
+    \ young cherry tree."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Sapling texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 963
+storageId: 4dc36f8a-2075-426a-8d22-72e4ad538e1e
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805478
+  date: 2026-01-30T20:37:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:37:58.460+00:00
+createdBy: AI-Generator
+enabled: true
+name: birch_planks.png
+path: textures/blocks/birch_planks.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating grid pattern of light tan and warm\
+    \ brown rectangular planks, textured to represent birch wood, suitable for a game's\
+    \ building material or flooring."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Birch Planks block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 941
+storageId: 9e4a4455-f727-4572-8a83-28468a6ccf93
+worldId: '@shared:m'

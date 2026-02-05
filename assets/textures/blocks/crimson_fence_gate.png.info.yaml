@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808776
+  date: 2026-01-30T21:32:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:32:56.849+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_fence_gate.png
+path: textures/blocks/crimson_fence_gate.png
+publicData:
+  author: DALL-E
+  description: "A pixelated game asset for a crimson fence gate showcases a pattern\
+    \ of alternating horizontal bright red and white stripes, with each red stripe\
+    \ adorned by a row of small, luminous white circular elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Fence Gate block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 868
+storageId: 61fc924c-6c2d-411a-b5f0-5d80c0c84059
+worldId: '@shared:m'

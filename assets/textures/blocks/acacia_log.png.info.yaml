@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804317
+  date: 2026-01-30T20:18:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:18:37.560+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_log.png
+path: textures/blocks/acacia_log.png
+publicData:
+  author: DALL-E
+  description: "This reddish-brown, subtly textured image features a repeating, somewhat\
+    \ blurry grid pattern with slight variations in light and shadow, likely representing\
+    \ a low-resolution surface for an acacia log."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Log block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 881
+storageId: 7ce53030-282e-4837-8835-766ea05d6b06
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817482
+  date: 2026-01-30T23:58:02.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:58:02.104+00:00
+createdBy: AI-Generator
+enabled: true
+name: skeleton_wall_skull.png
+path: textures/blocks/skeleton_wall_skull.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents an extremely pixelated and blurry monochromatic\
+    \ grid pattern composed of light and dark grey squares, rendering any specific\
+    \ object or intended game element indistinguishable."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Skeleton Wall Skull block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 815
+storageId: 8b77c1b1-f20b-462c-91b3-398d2203de45
+worldId: '@shared:m'

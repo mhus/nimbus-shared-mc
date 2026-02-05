@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820351
+  date: 2026-01-31T00:45:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:45:51.470+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_copper_bulb.png
+path: textures/blocks/weathered_copper_bulb.png
+publicData:
+  author: DALL-E
+  description: "This blurry, reddish-brown texture with a subtle repeating pattern\
+    \ represents the aged and oxidized surface of a weathered copper bulb, likely\
+    \ for a decorative lighting fixture or environmental detail."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Copper Bulb block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 905
+storageId: e3bc69a2-9468-4473-81ef-634922352841
+worldId: '@shared:m'

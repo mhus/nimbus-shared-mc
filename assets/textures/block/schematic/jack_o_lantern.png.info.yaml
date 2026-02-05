@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.385+00:00
+createdBy: editor
+enabled: true
+name: jack_o_lantern.png
+path: textures/block/schematic/jack_o_lantern.png
+publicData:
+  category: textures
+  description: "A pixelated game asset depicts an orange-brown jack-o'-lantern with\
+    \ glowing yellow-orange triangular eyes and a jagged, grinning mouth carved into\
+    \ its face, suitable for a Halloween-themed environment."
+  extension: .png
+  mimeType: image/png
+size: 346
+storageId: 505ead23-4d51-47d2-ac0b-167abafa4d4f
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.795+00:00
+createdBy: editor
+enabled: true
+name: crimson_stem.png
+path: textures/block/schematic/crimson_stem.png
+publicData:
+  category: textures
+  description: "This pixelated and blurry game asset features a textured pattern of\
+    \ dark brown and muted grey blocks, representing a highly stylized crimson stem."
+  extension: .png
+  mimeType: image/png
+size: 263
+storageId: 65b88d6a-cbbd-40ad-a6c7-186ceb72fff9
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813926
+  date: 2026-01-30T22:58:46.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:58:46.711+00:00
+createdBy: AI-Generator
+enabled: true
+name: oxidized_copper_chain.png
+path: textures/blocks/oxidized_copper_chain.png
+publicData:
+  author: DALL-E
+  description: "This blurred, reddish-brown texture presents an oxidized copper chain,\
+    \ featuring a repeating pattern of indistinct, interconnected oval shapes ideal\
+    \ for a game's environmental detail or crafting resource."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oxidized Copper Chain block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 646
+storageId: 35134d13-54fa-4755-a6f7-f2644c2e1237
+worldId: '@shared:m'

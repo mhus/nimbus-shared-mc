@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813053
+  date: 2026-01-30T22:44:13.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:44:13.744+00:00
+createdBy: AI-Generator
+enabled: true
+name: mangrove_planks.png
+path: textures/blocks/mangrove_planks.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a rustic texture of mangrove planks, featuring\
+    \ muted earthy brown and subtle greenish hues with horizontal lines indicating\
+    \ individual wooden boards, suitable for building or flooring."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Mangrove Planks block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 900
+storageId: b5b9e636-fc94-4019-8341-5d6fb1ac5e5b
+worldId: '@shared:m'

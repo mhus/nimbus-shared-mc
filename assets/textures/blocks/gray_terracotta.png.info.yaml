@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811747
+  date: 2026-01-30T22:22:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:22:27.293+00:00
+createdBy: AI-Generator
+enabled: true
+name: gray_terracotta.png
+path: textures/blocks/gray_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This seamless, tileable game asset features a repeating pattern of\
+    \ light brown and beige squares, each with a subtle gradient suggesting a raised\
+    \ or indented surface, suitable for texturing blocks, walls, or floors."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gray Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 457
+storageId: d12cabf3-56c0-499b-814c-bdc08a026731
+worldId: '@shared:m'

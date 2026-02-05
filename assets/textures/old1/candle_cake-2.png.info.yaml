@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802900
+  date: 2026-01-30T19:55:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:00.022+00:00
+createdBy: editor
+enabled: true
+name: candle_cake-2.png
+path: textures/old1/candle_cake-2.png
+publicData:
+  author: DALL-E
+  description: "This pixelated icon depicts a glowing, round, cream-colored object\
+    \ with a reddish base, topped by a small yellow flame, all framed within a radiant\
+    \ light blue diamond, likely representing a special candle or celebratory item."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Candle Cake texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 924
+storageId: cb39f5fa-7de1-4077-8f67-7f40e5cdbb02
+worldId: '@shared:m'

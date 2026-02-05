@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805880
+  date: 2026-01-30T20:44:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:44:40.876+00:00
+createdBy: AI-Generator
+enabled: true
+name: black_terracotta.png
+path: textures/blocks/black_terracotta.png
+publicData:
+  author: DALL-E
+  description: "The game asset displays a repeating, blurred grid pattern of warm,\
+    \ reddish-brown highlights against a deep, dark brown background, creating a soft,\
+    \ textured surface suitable for a decorative block or tile,"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Black Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 767
+storageId: 0f77952b-29fa-43af-a814-ba24a9da9739
+worldId: '@shared:m'

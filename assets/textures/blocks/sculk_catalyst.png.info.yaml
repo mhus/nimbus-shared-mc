@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817275
+  date: 2026-01-30T23:54:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:54:35.885+00:00
+createdBy: AI-Generator
+enabled: true
+name: sculk_catalyst.png
+path: textures/blocks/sculk_catalyst.png
+publicData:
+  author: DALL-E
+  description: "The image displays a highly pixelated and blurry reddish-brown texture,\
+    \ featuring subtle variations in tone and brightness arranged in a faint grid-like\
+    \ pattern, representing a Sculk Catalyst game block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Sculk Catalyst block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 849
+storageId: 5bc838d7-b04b-4861-8ae1-c1021bca0b71
+worldId: '@shared:m'

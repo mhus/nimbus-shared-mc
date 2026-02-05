@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.616+00:00
+createdBy: editor
+enabled: true
+name: yellow_concrete_powder.png
+path: textures/block/schematic/yellow_concrete_powder.png
+publicData:
+  category: textures
+  description: "This game asset displays a dusty yellow-gold texture, characterized\
+    \ by soft, irregular, slightly darker golden splotches, intended to represent\
+    \ a block of yellow concrete powder."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: 05b98012-af1b-4563-92f6-1529c6a5b376
+worldId: '@shared:m'

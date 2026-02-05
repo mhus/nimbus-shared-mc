@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.009+00:00
+createdBy: editor
+enabled: true
+name: prismarine_bricks.png
+path: textures/block/schematic/prismarine_bricks.png
+publicData:
+  category: textures
+  description: "This pixelated game asset displays a texture of rectangular bricks\
+    \ in varying shades of muted teal, aquamarine, and greyish-purple, representing\
+    \ prismarine bricks used for construction."
+  extension: .png
+  mimeType: image/png
+size: 315
+storageId: b1904f12-6b50-4486-83d8-c8b5448160ec
+worldId: '@shared:m'

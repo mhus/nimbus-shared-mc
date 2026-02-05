@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.442+00:00
+createdBy: editor
+enabled: true
+name: dark_oak_planks1.png
+path: textures/block/schematic/dark_oak_planks1.png
+publicData:
+  category: textures
+  description: "This asset displays a texture of dark brown wooden planks, featuring\
+    \ horizontal grain lines and subtle darker knots, representing a building material\
+    \ like dark oak wood."
+  extension: .png
+  mimeType: image/png
+size: 270
+storageId: 8cd8407b-e20d-4885-8c8b-e03ae8c4e123
+worldId: '@shared:m'

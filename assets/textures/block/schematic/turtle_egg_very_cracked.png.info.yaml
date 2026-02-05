@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.832+00:00
+createdBy: editor
+enabled: true
+name: turtle_egg_very_cracked.png
+path: textures/block/schematic/turtle_egg_very_cracked.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a very cracked turtle egg, featuring\
+    \ a pale greenish-white, irregularly shaped shell with numerous fine, darker teal\
+    \ fissures, set against a solid dark green background."
+  extension: .png
+  mimeType: image/png
+size: 315
+storageId: 269fd652-3e31-4f93-abb9-911bdc6db68a
+worldId: '@shared:m'

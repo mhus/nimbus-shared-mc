@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809555
+  date: 2026-01-30T21:45:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:45:55.633+00:00
+createdBy: AI-Generator
+enabled: true
+name: dark_oak_wall_hanging_sign.png
+path: textures/blocks/dark_oak_wall_hanging_sign.png
+publicData:
+  author: DALL-E
+  description: "This game asset portrays a dark oak wall hanging sign, featuring a\
+    \ blurry, pixelated brown texture with subtle variations in shade suggesting a\
+    \ wooden surface designed to display information."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dark Oak Wall Hanging Sign block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 784
+storageId: 58f3b071-6fdd-498d-8c45-9e8f5110fcef
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.546+00:00
+createdBy: editor
+enabled: true
+name: glass.png
+path: textures/block/schematic/glass.png
+publicData:
+  category: textures
+  description: "A pixelated game asset depicts a square window with a brown frame\
+    \ divided into four panes of muted green, representing glass or a view to an outdoor\
+    \ green space."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 1b88e073-8dbb-4e17-817d-295edbcde95b
+worldId: '@shared:m'

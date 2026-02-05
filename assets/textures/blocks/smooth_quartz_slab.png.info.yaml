@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817642
+  date: 2026-01-31T00:00:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:00:42.927+00:00
+createdBy: AI-Generator
+enabled: true
+name: smooth_quartz_slab.png
+path: textures/blocks/smooth_quartz_slab.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry and pixelated image, likely a texture for a\
+    \ smooth quartz slab, presents a diffuse pattern of soft, muted pinkish-white\
+    \ tones with scattered, glowing star-like highlights, suggesting"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Smooth Quartz Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 845
+storageId: 12a25363-0cef-405f-98d2-153d7b852bff
+worldId: '@shared:m'

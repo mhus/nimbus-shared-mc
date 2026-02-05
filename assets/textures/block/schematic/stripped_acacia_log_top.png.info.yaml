@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.540+00:00
+createdBy: editor
+enabled: true
+name: stripped_acacia_log_top.png
+path: textures/block/schematic/stripped_acacia_log_top.png
+publicData:
+  category: textures
+  description: "This blurry, reddish-brown and orange square texture, with subtle\
+    \ lighter and darker mottled patterns, depicts the top surface of a stripped acacia\
+    \ log for a game."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: bebdbf32-049f-46e4-88e9-6eaf5d6fea60
+worldId: '@shared:m'

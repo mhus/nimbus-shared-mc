@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820552
+  date: 2026-01-31T00:49:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:49:12.487+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_cut_copper_stairs.png
+path: textures/blocks/weathered_cut_copper_stairs.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a block of weathered cut copper stairs, featuring\
+    \ a dull, reddish-brown color with subtle hints of oxidation, and a textured,\
+    \ blocky surface forming a diagonal stair shape."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Cut Copper Stairs block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 689
+storageId: 4686407d-8f4a-4c3b-a03b-574b60689c09
+worldId: '@shared:m'

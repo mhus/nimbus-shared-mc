@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807716
+  date: 2026-01-30T21:15:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:15:16.728+00:00
+createdBy: AI-Generator
+enabled: true
+name: chiseled_nether_bricks.png
+path: textures/blocks/chiseled_nether_bricks.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset features a repeating pattern of dark reddish-brown\
+    \ squares outlined by darker lines, with a lighter, chiseled red-pink design in\
+    \ the center of each square, representing a decorative Nether brick block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chiseled Nether Bricks block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 897
+storageId: f7ffd9a6-c48d-4993-9756-90b532b46460
+worldId: '@shared:m'

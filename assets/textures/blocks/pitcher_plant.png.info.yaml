@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814993
+  date: 2026-01-30T23:16:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:16:33.466+00:00
+createdBy: AI-Generator
+enabled: true
+name: pitcher_plant.png
+path: textures/blocks/pitcher_plant.png
+publicData:
+  author: DALL-E
+  description: "A blurred game asset depicts a pitcher plant with horizontal stripes\
+    \ of muted green, orange, and reddish-brown, serving as an environmental detail\
+    \ or hazard."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pitcher Plant block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 900
+storageId: 96ee7709-89a0-42f7-8187-4e1fc507229f
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802929
+  date: 2026-01-30T19:55:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:29.814+00:00
+createdBy: editor
+enabled: true
+name: cherry_pressure_plate.png
+path: textures/old1/cherry_pressure_plate.png
+publicData:
+  author: DALL-E
+  description: "A blurry pixel art game asset depicts a rectangular pressure plate,\
+    \ featuring vibrant magenta and deep teal hues, suggesting a stylized cherry theme\
+    \ for an interactive game mechanism."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Pressure Plate texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 947
+storageId: 1ca05faf-ae00-45cf-9ac8-a2a2cbc2f85a
+worldId: '@shared:m'

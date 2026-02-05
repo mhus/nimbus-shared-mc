@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806998
+  date: 2026-01-30T21:03:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:03:18.898+00:00
+createdBy: AI-Generator
+enabled: true
+name: calcite.png
+path: textures/blocks/calcite.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset displays a mottled texture in shades\
+    \ of pink, light brown, and dark reddish-brown, likely representing a rough mineral\
+    \ or rock surface such as calcite."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Calcite block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 843
+storageId: 4eb6b140-41b1-4dc9-9091-f445f35cb14a
+worldId: '@shared:m'

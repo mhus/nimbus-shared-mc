@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.718+00:00
+createdBy: editor
+enabled: true
+name: beetroots_stage3.png
+path: textures/block/schematic/beetroots_stage3.png
+publicData:
+  category: textures
+  description: "This asset depicts two vibrant, fully grown beetroots with dark red,\
+    \ bulbous roots partially visible at the bottom, topped by lush, upright green\
+    \ leaves against a muted dark green background, representing a harvest-ready crop."
+  extension: .png
+  mimeType: image/png
+size: 331
+storageId: 1e535b09-b157-47a5-9281-d5bda521e221
+worldId: '@shared:m'

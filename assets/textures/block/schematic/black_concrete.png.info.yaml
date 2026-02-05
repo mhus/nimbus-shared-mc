@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.098+00:00
+createdBy: editor
+enabled: true
+name: black_concrete.png
+path: textures/block/schematic/black_concrete.png
+publicData:
+  category: textures
+  description: "This game asset depicts a uniformly dark grey, almost black, textured\
+    \ surface with subtle, irregular speckles and variations, ideal for representing\
+    \ black concrete walls or floors in a game environment."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: e0fdec84-566d-4f5c-9c82-00aa20ebeed3
+worldId: '@shared:m'

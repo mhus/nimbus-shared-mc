@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029217
+  date: 2026-01-21T21:00:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:00:17.956+00:00
+createdBy: editor
+enabled: true
+name: bamboo_large_leaves.png
+path: textures/block/tree/bamboo_large_leaves.png
+publicData:
+  category: textures
+  color: "#566733"
+  description: "The image shows a pixelated texture of clustered, large, light green\
+    \ bamboo leaves against a black background. It appears to be designed for use\
+    \ as a repeating pattern or tileable asset."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 271
+storageId: c4ab6673-a282-490c-95b4-3c8d570ada54
+worldId: '@shared:m'

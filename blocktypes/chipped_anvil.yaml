@@ -1,0 +1,32 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821361
+  date: 2026-01-31T01:02:41.000+00:00
+_schema: 1.0.0
+blockId: chipped_anvil
+createdAt: 2026-01-31T01:02:41.348+00:00
+enabled: true
+publicData:
+  _id: chipped_anvil
+  description: Minecraft Chipped Anvil
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/chipped_anvil.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/chipped_anvil.png
+            transparent: false
+  title: Chipped Anvil
+  type: UTILITY
+updatedAt: 2026-01-31T01:02:41.348+00:00
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805117
+  date: 2026-01-30T20:31:57.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:31:57.014+00:00
+createdBy: AI-Generator
+enabled: true
+name: bamboo_wall_sign.png
+path: textures/blocks/bamboo_wall_sign.png
+publicData:
+  author: DALL-E
+  description: "A heavily blurred, light brown and tan textured asset featuring a\
+    \ subtle, repeating pattern, likely intended as a bamboo wall sign for displaying\
+    \ information or decorative purposes within a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bamboo Wall Sign block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 854
+storageId: d4412596-68dd-4574-8fa1-a201c1f26819
+worldId: '@shared:m'

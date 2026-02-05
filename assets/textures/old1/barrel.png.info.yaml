@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802790
+  date: 2026-01-30T19:53:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:10.503+00:00
+createdBy: editor
+enabled: true
+name: barrel.png
+path: textures/old1/barrel.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry and pixelated game asset displays a grid-like\
+    \ pattern of alternating dark blue/purple and orange/brown horizontal bands with\
+    \ faint vertical divisions, suggesting a low-resolution texture or sprite for\
+    \ a barrel."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Barrel texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 954
+storageId: da19c8d6-2338-4c79-9487-5cb007875b7f
+worldId: '@shared:m'

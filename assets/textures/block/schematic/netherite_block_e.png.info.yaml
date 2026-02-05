@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.468+00:00
+createdBy: editor
+enabled: true
+name: netherite_block_e.png
+path: textures/block/schematic/netherite_block_e.png
+publicData:
+  category: textures
+  description: "The image features a black background with four subtle, reddish-orange\
+    \ square glows at each corner, representing an emissive texture component for\
+    \ a game asset such as a Netherite block."
+  extension: .png
+  mimeType: image/png
+size: 155
+storageId: 8d6dd14d-4c43-418f-bc37-85d78f25313f
+worldId: '@shared:m'

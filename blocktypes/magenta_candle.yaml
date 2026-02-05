@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821548
+  date: 2026-01-31T01:05:48.000+00:00
+_schema: 1.0.0
+blockId: magenta_candle
+createdAt: 2026-01-31T01:05:48.634+00:00
+enabled: true
+publicData:
+  _id: magenta_candle
+  description: Minecraft Magenta Candle
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/block/magenta_candle.png
+            transparent: false
+  title: Magenta Candle
+  type: DECORATION
+updatedAt: 2026-01-31T01:05:48.634+00:00
+worldId: '@shared:m'

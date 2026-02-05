@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802864
+  date: 2026-01-30T19:54:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:24.168+00:00
+createdBy: editor
+enabled: true
+name: brain_coral.png
+path: textures/old1/brain_coral.png
+publicData:
+  author: DALL-E
+  description: "This blurry, roughly spherical game asset depicts a piece of brain\
+    \ coral, featuring muted beige and reddish-brown colors with a suggestion of convoluted\
+    \ texture, serving as an underwater environmental detail or collectible."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brain Coral texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 911
+storageId: a335eb4f-094b-4f83-93b5-7344808317a9
+worldId: '@shared:m'

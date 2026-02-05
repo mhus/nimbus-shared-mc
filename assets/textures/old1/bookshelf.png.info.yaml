@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802856
+  date: 2026-01-30T19:54:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:16.726+00:00
+createdBy: editor
+enabled: true
+name: bookshelf.png
+path: textures/old1/bookshelf.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset presents a dark brown, multi-shelf wooden\
+    \ bookshelf filled with indistinct, colorful items in blocks of red, light blue,\
+    \ and darker hues, serving as a decorative background element for an indoor game\
+    \ environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bookshelf texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 930
+storageId: 5bf07cef-b61f-4e44-b8b2-53aed4fa69cd
+worldId: '@shared:m'

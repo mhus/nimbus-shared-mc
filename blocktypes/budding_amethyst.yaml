@@ -1,0 +1,32 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821342
+  date: 2026-01-31T01:02:22.000+00:00
+_schema: 1.0.0
+blockId: budding_amethyst
+createdAt: 2026-01-31T01:02:22.509+00:00
+enabled: true
+publicData:
+  _id: budding_amethyst
+  description: Minecraft Budding Amethyst
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/budding_amethyst.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/budding_amethyst.png
+            transparent: false
+  title: Budding Amethyst
+  type: DECORATION
+updatedAt: 2026-01-31T01:02:22.509+00:00
+worldId: '@shared:m'

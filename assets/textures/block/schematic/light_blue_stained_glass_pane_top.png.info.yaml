@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.552+00:00
+createdBy: editor
+enabled: true
+name: light_blue_stained_glass_pane_top.png
+path: textures/block/schematic/light_blue_stained_glass_pane_top.png
+publicData:
+  category: textures
+  description: "The image displays a uniform black rectangle, devoid of any discernible\
+    \ patterns, colors beyond black, or shapes, representing either a dark void, a\
+    \ placeholder, or an unrendered game asset."
+  extension: .png
+  mimeType: image/png
+size: 206
+storageId: 7cf25db0-dfbf-4e65-8ccf-cf774480c94d
+worldId: '@shared:m'

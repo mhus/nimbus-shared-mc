@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.151+00:00
+createdBy: editor
+enabled: true
+name: warped_wart_block.png
+path: textures/block/schematic/warped_wart_block.png
+publicData:
+  category: textures
+  description: "This game asset presents a mottled dark purple block texture with\
+    \ varying shades of lighter purple and subtle black accents, suggesting a warped,\
+    \ organic, or wart-like surface for environmental building in a game."
+  extension: .png
+  mimeType: image/png
+size: 239
+storageId: 8f9e81d3-5281-44be-8f56-2b59f8177347
+worldId: '@shared:m'

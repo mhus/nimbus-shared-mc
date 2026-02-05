@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802893
+  date: 2026-01-30T19:54:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:53.712+00:00
+createdBy: editor
+enabled: true
+name: calibrated_sculk_sensor.png
+path: textures/old1/calibrated_sculk_sensor.png
+publicData:
+  author: DALL-E
+  description: "This heavily blurred image depicts a blocky game asset, likely a calibrated\
+    \ sculk sensor, characterized by a muted blue-gray color scheme with subtle lighter\
+    \ accents arranged in a grid-like pattern."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Calibrated Sculk Sensor texture for high\
+      \ quality game development, designed for an overhead view. The texture must\
+      \ be seamless and tileable, ensuring it can be used as a repeating background\
+      \ in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 812
+storageId: 32fe9825-ce28-46ac-acf9-3389570ee818
+worldId: '@shared:m'

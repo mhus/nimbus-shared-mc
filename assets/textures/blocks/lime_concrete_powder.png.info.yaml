@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812827
+  date: 2026-01-30T22:40:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:40:27.749+00:00
+createdBy: AI-Generator
+enabled: true
+name: lime_concrete_powder.png
+path: textures/blocks/lime_concrete_powder.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a square, uniformly light lime green block\
+    \ texture with a subtle, pixelated grainy pattern, representing lime concrete\
+    \ powder."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Lime Concrete Powder block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 833
+storageId: b6d8166f-5d8d-4773-ad7a-85a975d50779
+worldId: '@shared:m'

@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029004
+  date: 2026-01-21T20:56:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:56:44.636+00:00
+createdBy: editor
+enabled: true
+name: potatoes_stage2.png
+path: textures/block/plant/potatoes_stage2.png
+publicData:
+  category: textures
+  color: "#b9cebd"
+  description: "The image shows a small, green, pixelated plant, likely representing\
+    \ the above-ground portion of a potato plant at its second stage of growth. The\
+    \ texture is simple and low-resolution."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 239
+storageId: db2b0a50-cdfa-4f26-a29b-2ed01c4c8b27
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819482
+  date: 2026-01-31T00:31:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:31:22.106+00:00
+createdBy: AI-Generator
+enabled: true
+name: warped_button.png
+path: textures/blocks/warped_button.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry and pixelated asset displays a grid-like pattern\
+    \ of alternating light beige and white squares, potentially serving as a background\
+    \ texture or a highly abstracted, indistinct game button element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Warped Button block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 707
+storageId: c3f33f29-140c-4d4b-ba73-19af1b292e6c
+worldId: '@shared:m'

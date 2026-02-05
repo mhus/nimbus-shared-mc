@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.303+00:00
+createdBy: editor
+enabled: true
+name: destroy_stage_4.png
+path: textures/block/schematic/destroy_stage_4.png
+publicData:
+  category: textures
+  description: "This pixelated grayscale sprite depicts a fragmented, irregular burst\
+    \ of light gray and white shapes against a black background, representing the\
+    \ final stage of a destruction or explosion effect."
+  extension: .png
+  mimeType: image/png
+size: 221
+storageId: aa08b18e-7b05-443c-a153-724d1ae42a4c
+worldId: '@shared:m'

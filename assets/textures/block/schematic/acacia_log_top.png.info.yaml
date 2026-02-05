@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.012+00:00
+createdBy: editor
+enabled: true
+name: acacia_log_top.png
+path: textures/block/schematic/acacia_log_top.png
+publicData:
+  category: textures
+  description: "A blurry, reddish-orange square texture with a dark brown border,\
+    \ hinting at concentric wood grain, represents the top surface of an acacia log\
+    \ in a game."
+  extension: .png
+  mimeType: image/png
+size: 291
+storageId: 4ef7af75-1d84-4de1-b5c3-486ebf395d74
+worldId: '@shared:m'

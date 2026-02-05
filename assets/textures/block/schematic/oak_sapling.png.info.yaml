@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.124+00:00
+createdBy: editor
+enabled: true
+name: oak_sapling.png
+path: textures/block/schematic/oak_sapling.png
+publicData:
+  category: textures
+  description: "A small, pixelated tree features a brown trunk and a dense canopy\
+    \ of various green leaves, representing an oak sapling for a game environment."
+  extension: .png
+  mimeType: image/png
+size: 318
+storageId: 66103b41-66c2-4847-b695-ede27757defd
+worldId: '@shared:m'

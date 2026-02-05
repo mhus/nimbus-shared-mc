@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811343
+  date: 2026-01-30T22:15:43.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:15:43.610+00:00
+createdBy: AI-Generator
+enabled: true
+name: glow_lichen.png
+path: textures/blocks/glow_lichen.png
+publicData:
+  author: DALL-E
+  description: "This blurred, pixelated game asset depicts a patchy, organic texture\
+    \ in vibrant green and reddish-orange hues, suggesting a glowing lichen or similar\
+    \ bioluminescent plant life."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Glow Lichen block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 937
+storageId: 2d42e908-6e01-4ff3-9a5f-79e82fc43ef9
+worldId: '@shared:m'

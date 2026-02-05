@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806114
+  date: 2026-01-30T20:48:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:48:34.692+00:00
+createdBy: AI-Generator
+enabled: true
+name: blue_carpet.png
+path: textures/blocks/blue_carpet.png
+publicData:
+  author: DALL-E
+  description: "This blurry, mottled texture in various shades of light blue with\
+    \ hints of white and darker blue represents a soft, patterned carpet or floor\
+    \ covering for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Blue Carpet block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 917
+storageId: f9b0ba6f-78c4-4567-922a-a8b673452e08
+worldId: '@shared:m'

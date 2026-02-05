@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820616
+  date: 2026-01-31T00:50:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:50:16.816+00:00
+createdBy: AI-Generator
+enabled: true
+name: weeping_vines_plant.png
+path: textures/blocks/weeping_vines_plant.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurred repeating texture tile displays\
+    \ muted yellow-green and brown horizontal bands, suggesting a stylized, low-resolution\
+    \ representation of weeping vines or organic foliage for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weeping Vines Plant block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 953
+storageId: 7819cda9-5da6-45e4-868b-0fad5df0779f
+worldId: '@shared:m'

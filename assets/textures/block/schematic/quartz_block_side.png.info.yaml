@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.546+00:00
+createdBy: editor
+enabled: true
+name: quartz_block_side.png
+path: textures/block/schematic/quartz_block_side.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a uniform grid of light brownish-gray\
+    \ rectangular segments, featuring subtle darker lines and a relief effect that\
+    \ suggests a chiseled or tiled texture for the side of a game block, likely quartz."
+  extension: .png
+  mimeType: image/png
+size: 312
+storageId: b5428f79-079c-4e37-97bd-aef30898c6c6
+worldId: '@shared:m'

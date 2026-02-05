@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809614
+  date: 2026-01-30T21:46:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:46:54.263+00:00
+createdBy: AI-Generator
+enabled: true
+name: dark_prismarine.png
+path: textures/blocks/dark_prismarine.png
+publicData:
+  author: DALL-E
+  description: "This very small, blurry image features a horizontal color strip with\
+    \ a blue-to-teal gradient at the top, a middle section of dark to light grey tones,\
+    \ and a bottom band of purplish-pink, collectively suggesting a color palette\
+    \ or highly compressed texture for a dark prismarine game element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dark Prismarine block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 873
+storageId: 7e22972c-44c4-48d4-9efa-4ed4cbe1ea81
+worldId: '@shared:m'

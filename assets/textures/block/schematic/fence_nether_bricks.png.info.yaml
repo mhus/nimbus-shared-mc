@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.122+00:00
+createdBy: editor
+enabled: true
+name: fence_nether_bricks.png
+path: textures/block/schematic/fence_nether_bricks.png
+publicData:
+  category: textures
+  description: "This extremely blurry game asset presents a dark, reddish-brown and\
+    \ charcoal grey texture, hinting at the rough, blocky pattern of Nether bricks\
+    \ arranged into a fence structure with vertical posts and horizontal crossbars."
+  extension: .png
+  mimeType: image/png
+size: 247
+storageId: 5d6b6f29-1547-4942-b9c8-267ffeb65967
+worldId: '@shared:m'

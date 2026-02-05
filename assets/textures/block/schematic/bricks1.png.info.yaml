@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.001+00:00
+createdBy: editor
+enabled: true
+name: bricks1.png
+path: textures/block/schematic/bricks1.png
+publicData:
+  category: textures
+  description: "This pixelated texture features rectangular bricks in varying shades\
+    \ of reddish-brown and orange-brown, separated by dark mortar lines, designed\
+    \ to represent a tileable brick wall or surface in a game."
+  extension: .png
+  mimeType: image/png
+size: 310
+storageId: e82dc979-d8bd-4da1-82d5-69182860a1ab
+worldId: '@shared:m'

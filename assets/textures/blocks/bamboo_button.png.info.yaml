@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804793
+  date: 2026-01-30T20:26:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:26:33.593+00:00
+createdBy: AI-Generator
+enabled: true
+name: bamboo_button.png
+path: textures/blocks/bamboo_button.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a uniform grid of soft, warm brown and beige squares\
+    \ with subtle radial gradients, appearing as a highly blurred or abstract texture\
+    \ that serves as a game button."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bamboo Button block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 919
+storageId: 4abf62a4-dc50-4de5-83b0-ed152f1ca11b
+worldId: '@shared:m'

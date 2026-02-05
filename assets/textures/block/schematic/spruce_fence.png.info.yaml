@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.597+00:00
+createdBy: editor
+enabled: true
+name: spruce_fence.png
+path: textures/block/schematic/spruce_fence.png
+publicData:
+  category: textures
+  description: "This asset displays a dark brown, pixelated wooden texture, likely\
+    \ representing a segment of a spruce fence with vertical planks and subtle horizontal\
+    \ elements, intended for in-game borders or enclosures."
+  extension: .png
+  mimeType: image/png
+size: 285
+storageId: fa572c18-bea4-4daf-86dc-0228ebc3b666
+worldId: '@shared:m'

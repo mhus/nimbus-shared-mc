@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.560+00:00
+createdBy: editor
+enabled: true
+name: grass_path_side.png
+path: textures/block/schematic/grass_path_side.png
+publicData:
+  category: textures
+  description: "This pixelated game asset displays a side view of terrain, featuring\
+    \ a thin green top layer, a middle section of varied brown and yellow earth, and\
+    \ a darker reddish-brown bottom layer, suggesting a grass path edge or ground\
+    \ cross-section."
+  extension: .png
+  mimeType: image/png
+size: 337
+storageId: 73cbd406-0ea4-4f6a-b1e5-2867b5be3e7e
+worldId: '@shared:m'

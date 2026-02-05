@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818117
+  date: 2026-01-31T00:08:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:08:37.952+00:00
+createdBy: AI-Generator
+enabled: true
+name: spruce_door.png
+path: textures/blocks/spruce_door.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a rustic wooden door with a muted\
+    \ reddish-orange frame and two pale yellow vertical panels, likely representing\
+    \ a spruce door."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Spruce Door block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 718
+storageId: 2491bebe-262a-4512-8936-781b9c2ca759
+worldId: '@shared:m'

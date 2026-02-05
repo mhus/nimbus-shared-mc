@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.191+00:00
+createdBy: editor
+enabled: true
+name: soul_sand.png
+path: textures/block/schematic/soul_sand.png
+publicData:
+  category: textures
+  description: "The image displays a blurry, repeating texture of varied brown hues\
+    \ with darker, indistinct circular depressions that resemble grimacing faces,\
+    \ likely representing a soul sand block from a game."
+  extension: .png
+  mimeType: image/png
+size: 276
+storageId: 6771bbcc-84ea-4e1a-bbcc-19af09ac8029
+worldId: '@shared:m'

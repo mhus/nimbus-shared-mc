@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810515
+  date: 2026-01-30T22:01:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:01:55.034+00:00
+createdBy: AI-Generator
+enabled: true
+name: diamond_ore.png
+path: textures/blocks/diamond_ore.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a rough, square ore block textured\
+    \ with a mix of golden yellow, brown, and dark grey pixels, representing an unrefined\
+    \ diamond ore."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Diamond Ore block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 798
+storageId: 769d0f1b-b0f6-4148-b82d-dad9c72e1fa2
+worldId: '@shared:m'

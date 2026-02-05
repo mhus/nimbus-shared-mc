@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812435
+  date: 2026-01-30T22:33:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:33:55.961+00:00
+createdBy: AI-Generator
+enabled: true
+name: infested_stone_bricks.png
+path: textures/blocks/infested_stone_bricks.png
+publicData:
+  author: DALL-E
+  description: "This asset presents a texture of light brown stone bricks, subtly\
+    \ discolored and marred by an indistinct, spreading infestation that suggests\
+    \ organic growth."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Infested Stone Bricks block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 822
+storageId: f487618f-8215-4e74-ad24-1fbaaab78879
+worldId: '@shared:m'

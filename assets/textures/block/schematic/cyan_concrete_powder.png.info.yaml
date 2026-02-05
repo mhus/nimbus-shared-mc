@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.963+00:00
+createdBy: editor
+enabled: true
+name: cyan_concrete_powder.png
+path: textures/block/schematic/cyan_concrete_powder.png
+publicData:
+  category: textures
+  description: "This asset depicts a uniformly textured block of cyan concrete powder,\
+    \ featuring a subtle granular surface in a muted teal hue, intended for use as\
+    \ a construction material that solidifies when wet."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: 6605f638-a8da-4052-897e-6d2f02e49846
+worldId: '@shared:m'

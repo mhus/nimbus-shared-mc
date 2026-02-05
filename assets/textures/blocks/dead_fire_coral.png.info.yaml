@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809881
+  date: 2026-01-30T21:51:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:51:21.524+00:00
+createdBy: AI-Generator
+enabled: true
+name: dead_fire_coral.png
+path: textures/blocks/dead_fire_coral.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a muted reddish-brown and yellowish-orange texture\
+    \ with a soft, bumpy, grid-like pattern, likely representing a block or tile of\
+    \ dead fire coral for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dead Fire Coral block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 958
+storageId: b43c570f-50f9-4181-a7d5-473ac8d7e394
+worldId: '@shared:m'

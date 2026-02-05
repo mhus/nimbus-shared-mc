@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811127
+  date: 2026-01-30T22:12:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:12:07.015+00:00
+createdBy: AI-Generator
+enabled: true
+name: fletching_table.png
+path: textures/blocks/fletching_table.png
+publicData:
+  author: DALL-E
+  description: "This extremely pixelated game asset depicts a fletching table, primarily\
+    \ composed of a green rectangular shape with distinct horizontal red and white\
+    \ lines, indicating a crafting station for archery components."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Fletching Table block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 904
+storageId: dfc8746a-c87f-4cd4-a035-28adf2dcfc1f
+worldId: '@shared:m'

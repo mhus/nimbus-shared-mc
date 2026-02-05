@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814485
+  date: 2026-01-30T23:08:05.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:08:05.702+00:00
+createdBy: AI-Generator
+enabled: true
+name: pale_oak_trapdoor.png
+path: textures/blocks/pale_oak_trapdoor.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a pale oak trapdoor, characterized by its light\
+    \ brown, horizontally-aligned wooden planks with subtle highlights, designed to\
+    \ cover an opening."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pale Oak Trapdoor block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 698
+storageId: 3606f7da-48cd-4eb9-b955-82f830702924
+worldId: '@shared:m'

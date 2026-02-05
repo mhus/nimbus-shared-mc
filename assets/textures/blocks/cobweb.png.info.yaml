@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808180
+  date: 2026-01-30T21:23:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:23:00.109+00:00
+createdBy: AI-Generator
+enabled: true
+name: cobweb.png
+path: textures/blocks/cobweb.png
+publicData:
+  author: DALL-E
+  description: "This game asset features a solid, uniform reddish-brown color with\
+    \ a subtle, blurred texture, visually representing a very abstract or placeholder\
+    \ component intended for a cobweb."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cobweb block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 553
+storageId: 14c5cb23-9dc7-4cc3-9565-5ff0db394a97
+worldId: '@shared:m'

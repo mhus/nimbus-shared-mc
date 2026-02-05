@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820215
+  date: 2026-01-31T00:43:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:43:35.326+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_weathered_cut_copper.png
+path: textures/blocks/waxed_weathered_cut_copper.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a repeating pattern of golden-brown waxed\
+    \ and weathered cut copper, featuring subtle horizontal striations and a faint\
+    \ grid-like structure, ideal for a building block or textured surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Weathered Cut Copper block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 880
+storageId: d93e2779-7e14-431c-929a-366f248de34a
+worldId: '@shared:m'

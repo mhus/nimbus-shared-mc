@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802935
+  date: 2026-01-30T19:55:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:35.841+00:00
+createdBy: editor
+enabled: true
+name: cherry_slab-1.png
+path: textures/old1/cherry_slab-1.png
+publicData:
+  author: DALL-E
+  description: "A reddish-brown slab or block asset features a pattern of small, bright\
+    \ red cherries with faint green stems on a light beige background, suggesting\
+    \ a decorative food-themed building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Slab texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 972
+storageId: de299cee-0e96-49fb-93df-849b4f937ca9
+worldId: '@shared:m'

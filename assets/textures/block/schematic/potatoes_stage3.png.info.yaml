@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.822+00:00
+createdBy: editor
+enabled: true
+name: potatoes_stage3.png
+path: textures/block/schematic/potatoes_stage3.png
+publicData:
+  category: textures
+  description: "A pixelated, mature potato plant asset features lush green foliage\
+    \ sprouting from a brown base, set against a dark green background, indicating\
+    \ its third growth stage in a farming simulation."
+  extension: .png
+  mimeType: image/png
+size: 279
+storageId: 848a6dcc-9e9c-443c-be78-3cf9c689944a
+worldId: '@shared:m'

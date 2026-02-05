@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.856+00:00
+createdBy: editor
+enabled: true
+name: grass_block_top2.png
+path: textures/block/schematic/grass_block_top2.png
+publicData:
+  category: textures
+  description: "This extremely blurry and pixelated texture displays a mottled pattern\
+    \ of light and dark brown and beige splotches, resembling a low-resolution top\
+    \ surface for a dirt or grass block in a game."
+  extension: .png
+  mimeType: image/png
+size: 255
+storageId: 2d68063d-d05e-4424-b7fd-46d9cbf00460
+worldId: '@shared:m'

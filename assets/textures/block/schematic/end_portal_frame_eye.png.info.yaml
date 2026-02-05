@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.886+00:00
+createdBy: editor
+enabled: true
+name: end_portal_frame_eye.png
+path: textures/block/schematic/end_portal_frame_eye.png
+publicData:
+  category: textures
+  description: "This asset depicts a small segment of an End Portal Frame, featuring\
+    \ a dark reddish-brown base with a glowing, orange-yellow, star-like Eye of Ender\
+    \ embedded in its center."
+  extension: .png
+  mimeType: image/png
+size: 243
+storageId: 4849e82e-d96d-45ae-bdbf-3d37a1e0313b
+worldId: '@shared:m'

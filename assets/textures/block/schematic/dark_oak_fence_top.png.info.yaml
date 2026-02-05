@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.238+00:00
+createdBy: editor
+enabled: true
+name: dark_oak_fence_top.png
+path: textures/block/schematic/dark_oak_fence_top.png
+publicData:
+  category: textures
+  description: "A pixelated, dark brown cross shape with a central lighter square\
+    \ is depicted against a dark background, representing the top texture for a dark\
+    \ oak fence post."
+  extension: .png
+  mimeType: image/png
+size: 228
+storageId: e2c8839b-626e-4ae9-80e5-1e759ab1727b
+worldId: '@shared:m'

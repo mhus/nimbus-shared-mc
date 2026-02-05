@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762190
+  date: 2026-01-30T08:36:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:30.715+00:00
+createdBy: editor
+enabled: true
+name: sandstone_top.png
+path: textures/block/schematic/sandstone_top.png
+publicData:
+  category: textures
+  description: "This blurry game asset depicts a sandy-brown surface with darker,\
+    \ irregular specks, likely serving as the textured top of a sandstone block or\
+    \ desert terrain element."
+  extension: .png
+  mimeType: image/png
+size: 251
+storageId: d7fccefe-e7e2-42c7-8f06-0dd34c5154d8
+worldId: '@shared:m'

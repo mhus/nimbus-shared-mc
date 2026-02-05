@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802798
+  date: 2026-01-30T19:53:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:18.232+00:00
+createdBy: editor
+enabled: true
+name: bedrock.png
+path: textures/old1/bedrock.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a rough, irregular texture composed\
+    \ of muted blues, grays, and reddish-browns, likely representing a bedrock or\
+    \ deep stone block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bedrock texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 945
+storageId: c9f1429d-cabf-4390-8d87-9c2d934aa259
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819106
+  date: 2026-01-31T00:25:06.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:25:06.567+00:00
+createdBy: AI-Generator
+enabled: true
+name: tube_coral.png
+path: textures/blocks/tube_coral.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a repeating texture of blurred, cylindrical\
+    \ shapes in shades of red and light pink, representing a vibrant tube coral for\
+    \ an underwater game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Tube Coral block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 838
+storageId: 0c520383-3934-4730-a300-89b7a2b01638
+worldId: '@shared:m'

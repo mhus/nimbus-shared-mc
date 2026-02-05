@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762129
+  date: 2026-01-30T08:35:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:29.719+00:00
+createdBy: editor
+enabled: true
+name: birch_door_top.png
+path: textures/block/schematic/birch_door_top.png
+publicData:
+  category: textures
+  description: "This game asset depicts the upper section of a light brown birch door,\
+    \ featuring a symmetrical arrangement of recessed rectangular panels within a\
+    \ darker wooden frame."
+  extension: .png
+  mimeType: image/png
+size: 300
+storageId: a3780afe-4c79-48ef-96ef-2dbafaf259be
+worldId: '@shared:m'

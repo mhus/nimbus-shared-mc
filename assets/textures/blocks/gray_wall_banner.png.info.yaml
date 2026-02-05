@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811766
+  date: 2026-01-30T22:22:46.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:22:46.473+00:00
+createdBy: AI-Generator
+enabled: true
+name: gray_wall_banner.png
+path: textures/blocks/gray_wall_banner.png
+publicData:
+  author: DALL-E
+  description: "A blurry, speckled gray texture forms a game asset representing a\
+    \ wall with an indistinct, integrated banner pattern."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gray Wall Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 694
+storageId: b6bc88ee-d3cc-4dfd-943c-0ce1f5110911
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804372
+  date: 2026-01-30T20:19:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:19:32.818+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_sapling.png
+path: textures/blocks/acacia_sapling.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurred, abstract pattern of alternating horizontal\
+    \ stripes in shades of red, orange, and olive green, offering no discernible game\
+    \ object or purpose."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Sapling block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 860
+storageId: e279af07-3c77-42ee-8f63-1f4f7997c8ae
+worldId: '@shared:m'

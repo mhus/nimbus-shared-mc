@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802879
+  date: 2026-01-30T19:54:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:39.313+00:00
+createdBy: editor
+enabled: true
+name: bubble_coral_block.png
+path: textures/old1/bubble_coral_block.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a square coral block, featuring\
+    \ a dark blue base adorned with scattered, vibrant pink and reddish circular formations,\
+    \ representing bubble coral likely used as an environmental tile in an underwater\
+    \ game setting."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bubble Coral Block texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 703
+storageId: 886eccff-c3bf-4810-aff6-a0b6ac781a99
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811492
+  date: 2026-01-30T22:18:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:18:12.300+00:00
+createdBy: AI-Generator
+enabled: true
+name: grass_block.png
+path: textures/blocks/grass_block.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry game asset displays a mottled texture\
+    \ in shades of light green and yellowish-green, strongly suggesting it is a low-resolution\
+    \ surface for a grass block or similar natural terrain."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Grass Block block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 909
+storageId: 28b60478-c9a6-4277-bf2d-221453c3ed44
+worldId: '@shared:m'

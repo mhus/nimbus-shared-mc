@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.081+00:00
+createdBy: editor
+enabled: true
+name: black_concrete_powder.png
+path: textures/block/schematic/black_concrete_powder.png
+publicData:
+  category: textures
+  description: "A dark charcoal grey, subtly textured square block, this asset represents\
+    \ black concrete powder, a granular building material typically found in voxel-based\
+    \ construction games."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: 2d060a93-dc78-40a9-ab1c-33aa35c543e4
+worldId: '@shared:m'

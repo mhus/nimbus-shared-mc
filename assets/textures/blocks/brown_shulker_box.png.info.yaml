@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806715
+  date: 2026-01-30T20:58:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:58:35.652+00:00
+createdBy: AI-Generator
+enabled: true
+name: brown_shulker_box.png
+path: textures/blocks/brown_shulker_box.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a brown, square shulker box, featuring a grid-like,\
+    \ segmented texture with subtle shading that gives it a slightly raised or padded\
+    \ appearance, indicating a storage item."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brown Shulker Box block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 513
+storageId: 469bbac3-4da2-4838-a4f0-35af02e5a64f
+worldId: '@shared:m'

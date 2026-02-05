@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821670
+  date: 2026-01-31T01:07:50.000+00:00
+_schema: 1.0.0
+blockId: potted_torchflower
+createdAt: 2026-01-31T01:07:50.938+00:00
+enabled: true
+publicData:
+  _id: potted_torchflower
+  description: Minecraft Potted Torchflower
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/potted_torchflower.png
+            transparent: false
+  title: Potted Torchflower
+  type: DECORATION
+updatedAt: 2026-01-31T01:07:50.938+00:00
+worldId: '@shared:m'

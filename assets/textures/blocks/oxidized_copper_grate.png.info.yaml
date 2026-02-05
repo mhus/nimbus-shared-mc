@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814007
+  date: 2026-01-30T23:00:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:00:07.485+00:00
+createdBy: AI-Generator
+enabled: true
+name: oxidized_copper_grate.png
+path: textures/blocks/oxidized_copper_grate.png
+publicData:
+  author: DALL-E
+  description: "A blurred grid pattern displays muted coppery-brown and beige tones,\
+    \ suggesting an aged, metallic surface, and represents an oxidized copper grate,\
+    \ likely for environmental detailing in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oxidized Copper Grate block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 792
+storageId: b0f770cd-f595-413b-a8b7-faccc7299915
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820291
+  date: 2026-01-31T00:44:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:44:51.188+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_chiseled_copper.png
+path: textures/blocks/weathered_chiseled_copper.png
+publicData:
+  author: DALL-E
+  description: "This image presents a repeating, blurred reddish-brown texture with\
+    \ a subtle embossed grid pattern, visually representing a weathered and chiseled\
+    \ copper block or surface suitable for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Chiseled Copper block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 767
+storageId: 57d7f9f4-04d8-4d4a-a3f3-c9e23936ae79
+worldId: '@shared:m'

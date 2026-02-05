@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802893
+  date: 2026-01-30T19:54:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:53.866+00:00
+createdBy: editor
+enabled: true
+name: candle_cake-1.png
+path: textures/old1/candle_cake-1.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a small, framed rectangular image with muted brown\
+    \ and beige tones, possibly a worn photograph or portrait, serving as a decorative\
+    \ item or a UI element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Candle Cake texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 879
+storageId: 6bfdd283-b10e-4ca3-b1eb-705a1dfc1b7c
+worldId: '@shared:m'

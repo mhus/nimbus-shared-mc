@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769821220
+  date: 2026-01-31T01:00:20.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T01:00:20.378+00:00
+createdBy: AI-Generator
+enabled: true
+name: yellow_wool.png
+path: textures/blocks/yellow_wool.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a soft, fuzzy-textured block of yellow wool, featuring\
+    \ a subtle grid pattern with slightly brighter, glowing centers on each square,\
+    \ suggesting a woven material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Yellow Wool block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 765
+storageId: 85cef31f-3a33-4e73-beed-1d3e7a919e99
+worldId: '@shared:m'

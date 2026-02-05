@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807733
+  date: 2026-01-30T21:15:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:15:33.962+00:00
+createdBy: AI-Generator
+enabled: true
+name: chiseled_polished_blackstone.png
+path: textures/blocks/chiseled_polished_blackstone.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a dark, polished blackstone block with a repeating\
+    \ symmetrical chiseled pattern, featuring a central stylized motif, rendered in\
+    \ various shades of deep gray."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chiseled Polished Blackstone block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 682
+storageId: 3b34dcf6-aa2f-45b9-b1f5-ea721dc848b5
+worldId: '@shared:m'

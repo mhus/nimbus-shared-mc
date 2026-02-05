@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762031
+  date: 2026-01-30T08:33:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:51.862+00:00
+createdBy: editor
+enabled: true
+name: acacia_door_bottom.png
+path: textures/block/schematic/acacia_door_bottom.png
+publicData:
+  category: textures
+  description: "This pixelated asset represents the bottom half of an acacia wood\
+    \ door, displaying a warm reddish-brown color with diagonal planks forming a crosshatch\
+    \ pattern, and a small dark detail on its left side, likely a hinge or frame element."
+  extension: .png
+  mimeType: image/png
+size: 280
+storageId: 722f4da0-e81b-438d-8d6f-3c43137bcf42
+worldId: '@shared:m'

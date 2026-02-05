@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.327+00:00
+createdBy: editor
+enabled: true
+name: blast_furnace_top.png
+path: textures/block/schematic/blast_furnace_top.png
+publicData:
+  category: textures
+  description: "This game asset displays a dark, almost black rectangular area with\
+    \ a faint, light gray outline, representing the top section of a blast furnace,\
+    \ possibly indicating an unlit or placeholder state for the industrial"
+  extension: .png
+  mimeType: image/png
+size: 254
+storageId: 8de89fe6-97c1-44d6-a7ff-cb68f4697ffa
+worldId: '@shared:m'

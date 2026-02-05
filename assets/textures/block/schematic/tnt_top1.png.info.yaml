@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.530+00:00
+createdBy: editor
+enabled: true
+name: tnt_top1.png
+path: textures/block/schematic/tnt_top1.png
+publicData:
+  category: textures
+  description: "This asset displays a dark red square surface adorned with a grid\
+    \ of small, darker gray dots, framed by a narrow, light brown wood-textured border,\
+    \ representing the top of a TNT block typically found in voxel-based games."
+  extension: .png
+  mimeType: image/png
+size: 252
+storageId: d326a12a-fd73-43f9-91ee-1a3f8b5564f7
+worldId: '@shared:m'

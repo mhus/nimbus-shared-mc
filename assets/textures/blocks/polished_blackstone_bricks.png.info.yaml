@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815237
+  date: 2026-01-30T23:20:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:20:37.495+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_blackstone_bricks.png
+path: textures/blocks/polished_blackstone_bricks.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a seamless, dark gray to black pattern of\
+    \ polished bricks, featuring subtle highlights that suggest a smooth, reflective\
+    \ surface suitable for building sturdy and refined structures."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Blackstone Bricks block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 726
+storageId: d5783994-4979-4a03-acb1-58aee0111f46
+worldId: '@shared:m'

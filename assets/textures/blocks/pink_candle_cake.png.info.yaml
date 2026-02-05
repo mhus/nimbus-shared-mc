@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814711
+  date: 2026-01-30T23:11:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:11:51.182+00:00
+createdBy: AI-Generator
+enabled: true
+name: pink_candle_cake.png
+path: textures/blocks/pink_candle_cake.png
+publicData:
+  author: DALL-E
+  description: "This game asset, intended as a pink candle cake, appears as a highly\
+    \ blurred composition of soft pink and creamy white tones arranged in a grid-like\
+    \ pattern, suggesting a decorative dessert with a"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pink Candle Cake block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 826
+storageId: e4ad8b5b-4b72-4097-b57c-bade4bc750f5
+worldId: '@shared:m'

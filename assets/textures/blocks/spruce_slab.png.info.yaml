@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818292
+  date: 2026-01-31T00:11:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:11:32.665+00:00
+createdBy: AI-Generator
+enabled: true
+name: spruce_slab.png
+path: textures/blocks/spruce_slab.png
+publicData:
+  author: DALL-E
+  description: "This extremely pixelated and blurred image displays an abstract pattern\
+    \ of alternating vertical and horizontal bands in deep reddish-brown and pale\
+    \ yellowish-green, forming an indistinct, grid-like texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Spruce Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 957
+storageId: 6cf61993-fae4-48d0-ab42-c19183f64c08
+worldId: '@shared:m'

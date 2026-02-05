@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816320
+  date: 2026-01-30T23:38:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:38:40.824+00:00
+createdBy: AI-Generator
+enabled: true
+name: raw_iron_block.png
+path: textures/blocks/raw_iron_block.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a blurry, light gray, pixelated grid pattern,\
+    \ characteristic of a generic placeholder or missing texture, rather than a distinct\
+    \ raw iron block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Raw Iron Block block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 460
+storageId: 7dbf7560-f6cd-4317-a183-7f0562f13d5a
+worldId: '@shared:m'

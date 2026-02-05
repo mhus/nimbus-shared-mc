@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820709
+  date: 2026-01-31T00:51:49.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:51:49.999+00:00
+createdBy: AI-Generator
+enabled: true
+name: white_candle_cake.png
+path: textures/blocks/white_candle_cake.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a celebratory cake adorned with multiple white\
+    \ candles, likely featuring a light-colored frosting and serving as a decorative\
+    \ or interactive item within a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a White Candle Cake block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 811
+storageId: 302f1ab9-633f-433a-83bd-5830ddeb9631
+worldId: '@shared:m'

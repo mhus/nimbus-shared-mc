@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815580
+  date: 2026-01-30T23:26:20.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:26:20.239+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_tuff_wall.png
+path: textures/blocks/polished_tuff_wall.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a repeating reddish-brown texture, likely\
+    \ a polished tuff wall, characterized by a subtle grid of rectangular elements\
+    \ where each unit has lighter, almost white highlights on its upper-left and darker,\
+    \ more saturated reddish tones on its lower-right, suggesting a smooth, tiled,\
+    \ or block-like construction material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Tuff Wall block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 930
+storageId: 6e191a23-f413-4438-a4f5-4274e28592cf
+worldId: '@shared:m'

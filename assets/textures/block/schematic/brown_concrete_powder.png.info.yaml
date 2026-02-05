@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.118+00:00
+createdBy: editor
+enabled: true
+name: brown_concrete_powder.png
+path: textures/block/schematic/brown_concrete_powder.png
+publicData:
+  category: textures
+  description: "This game asset presents a uniform, medium-dark brown surface with\
+    \ subtle, darker brown speckles and a slightly granular texture, representing\
+    \ a block or material of brown concrete powder."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: 2ab0225a-3dda-4019-9d0d-1e784e035cad
+worldId: '@shared:m'

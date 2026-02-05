@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.469+00:00
+createdBy: editor
+enabled: true
+name: furnace_side.png
+path: textures/block/schematic/furnace_side.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a brownish-gray, industrial-looking furnace\
+    \ side, featuring a 2x2 grid of four recessed or paneled sections, suggesting\
+    \ a sturdy, metallic construction."
+  extension: .png
+  mimeType: image/png
+size: 300
+storageId: e5a42878-86f6-42d2-8244-8053e2365ef1
+worldId: '@shared:m'

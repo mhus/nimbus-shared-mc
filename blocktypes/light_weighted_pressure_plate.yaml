@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821536
+  date: 2026-01-31T01:05:36.000+00:00
+_schema: 1.0.0
+blockId: light_weighted_pressure_plate
+createdAt: 2026-01-31T01:05:36.597+00:00
+enabled: true
+publicData:
+  _id: light_weighted_pressure_plate
+  description: Minecraft Light Weighted Pressure Plate
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/light_weighted_pressure_plate.png
+            transparent: false
+  title: Light Weighted Pressure Plate
+  type: UTILITY
+updatedAt: 2026-01-31T01:05:36.597+00:00
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802893
+  date: 2026-01-30T19:54:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:53.806+00:00
+createdBy: editor
+enabled: true
+name: campfire.png
+path: textures/old1/campfire.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset depicts a warm, glowing campfire with bright\
+    \ orange and yellow flames at its center, surrounded by darker, indistinct shapes\
+    \ that suggest logs or earth, serving as a source of light and a potential resting\
+    \ point."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Campfire texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 945
+storageId: 57838fc5-b01c-427b-af3b-c319117e82af
+worldId: '@shared:m'

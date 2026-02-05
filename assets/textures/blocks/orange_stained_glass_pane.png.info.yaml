@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813772
+  date: 2026-01-30T22:56:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:56:12.689+00:00
+createdBy: AI-Generator
+enabled: true
+name: orange_stained_glass_pane.png
+path: textures/blocks/orange_stained_glass_pane.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a square-tiled orange stained glass pane, featuring\
+    \ a warm, translucent peachy-orange hue with subtle grid lines suggesting individual\
+    \ glass sections, suitable for architectural elements or decorative windows in\
+    \ a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Orange Stained Glass Pane block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 840
+storageId: a7e31972-009e-4cdc-80e2-6bdf5125411a
+worldId: '@shared:m'

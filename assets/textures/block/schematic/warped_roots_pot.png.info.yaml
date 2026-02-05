@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.050+00:00
+createdBy: editor
+enabled: true
+name: warped_roots_pot.png
+path: textures/block/schematic/warped_roots_pot.png
+publicData:
+  category: textures
+  description: "This game asset displays a dark purple, spiky cluster of warped roots,\
+    \ possibly growing from or forming a pot, with luminous highlights suggesting\
+    \ a magical or otherworldly plant."
+  extension: .png
+  mimeType: image/png
+size: 261
+storageId: d04ef665-2832-4b92-a57f-3dd4f1d9330c
+worldId: '@shared:m'

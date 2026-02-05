@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.990+00:00
+createdBy: editor
+enabled: true
+name: mossy_stone_bricks.png
+path: textures/block/schematic/mossy_stone_bricks.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts rough, rectangular brown-grey stone\
+    \ bricks partially covered by vibrant green moss or vines, suggesting an aged\
+    \ or natural game environment block."
+  extension: .png
+  mimeType: image/png
+size: 330
+storageId: a093a407-ee99-4572-b6e7-b09c2973a430
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820452
+  date: 2026-01-31T00:47:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:47:32.762+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_copper_grate.png
+path: textures/blocks/weathered_copper_grate.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating pattern of a weathered copper grate,\
+    \ featuring a warm reddish-brown color palette with subtle textural variations,\
+    \ forming a metallic grid suitable for environmental decoration or drainage elements\
+    \ in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Copper Grate block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 892
+storageId: a206f705-f4b8-4e86-812e-9dcd54aa89e6
+worldId: '@shared:m'

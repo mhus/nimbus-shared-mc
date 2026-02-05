@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807017
+  date: 2026-01-30T21:03:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:03:37.289+00:00
+createdBy: AI-Generator
+enabled: true
+name: calibrated_sculk_sensor.png
+path: textures/blocks/calibrated_sculk_sensor.png
+publicData:
+  author: DALL-E
+  description: "The image shows a heavily blurred grid of warm, earthy brown and orange\
+    \ tones, making it impossible to discern the distinct features of what is presumably\
+    \ a calibrated sculk sensor game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Calibrated Sculk Sensor block (TOP side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 896
+storageId: 187a64d9-a6f1-4925-b3de-e9cdda36761f
+worldId: '@shared:m'

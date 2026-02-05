@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.358+00:00
+createdBy: editor
+enabled: true
+name: itemframe_border.png
+path: textures/block/schematic/itemframe_border.png
+publicData:
+  category: textures
+  description: "This asset depicts a blurry, earthy brown rectangular border, featuring\
+    \ subtle shading that suggests a beveled or textured wooden frame for an in-game\
+    \ item."
+  extension: .png
+  mimeType: image/png
+size: 304
+storageId: edc1d1d9-4e3b-42b0-99d4-f6c86e767afa
+worldId: '@shared:m'

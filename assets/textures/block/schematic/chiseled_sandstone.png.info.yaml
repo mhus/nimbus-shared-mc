@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.417+00:00
+createdBy: editor
+enabled: true
+name: chiseled_sandstone.png
+path: textures/block/schematic/chiseled_sandstone.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a square block of light brown or\
+    \ tan chiseled sandstone, featuring a darker, recessed carving of a bird-like\
+    \ creature, possibly a phoenix or a griffin, at its center, designed as a decorative\
+    \ building material."
+  extension: .png
+  mimeType: image/png
+size: 287
+storageId: 477d59ec-9a07-4893-8524-b30fb31b2cd2
+worldId: '@shared:m'

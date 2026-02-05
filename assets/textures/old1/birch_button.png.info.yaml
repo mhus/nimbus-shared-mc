@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802806
+  date: 2026-01-30T19:53:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:26.755+00:00
+createdBy: editor
+enabled: true
+name: birch_button.png
+path: textures/old1/birch_button.png
+publicData:
+  author: DALL-E
+  description: "This pixelated, light blue-grey and white mottled circular asset represents\
+    \ a birch wood button, likely for crafting or UI interaction."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Birch Button texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 724
+storageId: c20582a0-90ad-43f5-a57a-ff73844ddeed
+worldId: '@shared:m'

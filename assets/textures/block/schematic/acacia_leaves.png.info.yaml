@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762031
+  date: 2026-01-30T08:33:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:51.956+00:00
+createdBy: editor
+enabled: true
+name: acacia_leaves.png
+path: textures/block/schematic/acacia_leaves.png
+publicData:
+  category: textures
+  description: "This asset displays a blurred, repeating pattern of irregular shapes\
+    \ in shades of olive green, dark green, and light brown, representing a textured\
+    \ block of acacia leaves for a game environment."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: e27dcc2e-0a68-4e0a-8949-e5b56754a197
+worldId: '@shared:m'

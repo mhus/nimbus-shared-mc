@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.424+00:00
+createdBy: editor
+enabled: true
+name: redstone_dust_dot.png
+path: textures/block/schematic/redstone_dust_dot.png
+publicData:
+  category: textures
+  description: "This pixelated icon depicts a glowing orange-red dot at its center,\
+    \ surrounded by a white cross shape, representing a powered single redstone dust\
+    \ particle or connection point."
+  extension: .png
+  mimeType: image/png
+size: 258
+storageId: a6be45de-0cdf-438a-a35b-178d49bbf326
+worldId: '@shared:m'

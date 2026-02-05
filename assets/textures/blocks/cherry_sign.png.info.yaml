@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807475
+  date: 2026-01-30T21:11:15.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:11:15.662+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_sign.png
+path: textures/blocks/cherry_sign.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry game asset features prominent horizontal stripes\
+    \ of red and white, visually suggesting a simplified or distant depiction of a\
+    \ cherry sign despite its lack of clear detail."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Sign block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 613
+storageId: fc689efe-ec12-4a7a-9a1d-ac38a7261a5d
+worldId: '@shared:m'

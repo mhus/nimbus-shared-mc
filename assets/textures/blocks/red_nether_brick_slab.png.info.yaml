@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816515
+  date: 2026-01-30T23:41:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:41:55.773+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_nether_brick_slab.png
+path: textures/blocks/red_nether_brick_slab.png
+publicData:
+  author: DALL-E
+  description: "The image displays a reddish-orange textured slab, featuring a repeating\
+    \ grid pattern of darker, slightly recessed squares, characteristic of red nether\
+    \ bricks from a block-based game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Nether Brick Slab block (TOP side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 763
+storageId: cf7477c6-7618-4b8d-9d55-f493854c9e5e
+worldId: '@shared:m'

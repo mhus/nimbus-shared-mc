@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802879
+  date: 2026-01-30T19:54:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:39.215+00:00
+createdBy: editor
+enabled: true
+name: brown_terracotta.png
+path: textures/old1/brown_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset displays a grid pattern of reddish-brown\
+    \ and terracotta squares, suggesting a textured block or building material like\
+    \ terracotta bricks for game environments."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brown Terracotta texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 905
+storageId: 4d28532d-def0-47b1-94a2-533b3a9c261e
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805197
+  date: 2026-01-30T20:33:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:33:17.981+00:00
+createdBy: AI-Generator
+enabled: true
+name: beacon.png
+path: textures/blocks/beacon.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a vertical stack of glowing, rectangular\
+    \ segments, featuring a gradient of colors from light blue and purple at the top,\
+    \ through orange and green in the middle, to red at the base, likely representing\
+    \ a multi-status or power-level beacon."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Beacon block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 946
+storageId: b35cb39f-cb37-4f22-b78c-2e1658e872b5
+worldId: '@shared:m'

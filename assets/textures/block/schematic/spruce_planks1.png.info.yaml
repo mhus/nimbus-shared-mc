@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.759+00:00
+createdBy: editor
+enabled: true
+name: spruce_planks1.png
+path: textures/block/schematic/spruce_planks1.png
+publicData:
+  category: textures
+  description: "This game asset displays a seamless texture of dark brown spruce planks,\
+    \ featuring subtle horizontal lines and lighter wood grain details, suitable for\
+    \ crafting or building in a game environment."
+  extension: .png
+  mimeType: image/png
+size: 273
+storageId: bc1a7809-7c25-4678-a858-9432092bcf4e
+worldId: '@shared:m'

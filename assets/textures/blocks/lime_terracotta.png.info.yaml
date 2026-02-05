@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812921
+  date: 2026-01-30T22:42:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:42:01.224+00:00
+createdBy: AI-Generator
+enabled: true
+name: lime_terracotta.png
+path: textures/blocks/lime_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This seamless game texture features a repeating grid of softly blurred\
+    \ squares, transitioning from a warm orange-brown terracotta to a luminous golden\
+    \ yellow, ideal for architectural blocks or decorative flooring."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Lime Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 681
+storageId: ad6b81ad-625c-4d5d-8889-3dbe6178b890
+worldId: '@shared:m'

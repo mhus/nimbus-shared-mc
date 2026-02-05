@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802900
+  date: 2026-01-30T19:55:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:00.404+00:00
+createdBy: editor
+enabled: true
+name: carrots.png
+path: textures/old1/carrots.png
+publicData:
+  author: DALL-E
+  description: "This blurred game asset features a repeating pattern of bright orange,\
+    \ roughly rectangular shapes, likely representing carrots, against a dark green\
+    \ background, possibly depicting a crop field or harvested items."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Carrots texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 936
+storageId: c661e3f0-1fbe-444f-8e6c-3165c67d068b
+worldId: '@shared:m'

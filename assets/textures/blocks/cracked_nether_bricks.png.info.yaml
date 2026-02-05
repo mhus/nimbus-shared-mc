@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808552
+  date: 2026-01-30T21:29:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:29:12.433+00:00
+createdBy: AI-Generator
+enabled: true
+name: cracked_nether_bricks.png
+path: textures/blocks/cracked_nether_bricks.png
+publicData:
+  author: DALL-E
+  description: "A blurry, repeating texture displays dark reddish-brown bricks with\
+    \ darker grey lines and spots, forming a visual representation of cracked nether\
+    \ bricks for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cracked Nether Bricks block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 740
+storageId: 0d0912b8-51bf-4903-8d78-e8dbd9a04d93
+worldId: '@shared:m'

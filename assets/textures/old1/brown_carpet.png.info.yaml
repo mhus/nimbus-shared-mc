@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802870
+  date: 2026-01-30T19:54:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:30.512+00:00
+createdBy: editor
+enabled: true
+name: brown_carpet.png
+path: textures/old1/brown_carpet.png
+publicData:
+  author: DALL-E
+  description: "This asset features a tileable, dark reddish-brown carpet texture\
+    \ with subtle variations in tone, suitable for flooring in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brown Carpet texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 802
+storageId: ad4fd75f-0463-48b8-9029-4ca4096402a1
+worldId: '@shared:m'

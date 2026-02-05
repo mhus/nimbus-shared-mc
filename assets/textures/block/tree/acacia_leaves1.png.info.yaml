@@ -1,0 +1,25 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029172
+  date: 2026-01-21T20:59:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:59:32.370+00:00
+createdBy: editor
+enabled: true
+name: acacia_leaves1.png
+path: textures/block/tree/acacia_leaves1.png
+publicData:
+  category: textures
+  color: "#4f4d33"
+  description: "The image shows a blurred texture pattern of light-brown, roughly\
+    \ square shapes against a dark background, likely representing acacia leaves.\
+    \  The blurred effect suggests it's intended to be used at a distance or as part\
+    \ of a layered texture."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 255
+storageId: cc77d57e-f7de-4153-9920-af72f18bfce9
+worldId: '@shared:m'

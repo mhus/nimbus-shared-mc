@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.558+00:00
+createdBy: editor
+enabled: true
+name: white_stained_glass.png
+path: textures/block/schematic/white_stained_glass.png
+publicData:
+  category: textures
+  description: "A pixelated game asset depicts a square block with a bright, irregular\
+    \ off-white central area, suggestive of white stained glass, framed by a dark\
+    \ grey border with subtle white corner highlights."
+  extension: .png
+  mimeType: image/png
+size: 272
+storageId: fd1f0814-3568-4489-aaff-8d96d08b2bac
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.521+00:00
+createdBy: editor
+enabled: true
+name: smithing_table_top.png
+path: textures/block/schematic/smithing_table_top.png
+publicData:
+  category: textures
+  description: "This asset depicts a blurry, dark grey textured surface with subtle,\
+    \ indistinct square patterns, likely representing the rugged top of a smithing\
+    \ table in a blocky game."
+  extension: .png
+  mimeType: image/png
+size: 227
+storageId: 5ea7413b-9e24-4436-808e-b5743437f715
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821521
+  date: 2026-01-31T01:05:21.000+00:00
+_schema: 1.0.0
+blockId: light_blue_banner
+createdAt: 2026-01-31T01:05:21.953+00:00
+enabled: true
+publicData:
+  _id: light_blue_banner
+  description: Minecraft Light Blue Banner
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/banner/light_blue.png
+            transparent: false
+  title: Light Blue Banner
+  type: DECORATION
+updatedAt: 2026-01-31T01:05:21.953+00:00
+worldId: '@shared:m'

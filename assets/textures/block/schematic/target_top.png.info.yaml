@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.414+00:00
+createdBy: editor
+enabled: true
+name: target_top.png
+path: textures/block/schematic/target_top.png
+publicData:
+  category: textures
+  description: "This asset depicts a stylized target with red concentric octagonal\
+    \ rings and a central square, all rendered as an outline against a blurred light\
+    \ brown background with subtle vertical wood grain."
+  extension: .png
+  mimeType: image/png
+size: 303
+storageId: e4110b84-3dac-40d3-b03b-602a43828da7
+worldId: '@shared:m'

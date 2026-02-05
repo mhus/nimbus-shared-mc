@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818631
+  date: 2026-01-31T00:17:11.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:17:11.987+00:00
+createdBy: AI-Generator
+enabled: true
+name: stripped_acacia_wood.png
+path: textures/blocks/stripped_acacia_wood.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a light brown and orange-tan wood block texture,\
+    \ featuring subtle patterns suitable for stripped acacia wood used in crafting\
+    \ or building within a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stripped Acacia Wood block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 866
+storageId: 2e87e235-d4ba-4a97-ba9a-0e516c66227a
+worldId: '@shared:m'

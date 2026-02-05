@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802893
+  date: 2026-01-30T19:54:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:53.668+00:00
+createdBy: editor
+enabled: true
+name: campfire-1.png
+path: textures/old1/campfire-1.png
+publicData:
+  author: DALL-E
+  description: "This pixelated, top-down asset depicts a warm orange and red campfire\
+    \ surrounded by green foliage, with subtle light blue paths extending outwards\
+    \ on a dark background, suggesting a resting point in a natural setting."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Campfire texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 839
+storageId: cb106c7d-92a2-424f-86b1-3fc1eb1ca142
+worldId: '@shared:m'

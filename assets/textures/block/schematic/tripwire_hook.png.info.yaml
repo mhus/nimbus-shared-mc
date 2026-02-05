@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.671+00:00
+createdBy: editor
+enabled: true
+name: tripwire_hook.png
+path: textures/block/schematic/tripwire_hook.png
+publicData:
+  category: textures
+  description: "This pixel art asset shows a tripwire hook, composed of a dark gray,\
+    \ square-shaped attachment with a central eye, mounted on a slender light brown\
+    \ wooden pole."
+  extension: .png
+  mimeType: image/png
+size: 234
+storageId: 91052f8f-1261-4a11-a618-244ea61f084a
+worldId: '@shared:m'

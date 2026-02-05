@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812590
+  date: 2026-01-30T22:36:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:36:30.592+00:00
+createdBy: AI-Generator
+enabled: true
+name: jack_o_lantern.png
+path: textures/blocks/jack_o_lantern.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurry, repeating pattern of horizontal bands\
+    \ in varying shades of tan and brown, featuring subtle lighter rectangular highlights,\
+    \ resembling a generic textured background or placeholder tile."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Jack O Lantern block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 811
+storageId: 6f6698b5-2a6b-4d78-bcc4-c52759c949d6
+worldId: '@shared:m'

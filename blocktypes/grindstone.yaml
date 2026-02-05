@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821489
+  date: 2026-01-31T01:04:49.000+00:00
+_schema: 1.0.0
+blockId: grindstone
+createdAt: 2026-01-31T01:04:49.560+00:00
+enabled: true
+publicData:
+  _id: grindstone
+  description: Minecraft Grindstone
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/grindstone.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/grindstone.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/grindstone.png
+            transparent: false
+  title: Grindstone
+  type: UTILITY
+updatedAt: 2026-01-31T01:04:49.560+00:00
+worldId: '@shared:m'

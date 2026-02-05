@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821591
+  date: 2026-01-31T01:06:31.000+00:00
+_schema: 1.0.0
+blockId: oak_trapdoor
+createdAt: 2026-01-31T01:06:31.504+00:00
+enabled: true
+publicData:
+  _id: oak_trapdoor
+  description: Minecraft Oak Trapdoor
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/oak_trapdoor.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/oak_trapdoor.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/oak_trapdoor.png
+            transparent: false
+  title: Oak Trapdoor
+  type: UTILITY
+updatedAt: 2026-01-31T01:06:31.504+00:00
+worldId: '@shared:m'

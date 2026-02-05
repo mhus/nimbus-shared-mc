@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802754
+  date: 2026-01-30T19:52:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:34.956+00:00
+createdBy: editor
+enabled: true
+name: bamboo_sign.png
+path: textures/old1/bamboo_sign.png
+publicData:
+  author: DALL-E
+  description: "This pixel art asset depicts a rustic, rectangular sign or scroll\
+    \ with a light brown main panel framed by darker brown, cylindrical bamboo-like\
+    \ poles on the sides, capped with reddish details, designed to display in-game\
+    \ information."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bamboo Sign texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 832
+storageId: 983d1d20-6213-4b1e-8168-74d548a7ecdf
+worldId: '@shared:m'

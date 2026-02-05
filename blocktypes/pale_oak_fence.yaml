@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821615
+  date: 2026-01-31T01:06:55.000+00:00
+_schema: 1.0.0
+blockId: pale_oak_fence
+createdAt: 2026-01-31T01:06:55.012+00:00
+enabled: true
+publicData:
+  _id: pale_oak_fence
+  description: Minecraft Pale Oak Fence
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/pale_oak_fence.png
+            transparent: false
+  title: Pale Oak Fence
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:06:55.012+00:00
+worldId: '@shared:m'

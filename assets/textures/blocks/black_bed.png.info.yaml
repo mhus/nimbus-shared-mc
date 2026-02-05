@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805685
+  date: 2026-01-30T20:41:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:41:25.545+00:00
+createdBy: AI-Generator
+enabled: true
+name: black_bed.png
+path: textures/blocks/black_bed.png
+publicData:
+  author: DALL-E
+  description: "The image displays a blurry, grayscale grid pattern composed of light\
+    \ and dark squares, which, based on the filename, is intended to represent a black\
+    \ bed asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Black Bed block (TOP_HEAD side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 796
+storageId: e0e1baea-acb3-44a5-b775-b93309d5a118
+worldId: '@shared:m'

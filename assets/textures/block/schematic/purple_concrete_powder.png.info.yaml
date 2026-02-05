@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.194+00:00
+createdBy: editor
+enabled: true
+name: purple_concrete_powder.png
+path: textures/block/schematic/purple_concrete_powder.png
+publicData:
+  category: textures
+  description: "A square game asset features a mottled, medium purple texture with\
+    \ subtle variations, representing purple concrete powder used as a building material."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: d16ff281-d63c-4ab2-a7b3-7aea5d20d103
+worldId: '@shared:m'

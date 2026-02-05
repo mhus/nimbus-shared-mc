@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805459
+  date: 2026-01-30T20:37:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:37:39.608+00:00
+createdBy: AI-Generator
+enabled: true
+name: birch_log.png
+path: textures/blocks/birch_log.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry image features a repeating pattern\
+    \ of light brown and beige horizontal bands with subtle reddish-orange accents,\
+    \ likely representing a stylized birch wood log or planks for a game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Birch Log block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 902
+storageId: e92ea68b-1404-4999-a898-fb0ac684608c
+worldId: '@shared:m'

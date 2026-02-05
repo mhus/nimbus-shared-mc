@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817215
+  date: 2026-01-30T23:53:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:53:35.772+00:00
+createdBy: AI-Generator
+enabled: true
+name: sandstone_wall.png
+path: textures/blocks/sandstone_wall.png
+publicData:
+  author: DALL-E
+  description: "This blurred, reddish-brown textured image features a faint grid pattern\
+    \ and a prominent light horizontal stripe, suggesting a stylized sandstone wall\
+    \ or ground tile."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Sandstone Wall block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 785
+storageId: cc38233d-046b-4391-a865-0a29e7127a4d
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.714+00:00
+createdBy: editor
+enabled: true
+name: oak_door_top.png
+path: textures/block/schematic/oak_door_top.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the upper half of a wooden door, featuring\
+    \ a brown frame with four green square panels, a small central brown knob, and\
+    \ a dark vertical line on the left, suggesting a windowed or paneled design."
+  extension: .png
+  mimeType: image/png
+size: 312
+storageId: 17644158-2e2f-45b7-8aad-9f75a1e24d67
+worldId: '@shared:m'

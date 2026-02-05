@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814918
+  date: 2026-01-30T23:15:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:15:18.666+00:00
+createdBy: AI-Generator
+enabled: true
+name: pink_wool.png
+path: textures/blocks/pink_wool.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a soft, diffuse pink texture with subtle\
+    \ lighter highlights, characteristic of a pixelated block of pink wool used for\
+    \ building or crafting in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pink Wool block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 807
+storageId: 13518a7a-0774-4167-9346-0eb4e2834aee
+worldId: '@shared:m'

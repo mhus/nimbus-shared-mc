@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802879
+  date: 2026-01-30T19:54:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:39.171+00:00
+createdBy: editor
+enabled: true
+name: brown_stained_glass.png
+path: textures/old1/brown_stained_glass.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a repeating grid pattern of dark brown squares\
+    \ outlined by lighter brown lines, creating the appearance of a translucent brown\
+    \ stained glass block or textured window pane for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brown Stained Glass texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 958
+storageId: 4ba4488a-7357-4ef3-9be7-2159a9a61df2
+worldId: '@shared:m'

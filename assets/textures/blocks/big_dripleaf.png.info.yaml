@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805321
+  date: 2026-01-30T20:35:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:35:21.622+00:00
+createdBy: AI-Generator
+enabled: true
+name: big_dripleaf.png
+path: textures/blocks/big_dripleaf.png
+publicData:
+  author: DALL-E
+  description: "The image displays an extremely blurry grid pattern of soft, alternating\
+    \ light green and muted red squares, offering no discernible details of a specific\
+    \ game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Big Dripleaf block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 847
+storageId: 26dee38a-2273-4b97-8960-1bad6632573e
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812154
+  date: 2026-01-30T22:29:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:29:14.140+00:00
+createdBy: AI-Generator
+enabled: true
+name: heavy_weighted_pressure_plate.png
+path: textures/blocks/heavy_weighted_pressure_plate.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a sturdy, grey, metallic-textured pressure\
+    \ plate, depicted as a flat, square floor panel intended to activate only when\
+    \ a heavy object or character applies sufficient weight."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Heavy Weighted Pressure Plate block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 695
+storageId: 6fd4c12c-4328-4cc4-a85d-5ca33dc97e80
+worldId: '@shared:m'

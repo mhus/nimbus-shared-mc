@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821409
+  date: 2026-01-31T01:03:29.000+00:00
+_schema: 1.0.0
+blockId: dark_oak_leaves
+createdAt: 2026-01-31T01:03:29.986+00:00
+enabled: true
+publicData:
+  _id: dark_oak_leaves
+  description: Minecraft Dark Oak Leaves
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: textures/block/tree/dark_oak_leaves.png
+            transparent: false
+  title: Dark Oak Leaves
+  type: PLANT
+updatedAt: 2026-01-31T01:03:29.986+00:00
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813356
+  date: 2026-01-30T22:49:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:49:16.085+00:00
+createdBy: AI-Generator
+enabled: true
+name: oak_sapling.png
+path: textures/blocks/oak_sapling.png
+publicData:
+  author: DALL-E
+  description: "The image presents a blurred, abstract pattern composed of horizontal\
+    \ bands in warm shades of orange, peach, and soft pink, creating a luminous, gradient-like\
+    \ texture suitable for a background or overlay."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oak Sapling block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 889
+storageId: 10f0e57b-9184-4326-abdc-cbf2c2e4f4d8
+worldId: '@shared:m'

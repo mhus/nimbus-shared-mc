@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.614+00:00
+createdBy: editor
+enabled: true
+name: carved_pumpkin.png
+path: textures/block/schematic/carved_pumpkin.png
+publicData:
+  category: textures
+  description: "A pixelated orange pumpkin block features a carved, dark brown jack-o'-lantern\
+    \ face with two triangular eyes, a small square nose, and a wide jagged smile,\
+    \ ideal for Halloween-themed game environments."
+  extension: .png
+  mimeType: image/png
+size: 316
+storageId: b0a4f458-bf47-4ab9-b492-a3137cb1163b
+worldId: '@shared:m'

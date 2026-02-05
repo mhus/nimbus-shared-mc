@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807497
+  date: 2026-01-30T21:11:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:11:37.500+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_slab.png
+path: textures/blocks/cherry_slab.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset features a repeating grid pattern\
+    \ of bright red and lighter pinkish-red squares interspersed with white, suggesting\
+    \ a tiled texture for a cherry-themed slab or building block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Slab block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 787
+storageId: 0fb9c360-2adc-4ac6-8fe2-1cc7d659d0af
+worldId: '@shared:m'

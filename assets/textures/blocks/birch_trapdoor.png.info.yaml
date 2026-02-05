@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805609
+  date: 2026-01-30T20:40:09.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:40:09.605+00:00
+createdBy: AI-Generator
+enabled: true
+name: birch_trapdoor.png
+path: textures/blocks/birch_trapdoor.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a grid of reddish-brown and light cream squares,\
+    \ each with a soft gradient, forming a stylized wooden texture suitable for a\
+    \ birch trapdoor."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Birch Trapdoor block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 886
+storageId: 4e1e60c5-e967-43fa-9130-89a6f9bfa416
+worldId: '@shared:m'

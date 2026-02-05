@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804603
+  date: 2026-01-30T20:23:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:23:23.821+00:00
+createdBy: AI-Generator
+enabled: true
+name: andesite.png
+path: textures/blocks/andesite.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a reddish-brown, subtly textured block, featuring\
+    \ a faint grid pattern of darker specks, designed to represent a natural stone\
+    \ like andesite for in-game environments."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Andesite block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 731
+storageId: b7eb6862-3ac7-4c75-93a8-5dddb6af5e92
+worldId: '@shared:m'

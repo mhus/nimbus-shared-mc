@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804986
+  date: 2026-01-30T20:29:46.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:29:46.710+00:00
+createdBy: AI-Generator
+enabled: true
+name: bamboo_sapling.png
+path: textures/blocks/bamboo_sapling.png
+publicData:
+  author: DALL-E
+  description: "The image displays a series of six blurry, horizontal bands, alternating\
+    \ between a warm reddish-orange and a lighter yellowish-green, creating a soft,\
+    \ striped pattern that appears to be a generic textured background."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bamboo Sapling block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 881
+storageId: 0e85f90e-44ef-4fca-aaaa-730a9ab55cfa
+worldId: '@shared:m'

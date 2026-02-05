@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812397
+  date: 2026-01-30T22:33:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:33:17.664+00:00
+createdBy: AI-Generator
+enabled: true
+name: infested_mossy_stone_bricks.png
+path: textures/blocks/infested_mossy_stone_bricks.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset features a repeating texture of light grey\
+    \ stone bricks significantly covered by patches of vibrant green moss, ideal for\
+    \ an aged or 'infested' building material in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Infested Mossy Stone Bricks block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 843
+storageId: 7589b042-6de9-42b8-9f9c-426d96c6cd93
+worldId: '@shared:m'

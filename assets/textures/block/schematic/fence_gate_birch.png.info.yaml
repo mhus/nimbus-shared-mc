@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.064+00:00
+createdBy: editor
+enabled: true
+name: fence_gate_birch.png
+path: textures/block/schematic/fence_gate_birch.png
+publicData:
+  category: textures
+  description: "This pixelated asset depicts a light warm brown birch fence gate,\
+    \ composed of two symmetrical vertical sections, each featuring three horizontal\
+    \ bars, designed to allow passage through a fence."
+  extension: .png
+  mimeType: image/png
+size: 324
+storageId: 5fe10ff7-5766-432a-9552-34ae26b8d224
+worldId: '@shared:m'

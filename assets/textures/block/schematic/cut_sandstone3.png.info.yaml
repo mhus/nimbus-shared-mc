@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.937+00:00
+createdBy: editor
+enabled: true
+name: cut_sandstone3.png
+path: textures/block/schematic/cut_sandstone3.png
+publicData:
+  category: textures
+  description: "This asset features a seamless pattern of light brown to reddish-brown\
+    \ rectangular blocks, creating the appearance of cut sandstone, ideal for a tileable\
+    \ wall or floor texture in a game."
+  extension: .png
+  mimeType: image/png
+size: 272
+storageId: 251eff50-f09e-40b0-a9db-9d56d8e1874e
+worldId: '@shared:m'

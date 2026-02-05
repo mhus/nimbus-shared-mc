@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.567+00:00
+createdBy: editor
+enabled: true
+name: crimson_door_top.png
+path: textures/block/schematic/crimson_door_top.png
+publicData:
+  category: textures
+  description: "This pixelated asset displays the top section of a crimson-red door,\
+    \ featuring a faint brick-like texture and three evenly spaced, dark green, rounded\
+    \ shapes, likely small windows or decorative elements."
+  extension: .png
+  mimeType: image/png
+size: 324
+storageId: 612257d4-b17b-4203-b693-e1ace94cd6a2
+worldId: '@shared:m'

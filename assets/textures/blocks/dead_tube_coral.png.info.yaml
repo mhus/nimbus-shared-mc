@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810039
+  date: 2026-01-30T21:53:59.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:53:59.481+00:00
+createdBy: AI-Generator
+enabled: true
+name: dead_tube_coral.png
+path: textures/blocks/dead_tube_coral.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a highly blurred and faded representation of dead\
+    \ tube coral, rendered in muted reddish-pink and off-white tones, suggesting a\
+    \ bleached, textured underwater environmental prop."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dead Tube Coral block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 889
+storageId: 1ad0f2ec-7864-440f-b1cd-d95ce99fe2bd
+worldId: '@shared:m'

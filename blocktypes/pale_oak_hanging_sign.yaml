@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821616
+  date: 2026-01-31T01:06:56.000+00:00
+_schema: 1.0.0
+blockId: pale_oak_hanging_sign
+createdAt: 2026-01-31T01:06:56.058+00:00
+enabled: true
+publicData:
+  _id: pale_oak_hanging_sign
+  description: Minecraft Pale Oak Hanging Sign
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/pale_oak_hanging_sign.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/pale_oak_hanging_sign.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/pale_oak_hanging_sign.png
+            transparent: false
+  title: Pale Oak Hanging Sign
+  type: UTILITY
+updatedAt: 2026-01-31T01:06:56.058+00:00
+worldId: '@shared:m'

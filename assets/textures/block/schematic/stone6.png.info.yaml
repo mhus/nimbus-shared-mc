@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.183+00:00
+createdBy: editor
+enabled: true
+name: stone6.png
+path: textures/block/schematic/stone6.png
+publicData:
+  category: textures
+  description: "This tileable texture features a repeating pattern of softly rendered,\
+    \ muted brown and gray rectangular stone blocks, designed for game environment\
+    \ surfaces like walls or paths."
+  extension: .png
+  mimeType: image/png
+size: 316
+storageId: 5ba99450-c5c7-43dd-94f4-7be81cafb8f5
+worldId: '@shared:m'

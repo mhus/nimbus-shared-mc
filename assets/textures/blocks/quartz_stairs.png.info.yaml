@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816245
+  date: 2026-01-30T23:37:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:37:25.770+00:00
+createdBy: AI-Generator
+enabled: true
+name: quartz_stairs.png
+path: textures/blocks/quartz_stairs.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating pattern of blurry horizontal bands,\
+    \ transitioning from a soft, light pink to a slightly deeper, muted reddish-pink,\
+    \ likely serving as a placeholder or stylized texture for quartz stairs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Quartz Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 545
+storageId: 07df4c1d-aa49-46f3-be99-deb60969328e
+worldId: '@shared:m'

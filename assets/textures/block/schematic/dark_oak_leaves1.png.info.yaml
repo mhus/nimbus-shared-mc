@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.298+00:00
+createdBy: editor
+enabled: true
+name: dark_oak_leaves1.png
+path: textures/block/schematic/dark_oak_leaves1.png
+publicData:
+  category: textures
+  description: "This game asset presents a tileable, pixelated texture of dark green\
+    \ foliage, depicting dense clusters of leaves in various organic shapes and deep\
+    \ shades of green, likely representing dark oak leaves for environmental decoration."
+  extension: .png
+  mimeType: image/png
+size: 288
+storageId: e6c6db2e-f923-4ace-b41e-6ad99bdd972f
+worldId: '@shared:m'

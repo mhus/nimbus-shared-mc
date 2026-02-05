@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.131+00:00
+createdBy: editor
+enabled: true
+name: pumpkin_stem.png
+path: textures/block/schematic/pumpkin_stem.png
+publicData:
+  category: textures
+  description: "This game asset displays a softly rendered, pale yellowish-green,\
+    \ vertical pumpkin stem, appearing slightly irregular against a muted olive green\
+    \ background, intended to cap a pumpkin model."
+  extension: .png
+  mimeType: image/png
+size: 268
+storageId: 77d00d2b-9702-4128-b9c6-6d40585c934c
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821462
+  date: 2026-01-31T01:04:22.000+00:00
+_schema: 1.0.0
+blockId: fire_coral_fan
+createdAt: 2026-01-31T01:04:22.309+00:00
+enabled: true
+publicData:
+  _id: fire_coral_fan
+  description: Minecraft Fire Coral Fan
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:textures/block/fire_coral_fan.png
+            transparent: false
+  title: Fire Coral Fan
+  type: BLOCK
+updatedAt: 2026-01-31T01:04:22.309+00:00
+worldId: '@shared:m'

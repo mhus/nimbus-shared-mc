@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.371+00:00
+createdBy: editor
+enabled: true
+name: lectern_sides.png
+path: textures/block/schematic/lectern_sides.png
+publicData:
+  category: textures
+  description: "This blurry, sepia-toned image depicts the textured side panel of\
+    \ a wooden lectern, featuring indistinct vertical lines that suggest structural\
+    \ details or decorative carving."
+  extension: .png
+  mimeType: image/png
+size: 228
+storageId: 04ce1bb8-e7f9-4311-a393-8c55150588a9
+worldId: '@shared:m'

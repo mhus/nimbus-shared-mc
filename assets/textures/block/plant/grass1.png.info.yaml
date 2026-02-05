@@ -1,0 +1,23 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769028895
+  date: 2026-01-21T20:54:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:54:55.352+00:00
+createdBy: editor
+enabled: true
+name: grass1.png
+path: textures/block/plant/grass1.png
+publicData:
+  category: textures
+  color: "#d3cfc7"
+  description: "The image shows a pixelated, stylized tuft of grass or wheat. It features\
+    \ a light brown or beige color palette, suggesting a dry or stylized aesthetic."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 261
+storageId: 66d2c962-e165-4572-87b2-1114cd0845f1
+worldId: '@shared:m'

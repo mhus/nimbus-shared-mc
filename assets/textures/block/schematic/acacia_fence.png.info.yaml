@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762031
+  date: 2026-01-30T08:33:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:51.938+00:00
+createdBy: editor
+enabled: true
+name: acacia_fence.png
+path: textures/block/schematic/acacia_fence.png
+publicData:
+  category: textures
+  description: "This blurry, reddish-brown pixel art texture, likely representing\
+    \ an acacia wood fence from a game, features warm orange and brown vertical segments,\
+    \ suggesting a building block or barrier."
+  extension: .png
+  mimeType: image/png
+size: 267
+storageId: dd752cf5-b4f1-436e-848b-855c64e06e24
+worldId: '@shared:m'

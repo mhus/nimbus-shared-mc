@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820927
+  date: 2026-01-31T00:55:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:55:27.878+00:00
+createdBy: AI-Generator
+enabled: true
+name: wither_skeleton_skull.png
+path: textures/blocks/wither_skeleton_skull.png
+publicData:
+  author: DALL-E
+  description: "A blurred, grid-like pattern composed of repeating soft squares in\
+    \ varying shades of desaturated blue-grey, resembling a generic texture or placeholder\
+    \ background."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Wither Skeleton Skull block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 728
+storageId: 35a46526-ff6d-49bb-bb1a-0fcc0b322230
+worldId: '@shared:m'

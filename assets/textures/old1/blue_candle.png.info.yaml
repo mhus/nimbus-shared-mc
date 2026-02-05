@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802841
+  date: 2026-01-30T19:54:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:01.798+00:00
+createdBy: editor
+enabled: true
+name: blue_candle.png
+path: textures/old1/blue_candle.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a small, dark blue candle with a\
+    \ vibrant, glowing light blue flame flickering at its top, serving as an atmospheric\
+    \ light source or decorative item."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Candle texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 956
+storageId: 218099a8-bdda-4196-9db6-5e82cecd3054
+worldId: '@shared:m'

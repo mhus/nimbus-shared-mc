@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820892
+  date: 2026-01-31T00:54:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:54:52.510+00:00
+createdBy: AI-Generator
+enabled: true
+name: white_wool.png
+path: textures/blocks/white_wool.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a square, white block with a subtly textured,\
+    \ fuzzy appearance, representing a white wool block commonly found in voxel-based\
+    \ games."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a White Wool block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 599
+storageId: 2e784842-7fe2-48ac-8cf1-582fbb3805de
+worldId: '@shared:m'

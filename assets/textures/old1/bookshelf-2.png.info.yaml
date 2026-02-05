@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802856
+  date: 2026-01-30T19:54:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:16.592+00:00
+createdBy: editor
+enabled: true
+name: bookshelf-2.png
+path: textures/old1/bookshelf-2.png
+publicData:
+  author: DALL-E
+  description: "This blurry pixel art asset depicts a wooden bookshelf with multiple\
+    \ rectangular shelves filled with various colored books, serving as a decorative\
+    \ or interactive background element in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bookshelf texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 912
+storageId: 22d01616-e867-418b-b0c8-5d81af035be0
+worldId: '@shared:m'

@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821415
+  date: 2026-01-31T01:03:35.000+00:00
+_schema: 1.0.0
+blockId: daylight_detector
+createdAt: 2026-01-31T01:03:35.202+00:00
+enabled: true
+publicData:
+  _id: daylight_detector
+  description: Minecraft Daylight Detector
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/daylight_detector.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/daylight_detector.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/daylight_detector.png
+            transparent: false
+  title: Daylight Detector
+  type: UTILITY
+updatedAt: 2026-01-31T01:03:35.202+00:00
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821688
+  date: 2026-01-31T01:08:08.000+00:00
+_schema: 1.0.0
+blockId: purpur_slab
+createdAt: 2026-01-31T01:08:08.198+00:00
+enabled: true
+publicData:
+  _id: purpur_slab
+  description: Minecraft Purpur Slab
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/purpur_slab.png
+            transparent: false
+  title: Purpur Slab
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:08:08.198+00:00
+worldId: '@shared:m'

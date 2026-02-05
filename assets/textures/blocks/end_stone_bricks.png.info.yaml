@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811041
+  date: 2026-01-30T22:10:41.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:10:41.130+00:00
+createdBy: AI-Generator
+enabled: true
+name: end_stone_bricks.png
+path: textures/blocks/end_stone_bricks.png
+publicData:
+  author: DALL-E
+  description: "Muted orange-brown pixelated bricks form a grid pattern, representing\
+    \ an End Stone Bricks building block texture for a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a End Stone Bricks block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 898
+storageId: fc5f9a06-6831-40f1-a344-afdb81427ff7
+worldId: '@shared:m'

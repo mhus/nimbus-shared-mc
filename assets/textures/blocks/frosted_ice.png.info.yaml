@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811227
+  date: 2026-01-30T22:13:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:13:47.180+00:00
+createdBy: AI-Generator
+enabled: true
+name: frosted_ice.png
+path: textures/blocks/frosted_ice.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating, soft grid pattern of glowing white\
+    \ squares against a light blue background, evoking the visual texture of frosted\
+    \ ice or a diffused light source, ideal for a game environment or UI element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Frosted Ice block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 742
+storageId: f9fe16fc-dcf1-4f53-b536-2c3e4e811e03
+worldId: '@shared:m'

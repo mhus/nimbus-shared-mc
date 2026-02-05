@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818822
+  date: 2026-01-31T00:20:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:20:22.526+00:00
+createdBy: AI-Generator
+enabled: true
+name: stripped_jungle_log.png
+path: textures/blocks/stripped_jungle_log.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a reddish-brown and light brown\
+    \ textured block, featuring subtle horizontal striations that represent the smooth,\
+    \ stripped surface of a jungle log."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stripped Jungle Log block (END side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 890
+storageId: 0e06a0f3-2536-4d71-b02d-76165483e4d5
+worldId: '@shared:m'

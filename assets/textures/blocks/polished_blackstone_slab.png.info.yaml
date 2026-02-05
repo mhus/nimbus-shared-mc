@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815295
+  date: 2026-01-30T23:21:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:21:35.570+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_blackstone_slab.png
+path: textures/blocks/polished_blackstone_slab.png
+publicData:
+  author: DALL-E
+  description: "This image depicts a dark gray, finely textured slab with a repeating\
+    \ pattern of subtle squares, representing a polished blackstone building block\
+    \ or surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Blackstone Slab block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 639
+storageId: 5e175001-648c-4716-a69e-eca6423a7474
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.222+00:00
+createdBy: editor
+enabled: true
+name: red_stained_glass_pane_top.png
+path: textures/block/schematic/red_stained_glass_pane_top.png
+publicData:
+  category: textures
+  description: "This image displays a very dark, almost black vertical strip with\
+    \ a subtle grey gradient, representing the top portion of a red stained glass\
+    \ pane."
+  extension: .png
+  mimeType: image/png
+size: 206
+storageId: cdd391e4-7c66-46b2-a733-3e410921c195
+worldId: '@shared:m'

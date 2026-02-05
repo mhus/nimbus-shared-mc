@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821454
+  date: 2026-01-31T01:04:14.000+00:00
+_schema: 1.0.0
+blockId: exposed_copper_chest
+createdAt: 2026-01-31T01:04:14.441+00:00
+enabled: true
+publicData:
+  _id: exposed_copper_chest
+  description: Minecraft Exposed Copper Chest
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:textures/entity/chest/exposed_copper_chest_right.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: GENERATE:textures/entity/chest/exposed_copper_chest_top.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: GENERATE:textures/entity/chest/exposed_copper_chest_bottom.png
+            transparent: false
+  title: Exposed Copper Chest
+  type: UTILITY
+updatedAt: 2026-01-31T01:04:14.441+00:00
+worldId: '@shared:m'

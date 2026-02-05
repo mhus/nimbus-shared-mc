@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806036
+  date: 2026-01-30T20:47:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:47:16.426+00:00
+createdBy: AI-Generator
+enabled: true
+name: blue_banner.png
+path: textures/blocks/blue_banner.png
+publicData:
+  author: DALL-E
+  description: "A blurred, symmetrical game asset featuring soft light blue and gray\
+    \ gradients with glowing white points, likely designed as a decorative background\
+    \ or banner for a user interface element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Blue Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 921
+storageId: 4e491d82-be56-41f1-b191-d227acfd2339
+worldId: '@shared:m'

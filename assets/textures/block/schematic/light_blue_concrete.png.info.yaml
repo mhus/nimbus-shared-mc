@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.493+00:00
+createdBy: editor
+enabled: true
+name: light_blue_concrete.png
+path: textures/block/schematic/light_blue_concrete.png
+publicData:
+  category: textures
+  description: "This game asset presents a uniform light blue surface with very subtle,\
+    \ blurry variations in shade, representing a concrete texture suitable for walls\
+    \ or floors in a game environment."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: fc23db69-1bbc-4637-987d-59a559bccd45
+worldId: '@shared:m'

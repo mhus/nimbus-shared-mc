@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.261+00:00
+createdBy: editor
+enabled: true
+name: composter_top.png
+path: textures/block/schematic/composter_top.png
+publicData:
+  category: textures
+  description: "A dark green square represents the open top of a composter, set against\
+    \ a light brown, slightly textured wooden background."
+  extension: .png
+  mimeType: image/png
+size: 279
+storageId: 0e79a714-bcae-46ac-8f90-be73601d802b
+worldId: '@shared:m'

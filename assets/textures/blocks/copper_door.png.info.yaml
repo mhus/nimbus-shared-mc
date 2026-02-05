@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808364
+  date: 2026-01-30T21:26:04.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:26:04.505+00:00
+createdBy: AI-Generator
+enabled: true
+name: copper_door.png
+path: textures/blocks/copper_door.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a stylized copper door or panel, featuring\
+    \ a grid of rectangular, slightly rounded sections with a metallic sheen and subtle\
+    \ gradients that suggest a raised or embossed surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Copper Door block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 863
+storageId: 4b2062bf-94d2-45f5-8449-9df33fedc1b3
+worldId: '@shared:m'

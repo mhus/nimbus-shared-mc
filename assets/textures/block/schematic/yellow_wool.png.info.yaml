@@ -1,0 +1,18 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.688+00:00
+createdBy: editor
+enabled: true
+name: yellow_wool.png
+path: textures/block/schematic/yellow_wool.png
+publicData:
+  category: textures
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 8b5e9b2b-0631-4579-88fd-d40fa59e07ab
+worldId: '@shared:m'

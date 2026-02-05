@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.254+00:00
+createdBy: editor
+enabled: true
+name: podzol_side.png
+path: textures/block/schematic/podzol_side.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the side of a podzol block, featuring\
+    \ a top layer of mottled dark green and yellowish foliage, a middle band of dark\
+    \ greyish-brown soil, and a lower section of reddish-brown dirt, representing\
+    \ a distinct layered earth texture."
+  extension: .png
+  mimeType: image/png
+size: 354
+storageId: 42475827-cd34-433c-92f2-5a583337a42b
+worldId: '@shared:m'

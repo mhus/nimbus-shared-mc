@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.118+00:00
+createdBy: editor
+enabled: true
+name: dead_horn_coral.png
+path: textures/block/schematic/dead_horn_coral.png
+publicData:
+  category: textures
+  description: "This pixelated asset depicts a pale, light brown, branching structure\
+    \ resembling dead horn coral, likely serving as an environmental detail or resource\
+    \ in a game."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: d3b0a911-cb7b-4166-b00d-089b82d0f69e
+worldId: '@shared:m'

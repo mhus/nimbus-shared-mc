@@ -1,0 +1,18 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.438+00:00
+createdBy: editor
+enabled: true
+name: stonecutter_saw1.png.mcmeta
+path: textures/block/schematic/stonecutter_saw1.png.mcmeta
+publicData:
+  category: textures
+  extension: .mcmeta
+  mimeType: application/octet_stream
+size: 70
+storageId: 5cb7475b-fd25-4f38-add7-aeedabdaa3a3
+worldId: '@shared:m'

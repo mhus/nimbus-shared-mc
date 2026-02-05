@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.058+00:00
+createdBy: editor
+enabled: true
+name: acacia_planks.png
+path: textures/block/schematic/acacia_planks.png
+publicData:
+  category: textures
+  description: "This asset features a reddish-brown texture with subtle vertical lines\
+    \ and shading variations, representing acacia wood planks suitable for building\
+    \ and crafting in a game."
+  extension: .png
+  mimeType: image/png
+size: 276
+storageId: 065ae8c9-115a-4e9f-b0ed-2a78452ffca6
+worldId: '@shared:m'

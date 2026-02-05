@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762129
+  date: 2026-01-30T08:35:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:29.850+00:00
+createdBy: editor
+enabled: true
+name: birch_leaves1.png
+path: textures/block/schematic/birch_leaves1.png
+publicData:
+  category: textures
+  description: "This pixelated, repeating texture displays a camouflage-like pattern\
+    \ of irregular, blurred patches in dark green and warm brownish-orange, representing\
+    \ birch leaves or general foliage for a game environment."
+  extension: .png
+  mimeType: image/png
+size: 261
+storageId: c3543e04-5e22-42f6-b748-594cf7800716
+worldId: '@shared:m'

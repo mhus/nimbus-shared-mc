@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.917+00:00
+createdBy: editor
+enabled: true
+name: cut_sandstone2.png
+path: textures/block/schematic/cut_sandstone2.png
+publicData:
+  category: textures
+  description: "This asset depicts a seamless texture of uniformly cut sandstone blocks\
+    \ in warm beige and brown tones, featuring subtle relief, and faint decorative\
+    \ patterns like a square spiral and abstract symbols, ideal for constructing architectural\
+    \ elements or walls in a game."
+  extension: .png
+  mimeType: image/png
+size: 276
+storageId: d54de111-8ec2-42d3-a53b-e745c7e76af3
+worldId: '@shared:m'

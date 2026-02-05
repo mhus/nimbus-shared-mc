@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802813
+  date: 2026-01-30T19:53:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:33.833+00:00
+createdBy: editor
+enabled: true
+name: birch_pressure_plate.png
+path: textures/old1/birch_pressure_plate.png
+publicData:
+  author: DALL-E
+  description: "This pixelated icon depicts a light brown, circular pressure plate\
+    \ with a darker outline and a central depression, representing a birch wood activation\
+    \ mechanism."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Birch Pressure Plate texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 918
+storageId: 6a03259d-72e6-4faf-969f-3afddbd817b2
+worldId: '@shared:m'

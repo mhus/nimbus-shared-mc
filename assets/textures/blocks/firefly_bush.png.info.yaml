@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811104
+  date: 2026-01-30T22:11:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:11:44.050+00:00
+createdBy: AI-Generator
+enabled: true
+name: firefly_bush.png
+path: textures/blocks/firefly_bush.png
+publicData:
+  author: DALL-E
+  description: "This game asset features a blurred, deep reddish-brown color field\
+    \ with subtle vertical lighter streaks, creating a soft, abstract pattern intended\
+    \ to represent a firefly bush."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Firefly Bush block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 716
+storageId: 8f5e03f9-8788-460c-8c88-84868fdb37ff
+worldId: '@shared:m'

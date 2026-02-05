@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814358
+  date: 2026-01-30T23:05:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:05:58.306+00:00
+createdBy: AI-Generator
+enabled: true
+name: pale_oak_planks.png
+path: textures/blocks/pale_oak_planks.png
+publicData:
+  author: DALL-E
+  description: "This is a seamless, tileable texture depicting light beige or pale\
+    \ tan oak planks with subtle vertical lines and a faint wood grain, suitable for\
+    \ game flooring, walls, or crafting materials."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pale Oak Planks block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 803
+storageId: f8c934b7-a63d-4f40-93b1-a7860a9ed5c7
+worldId: '@shared:m'

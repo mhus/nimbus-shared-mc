@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.822+00:00
+createdBy: editor
+enabled: true
+name: cobble_wall_top.png
+path: textures/block/schematic/cobble_wall_top.png
+publicData:
+  category: textures
+  description: "This pixelated, light brown-grey square asset features a subtle stone\
+    \ texture and darker edges, representing the top segment of a cobblestone wall."
+  extension: .png
+  mimeType: image/png
+size: 309
+storageId: fe700002-4689-466c-916d-9fd17e4047d6
+worldId: '@shared:m'

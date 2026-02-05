@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811651
+  date: 2026-01-30T22:20:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:20:51.243+00:00
+createdBy: AI-Generator
+enabled: true
+name: gray_concrete_powder.png
+path: textures/blocks/gray_concrete_powder.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a light gray, subtly textured square block, characteristic\
+    \ of gray concrete powder in a voxel-based or crafting game, serving as a foundational\
+    \ building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gray Concrete Powder block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 739
+storageId: 2d0519e2-4511-47d8-9544-ea9207b3704f
+worldId: '@shared:m'

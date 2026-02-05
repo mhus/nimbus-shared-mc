@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821805
+  date: 2026-01-31T01:10:05.000+00:00
+_schema: 1.0.0
+blockId: waxed_copper_block
+createdAt: 2026-01-31T01:10:05.444+00:00
+enabled: true
+publicData:
+  _id: waxed_copper_block
+  description: Minecraft Waxed Copper Block
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:textures/block/copper_block.png
+            transparent: false
+  title: Waxed Copper Block
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:10:05.444+00:00
+worldId: '@shared:m'

@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802879
+  date: 2026-01-30T19:54:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:39.427+00:00
+createdBy: editor
+enabled: true
+name: bubble_coral_fan.png
+path: textures/old1/bubble_coral_fan.png
+publicData:
+  author: DALL-E
+  description: "A highly pixelated game asset depicts an underwater bubble coral fan,\
+    \ rendered in various shades of blue and teal with a clustered arrangement of\
+    \ rounded, bright shapes suggesting buoyant polyps or bubbles, serving as an aquatic\
+    \ environment decoration."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bubble Coral Fan texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 942
+storageId: 78bccfe0-fdc5-45fc-838f-0394c8c8d0b5
+worldId: '@shared:m'

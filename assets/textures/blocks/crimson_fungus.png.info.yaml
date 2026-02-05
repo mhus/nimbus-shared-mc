@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808796
+  date: 2026-01-30T21:33:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:33:16.926+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_fungus.png
+path: textures/blocks/crimson_fungus.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated image depicts a textured patch of crimson fungus,\
+    \ characterized by a grid of dark pink and lighter pink organic shapes, possibly\
+    \ representing individual caps or a dense fungal growth."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Fungus block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 943
+storageId: 42152401-0f51-4ed9-9071-841a003deec9
+worldId: '@shared:m'

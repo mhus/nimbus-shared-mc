@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.746+00:00
+createdBy: editor
+enabled: true
+name: jungle_log_top.png
+path: textures/block/schematic/jungle_log_top.png
+publicData:
+  category: textures
+  description: "This square game asset displays the textured, cross-section top of\
+    \ a jungle log, featuring varying shades of brown that suggest wood grain."
+  extension: .png
+  mimeType: image/png
+size: 288
+storageId: 8c52be46-f56f-436b-88a1-6f4c2baf9fee
+worldId: '@shared:m'

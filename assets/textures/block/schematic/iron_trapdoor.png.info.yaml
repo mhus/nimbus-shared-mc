@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.295+00:00
+createdBy: editor
+enabled: true
+name: iron_trapdoor.png
+path: textures/block/schematic/iron_trapdoor.png
+publicData:
+  category: textures
+  description: "A small pixel art icon depicts a dark metallic trapdoor with a four-square\
+    \ green grid pattern, set within a brown wooden frame."
+  extension: .png
+  mimeType: image/png
+size: 328
+storageId: 46c389ae-9df7-4a4c-adf5-69d14c01b16e
+worldId: '@shared:m'

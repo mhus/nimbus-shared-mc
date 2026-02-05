@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817007
+  date: 2026-01-30T23:50:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:50:07.457+00:00
+createdBy: AI-Generator
+enabled: true
+name: resin_brick_stairs.png
+path: textures/blocks/resin_brick_stairs.png
+publicData:
+  author: DALL-E
+  description: "This image depicts a repeating, blurry texture of orange and brown\
+    \ rectangular blocks with shiny highlights, arranged in a stepped pattern suitable\
+    \ for resin brick stairs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Resin Brick Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 887
+storageId: a93de6d5-0ee4-4b33-8a0f-be8bd71139b9
+worldId: '@shared:m'

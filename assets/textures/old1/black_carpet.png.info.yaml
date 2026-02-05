@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802828
+  date: 2026-01-30T19:53:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:48.248+00:00
+createdBy: editor
+enabled: true
+name: black_carpet.png
+path: textures/old1/black_carpet.png
+publicData:
+  author: DALL-E
+  description: "This dark, subtly textured asset features deep navy and black tones\
+    \ with faint lighter highlights, forming a soft, blurred diamond pattern suitable\
+    \ for a luxurious or mysterious black carpet."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Black Carpet texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 786
+storageId: e1667dc6-7ec8-4cca-9afc-75baf4ed5e45
+worldId: '@shared:m'

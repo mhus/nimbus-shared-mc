@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.945+00:00
+createdBy: editor
+enabled: true
+name: warped_fungus_e.png
+path: textures/block/schematic/warped_fungus_e.png
+publicData:
+  category: textures
+  description: "This asset displays three blurry, glowing purple-pink squares, with\
+    \ the smallest square having a brighter central highlight, likely representing\
+    \ a magical particle effect or an emission from a warped fungus."
+  extension: .png
+  mimeType: image/png
+size: 170
+storageId: 224b8dc9-174c-48b5-8f56-efe49f1a8007
+worldId: '@shared:m'

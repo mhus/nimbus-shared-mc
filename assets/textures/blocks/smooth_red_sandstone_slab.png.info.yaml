@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817703
+  date: 2026-01-31T00:01:43.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:01:43.943+00:00
+createdBy: AI-Generator
+enabled: true
+name: smooth_red_sandstone_slab.png
+path: textures/blocks/smooth_red_sandstone_slab.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a seamless, smooth texture pattern dominated\
+    \ by reddish-orange hues with soft, lighter gradients, representing a building\
+    \ material like a smooth red sandstone slab."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Smooth Red Sandstone Slab block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 911
+storageId: aad66f59-c7e3-40d3-85bb-b55f26b1d15d
+worldId: '@shared:m'

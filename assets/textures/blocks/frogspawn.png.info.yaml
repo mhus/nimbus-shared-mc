@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811205
+  date: 2026-01-30T22:13:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:13:25.262+00:00
+createdBy: AI-Generator
+enabled: true
+name: frogspawn.png
+path: textures/blocks/frogspawn.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry game asset features a mottled texture\
+    \ of reddish-pink and dark brown areas, abstractly representing a mass of frogspawn\
+    \ with indistinct eggs suspended within a translucent jelly."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Frogspawn block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 913
+storageId: 62502398-de30-4a91-8115-1be8a43c9166
+worldId: '@shared:m'

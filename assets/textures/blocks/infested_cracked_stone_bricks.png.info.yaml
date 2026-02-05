@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812361
+  date: 2026-01-30T22:32:41.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:32:41.914+00:00
+createdBy: AI-Generator
+enabled: true
+name: infested_cracked_stone_bricks.png
+path: textures/blocks/infested_cracked_stone_bricks.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a texture of light beige stone bricks, appearing\
+    \ cracked and infested with irregular splotches of reddish-orange, suggesting\
+    \ decay or organic corruption."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Infested Cracked Stone Bricks block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 826
+storageId: a3861c59-8429-4561-9fd1-a65aa0baf58d
+worldId: '@shared:m'

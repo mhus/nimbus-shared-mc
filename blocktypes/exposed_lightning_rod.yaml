@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821459
+  date: 2026-01-31T01:04:19.000+00:00
+_schema: 1.0.0
+blockId: exposed_lightning_rod
+createdAt: 2026-01-31T01:04:19.147+00:00
+enabled: true
+publicData:
+  _id: exposed_lightning_rod
+  description: Minecraft Exposed Lightning Rod
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:textures/block/exposed_lightning_rod.png
+            transparent: false
+  title: Exposed Lightning Rod
+  type: UTILITY
+updatedAt: 2026-01-31T01:04:19.147+00:00
+worldId: '@shared:m'

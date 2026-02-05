@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.703+00:00
+createdBy: editor
+enabled: true
+name: daylight_detector_top.png
+path: textures/block/schematic/daylight_detector_top.png
+publicData:
+  category: textures
+  description: "This pixelated square asset features a warm brown frame surrounding\
+    \ a lighter grey center, from which eight smaller grey triangular shapes radiate\
+    \ outward, representing the top surface of a daylight detector."
+  extension: .png
+  mimeType: image/png
+size: 345
+storageId: f91a4299-5382-4585-86da-09c786d98ec6
+worldId: '@shared:m'

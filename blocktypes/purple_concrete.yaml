@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821682
+  date: 2026-01-31T01:08:02.000+00:00
+_schema: 1.0.0
+blockId: purple_concrete
+createdAt: 2026-01-31T01:08:02.454+00:00
+enabled: true
+publicData:
+  _id: purple_concrete
+  description: Minecraft Purple Concrete
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/purple_concrete.png
+            transparent: false
+  title: Purple Concrete
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:08:02.454+00:00
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802798
+  date: 2026-01-30T19:53:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:18.148+00:00
+createdBy: editor
+enabled: true
+name: basalt.png
+path: textures/old1/basalt.png
+publicData:
+  author: DALL-E
+  description: "This dark, rough, and granular texture tile, rendered in shades of\
+    \ deep charcoal and bluish-gray, represents a natural basalt rock surface suitable\
+    \ for volcanic or stony game environments."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Basalt texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 846
+storageId: 25900252-794c-4579-bcab-a212b8f60d2c
+worldId: '@shared:m'

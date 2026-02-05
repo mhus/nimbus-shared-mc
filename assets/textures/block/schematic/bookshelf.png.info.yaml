@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.657+00:00
+createdBy: editor
+enabled: true
+name: bookshelf.png
+path: textures/block/schematic/bookshelf.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a brown wooden bookshelf with two\
+    \ shelves, each holding an assortment of vertically aligned books in various colors\
+    \ like orange, blue, green, and red."
+  extension: .png
+  mimeType: image/png
+size: 393
+storageId: c14e4db6-096f-40fd-95cc-30b4a6a2a41e
+worldId: '@shared:m'

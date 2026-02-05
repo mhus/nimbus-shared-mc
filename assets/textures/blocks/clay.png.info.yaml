@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807924
+  date: 2026-01-30T21:18:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:18:44.914+00:00
+createdBy: AI-Generator
+enabled: true
+name: clay.png
+path: textures/blocks/clay.png
+publicData:
+  author: DALL-E
+  description: "This asset presents a seamless grid pattern of soft, glowing, yellowish-orange\
+    \ squares, creating a warm, subtly textured background or UI element, possibly\
+    \ representing a stylized, smooth clay surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Clay block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 902
+storageId: 4a4388ce-81af-424e-9eb0-57e16e0cfded
+worldId: '@shared:m'

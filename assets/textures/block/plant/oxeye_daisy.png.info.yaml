@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769028975
+  date: 2026-01-21T20:56:15.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:56:15.361+00:00
+createdBy: editor
+enabled: true
+name: oxeye_daisy.png
+path: textures/block/plant/oxeye_daisy.png
+publicData:
+  category: textures
+  color: "#24271e"
+  description: "The image shows a pixelated oxeye daisy with white petals and a yellow\
+    \ center, set against a black background. Its style suggests it's a texture or\
+    \ asset for a pixel art game or application."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 286
+storageId: 618dc21c-d180-46ae-97fe-727a4cf5f5f0
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809821
+  date: 2026-01-30T21:50:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:50:21.499+00:00
+createdBy: AI-Generator
+enabled: true
+name: dead_bubble_coral_fan.png
+path: textures/blocks/dead_bubble_coral_fan.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a dead bubble coral fan, presenting a bleached\
+    \ or faded, fan-shaped structure with a textured surface suggestive of small bubbles,\
+    \ intended as an underwater environmental detail."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dead Bubble Coral Fan block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 671
+storageId: 40f8e223-41c1-4068-9cc5-9cf6e66a50e1
+worldId: '@shared:m'

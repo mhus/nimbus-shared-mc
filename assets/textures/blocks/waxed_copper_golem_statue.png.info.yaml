@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819657
+  date: 2026-01-31T00:34:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:34:17.890+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_copper_golem_statue.png
+path: textures/blocks/waxed_copper_golem_statue.png
+publicData:
+  author: DALL-E
+  description: "This image displays a uniform field of warm, medium brown, subtly\
+    \ textured with a faint, repeating grid pattern, resembling a placeholder or a\
+    \ background tile rather than a distinct object."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Copper Golem Statue block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 611
+storageId: 1b232bc1-1dd5-4b82-b91b-5bcd5a5e99c6
+worldId: '@shared:m'

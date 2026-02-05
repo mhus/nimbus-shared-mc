@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812455
+  date: 2026-01-30T22:34:15.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:34:15.272+00:00
+createdBy: AI-Generator
+enabled: true
+name: iron_bars.png
+path: textures/blocks/iron_bars.png
+publicData:
+  author: DALL-E
+  description: "This blurry, reddish-brown metallic texture displays a repeating pattern\
+    \ of intersecting vertical and horizontal bars forming a grid, likely intended\
+    \ as a tileable asset for iron barriers, grates, or prison cells in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Iron Bars block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 836
+storageId: 301ca967-d708-427f-9058-332c4fa0ece0
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.841+00:00
+createdBy: editor
+enabled: true
+name: stripped_warped_stem_top.png
+path: textures/block/schematic/stripped_warped_stem_top.png
+publicData:
+  category: textures
+  description: "This blurry, dark purple texture features subtle lighter purple highlights\
+    \ and shadowy areas, likely serving as the top segment of a stripped and warped\
+    \ stem in a game environment."
+  extension: .png
+  mimeType: image/png
+size: 295
+storageId: a83488a1-f943-4202-87a5-c3ff63e589c4
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.936+00:00
+createdBy: editor
+enabled: true
+name: hay_block_side.png
+path: textures/block/schematic/hay_block_side.png
+publicData:
+  category: textures
+  description: "This pixelated texture features warm earthy browns and golden yellows,\
+    \ depicting interwoven strands of dried straw or hay, representing the side surface\
+    \ of a compact hay block."
+  extension: .png
+  mimeType: image/png
+size: 299
+storageId: 1470111f-db1d-4183-8ee6-a176f19f1233
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808219
+  date: 2026-01-30T21:23:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:23:39.426+00:00
+createdBy: AI-Generator
+enabled: true
+name: command_block.png
+path: textures/blocks/command_block.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a cube-shaped block with a purple-magenta\
+    \ base color, covered in a grid of yellow-gold arrow-like patterns pointing in\
+    \ multiple directions, clearly representing a Minecraft command block used for\
+    \ executing console commands."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Command Block block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 939
+storageId: 20db3ad6-b008-4d0a-acfd-9940d9281267
+worldId: '@shared:m'

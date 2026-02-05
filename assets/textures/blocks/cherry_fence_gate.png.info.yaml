@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807311
+  date: 2026-01-30T21:08:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:08:31.672+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_fence_gate.png
+path: textures/blocks/cherry_fence_gate.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a blurry, vertically oriented texture featuring\
+    \ alternating horizontal bands of white and a warm reddish-pink, which could represent\
+    \ a stylized or abstract interpretation of a cherry wood fence gate."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Fence Gate block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 834
+storageId: 2d143f77-8806-40bf-b2d7-b79d5a115907
+worldId: '@shared:m'

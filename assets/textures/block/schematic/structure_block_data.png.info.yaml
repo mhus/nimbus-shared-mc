@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.983+00:00
+createdBy: editor
+enabled: true
+name: structure_block_data.png
+path: textures/block/schematic/structure_block_data.png
+publicData:
+  category: textures
+  description: "This pixelated icon displays a glowing purple cross within a faint\
+    \ circular outline, centered on a dark grey background, likely representing a\
+    \ data interaction or selection function for a game's structure block."
+  extension: .png
+  mimeType: image/png
+size: 191
+storageId: ec5ac3d2-7c86-4ca5-8ac3-a5c0377ccf71
+worldId: '@shared:m'

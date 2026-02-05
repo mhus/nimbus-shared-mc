@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.412+00:00
+createdBy: editor
+enabled: true
+name: bamboo_stalk.png
+path: textures/block/schematic/bamboo_stalk.png
+publicData:
+  category: textures
+  description: "This highly pixelated game asset features a series of light green\
+    \ rectangular segments arranged diagonally on a darker olive green background,\
+    \ likely representing a stylized or textured bamboo stalk for environmental decoration\
+    \ or a climbable game element."
+  extension: .png
+  mimeType: image/png
+size: 241
+storageId: 7867a493-dcbd-41e2-a62c-1b14e07f388d
+worldId: '@shared:m'

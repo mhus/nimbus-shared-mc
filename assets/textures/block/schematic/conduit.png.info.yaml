@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.287+00:00
+createdBy: editor
+enabled: true
+name: conduit.png
+path: textures/block/schematic/conduit.png
+publicData:
+  category: textures
+  description: "This pixelated beige and light brown square tile features a grid of\
+    \ dark brown square holes, suggesting a porous grate or vent for a game environment\
+    \ conduit."
+  extension: .png
+  mimeType: image/png
+size: 219
+storageId: 0b50fc99-16c5-41db-91d9-2ccf6b737e06
+worldId: '@shared:m'

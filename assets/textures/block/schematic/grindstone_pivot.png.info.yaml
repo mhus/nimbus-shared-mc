@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.897+00:00
+createdBy: editor
+enabled: true
+name: grindstone_pivot.png
+path: textures/block/schematic/grindstone_pivot.png
+publicData:
+  category: textures
+  description: "A small, blurry, dark brown rectangular shape, possibly representing\
+    \ a pivot point or a top component of a grindstone, is centered against a predominantly\
+    \ black background."
+  extension: .png
+  mimeType: image/png
+size: 186
+storageId: b17a9198-9e28-4f38-8d74-10b89dbc4682
+worldId: '@shared:m'

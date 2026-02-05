@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802887
+  date: 2026-01-30T19:54:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:47.196+00:00
+createdBy: editor
+enabled: true
+name: cake-1.png
+path: textures/old1/cake-1.png
+publicData:
+  author: DALL-E
+  description: "A small, pixelated layered cake features light blue and white frosting\
+    \ alternating with brownish cake, topped with a single red cherry, serving as\
+    \ a sweet food item or collectible in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cake texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 880
+storageId: cdf274f3-db1b-46cc-a0d9-cd0bcb2bfdeb
+worldId: '@shared:m'

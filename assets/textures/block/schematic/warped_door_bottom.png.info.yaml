@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.925+00:00
+createdBy: editor
+enabled: true
+name: warped_door_bottom.png
+path: textures/block/schematic/warped_door_bottom.png
+publicData:
+  category: textures
+  description: "This asset shows the bottom portion of a gridded, warped door, featuring\
+    \ a textured surface in shades of deep purple and dark grey, hinting at a stylized\
+    \ or otherworldly entrance."
+  extension: .png
+  mimeType: image/png
+size: 250
+storageId: 87ee49e6-69a8-4d79-b381-8196e5dabe14
+worldId: '@shared:m'

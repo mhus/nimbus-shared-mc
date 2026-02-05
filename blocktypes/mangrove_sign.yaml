@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821561
+  date: 2026-01-31T01:06:01.000+00:00
+_schema: 1.0.0
+blockId: mangrove_sign
+createdAt: 2026-01-31T01:06:01.704+00:00
+enabled: true
+publicData:
+  _id: mangrove_sign
+  description: Minecraft Mangrove Sign
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/mangrove_sign.png
+            transparent: false
+  title: Mangrove Sign
+  type: DECORATION
+updatedAt: 2026-01-31T01:06:01.704+00:00
+worldId: '@shared:m'

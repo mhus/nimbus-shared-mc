@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821419
+  date: 2026-01-31T01:03:39.000+00:00
+_schema: 1.0.0
+blockId: dead_bush
+createdAt: 2026-01-31T01:03:39.907+00:00
+enabled: true
+publicData:
+  _id: dead_bush
+  description: Minecraft Dead Bush
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/dead_bush.png
+            transparent: false
+  title: Dead Bush
+  type: PLANT
+updatedAt: 2026-01-31T01:03:39.907+00:00
+worldId: '@shared:m'

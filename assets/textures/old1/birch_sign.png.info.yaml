@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802820
+  date: 2026-01-30T19:53:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:40.975+00:00
+createdBy: editor
+enabled: true
+name: birch_sign.png
+path: textures/old1/birch_sign.png
+publicData:
+  author: DALL-E
+  description: "A rectangular game asset depicts a light brown birch wood sign with\
+    \ a dark green central panel featuring subtle lighter green and yellow textures,\
+    \ likely intended for displaying in-game information."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Birch Sign texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 946
+storageId: a0984c2b-93c6-4b18-ad18-29f85d043b20
+worldId: '@shared:m'

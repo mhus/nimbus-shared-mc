@@ -1,0 +1,23 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.885+00:00
+createdBy: editor
+enabled: true
+name: structure_block_corner_e.png
+path: textures/block/schematic/structure_block_corner_e.png
+publicData:
+  category: textures
+  description: "This pixelated game asset features two glowing grayscale icons on\
+    \ a black background: an upper icon composed of four corner brackets outlining\
+    \ an empty square, likely for defining a structural boundary or selection area,\
+    \ and a lower icon showing four arrows arranged in a clockwise rotation, suggesting\
+    \ a refresh or rotate action."
+  extension: .png
+  mimeType: image/png
+size: 193
+storageId: 63547ce7-21d1-4c93-8db8-a72d7a43f86f
+worldId: '@shared:m'

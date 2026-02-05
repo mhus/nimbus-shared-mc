@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813491
+  date: 2026-01-30T22:51:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:51:31.524+00:00
+createdBy: AI-Generator
+enabled: true
+name: oak_wall_sign.png
+path: textures/blocks/oak_wall_sign.png
+publicData:
+  author: DALL-E
+  description: "This heavily blurred image displays a grid of warm light and dark\
+    \ brown rectangular shapes, likely representing a pixelated wood texture for an\
+    \ oak wall sign asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oak Wall Sign block (FRONT side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 649
+storageId: ad3e236d-3c6d-403c-b0ae-8cf007704e9c
+worldId: '@shared:m'

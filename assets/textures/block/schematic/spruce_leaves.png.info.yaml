@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.637+00:00
+createdBy: editor
+enabled: true
+name: spruce_leaves.png
+path: textures/block/schematic/spruce_leaves.png
+publicData:
+  category: textures
+  description: "This game asset presents a repeating, pixelated texture of various\
+    \ dark and medium green hues, designed to represent the dense, coniferous foliage\
+    \ of spruce leaves."
+  extension: .png
+  mimeType: image/png
+size: 272
+storageId: 179af550-0c66-49a4-a84e-f46efcac5bbd
+worldId: '@shared:m'

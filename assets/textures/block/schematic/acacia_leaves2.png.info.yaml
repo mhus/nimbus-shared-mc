@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762031
+  date: 2026-01-30T08:33:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:51.992+00:00
+createdBy: editor
+enabled: true
+name: acacia_leaves2.png
+path: textures/block/schematic/acacia_leaves2.png
+publicData:
+  category: textures
+  description: "A repeating pattern of rectangular shapes in various shades of brown,\
+    \ with subtle shading, forms a textured surface resembling bricks or tiles, likely\
+    \ for a game environment's wall or ground."
+  extension: .png
+  mimeType: image/png
+size: 329
+storageId: 06c331be-600c-4b0b-bcae-e67c8974b552
+worldId: '@shared:m'

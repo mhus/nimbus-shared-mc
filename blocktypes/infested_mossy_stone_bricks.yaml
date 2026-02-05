@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821498
+  date: 2026-01-31T01:04:58.000+00:00
+_schema: 1.0.0
+blockId: infested_mossy_stone_bricks
+createdAt: 2026-01-31T01:04:58.447+00:00
+enabled: true
+publicData:
+  _id: infested_mossy_stone_bricks
+  description: Minecraft Infested Mossy Stone Bricks
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/infested_mossy_stone_bricks.png
+            transparent: false
+  title: Infested Mossy Stone Bricks
+  type: GROUND
+updatedAt: 2026-01-31T01:04:58.447+00:00
+worldId: '@shared:m'

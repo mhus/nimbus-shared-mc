@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.073+00:00
+createdBy: editor
+enabled: true
+name: fence_gate_jungle.png
+path: textures/block/schematic/fence_gate_jungle.png
+publicData:
+  category: textures
+  description: "This asset depicts a pixelated jungle fence gate, featuring two vertical,\
+    \ rectangular panels of medium to dark brown wood with lighter horizontal planks,\
+    \ designed to open and close within a game environment."
+  extension: .png
+  mimeType: image/png
+size: 324
+storageId: 1f00a5ab-29b5-4e8c-9351-149288d06cff
+worldId: '@shared:m'

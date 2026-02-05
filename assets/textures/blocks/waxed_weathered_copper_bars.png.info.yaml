@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820030
+  date: 2026-01-31T00:40:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:40:30.654+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_weathered_copper_bars.png
+path: textures/blocks/waxed_weathered_copper_bars.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurry, tiled reddish-brown texture, representing\
+    \ waxed and weathered copper bars, suitable for a structural or decorative game\
+    \ element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Weathered Copper Bars block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 766
+storageId: 7773a214-8c5a-4183-8cdb-58be823b7eeb
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813318
+  date: 2026-01-30T22:48:38.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:48:38.471+00:00
+createdBy: AI-Generator
+enabled: true
+name: moss_block.png
+path: textures/blocks/moss_block.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a repeating texture pattern for\
+    \ a block, featuring horizontal bands of earthy brown interspersed with mottled\
+    \ shades of green, accented by brighter, almost white highlights suggesting a\
+    \ mossy or overgrown surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Moss Block block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 709
+storageId: 0f44ef78-e0b4-41b7-ab7a-994f82585d90
+worldId: '@shared:m'

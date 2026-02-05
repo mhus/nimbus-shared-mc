@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811595
+  date: 2026-01-30T22:19:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:19:55.464+00:00
+createdBy: AI-Generator
+enabled: true
+name: gray_candle_cake.png
+path: textures/blocks/gray_candle_cake.png
+publicData:
+  author: DALL-E
+  description: "A pixelated game asset features a repeating pattern of blurred light\
+    \ gray rectangles arranged in a grid with thin white horizontal separators, likely\
+    \ representing a highly stylized gray candle on a cake or a layered dessert."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gray Candle Cake block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 712
+storageId: 3c8ee7f0-e8a9-4097-9e8b-f2a08346a65d
+worldId: '@shared:m'

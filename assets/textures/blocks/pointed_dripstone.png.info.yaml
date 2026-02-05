@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815071
+  date: 2026-01-30T23:17:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:17:51.195+00:00
+createdBy: AI-Generator
+enabled: true
+name: pointed_dripstone.png
+path: textures/blocks/pointed_dripstone.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a reddish-brown and orange textured\
+    \ surface with horizontal light highlights, creating a rough, mineral appearance\
+    \ suitable for a block or section of a dripstone formation in a cave environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pointed Dripstone block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 943
+storageId: 506e0082-6c80-49f1-9b96-7ad35f7842ca
+worldId: '@shared:m'

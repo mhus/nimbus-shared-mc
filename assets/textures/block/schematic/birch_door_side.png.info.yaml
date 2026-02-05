@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762129
+  date: 2026-01-30T08:35:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:29.707+00:00
+createdBy: editor
+enabled: true
+name: birch_door_side.png
+path: textures/block/schematic/birch_door_side.png
+publicData:
+  category: textures
+  description: "This game asset depicts two vertical, light brown, rectangular strips\
+    \ against a black background, representing the side texture of a birch door."
+  extension: .png
+  mimeType: image/png
+size: 228
+storageId: ace08568-f298-4a06-a5eb-cc6bc15226c7
+worldId: '@shared:m'

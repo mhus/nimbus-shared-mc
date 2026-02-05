@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802747
+  date: 2026-01-30T19:52:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:27.679+00:00
+createdBy: editor
+enabled: true
+name: azalea.png
+path: textures/old1/azalea.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a soft, blurred, tiled texture featuring muted\
+    \ shades of blue, green, and pinkish-red, resembling an abstract, out-of-focus\
+    \ floral or foliage pattern suitable for a background or surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Azalea texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 921
+storageId: 3a1516a3-05e8-4f9a-a8b6-233ad9155896
+worldId: '@shared:m'

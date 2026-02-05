@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821700
+  date: 2026-01-31T01:08:20.000+00:00
+_schema: 1.0.0
+blockId: red_nether_bricks
+createdAt: 2026-01-31T01:08:20.713+00:00
+enabled: true
+publicData:
+  _id: red_nether_bricks
+  description: Minecraft Red Nether Bricks
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/red_nether_bricks.png
+            transparent: false
+  title: Red Nether Bricks
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:08:20.713+00:00
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811957
+  date: 2026-01-30T22:25:57.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:25:57.421+00:00
+createdBy: AI-Generator
+enabled: true
+name: green_shulker_box.png
+path: textures/blocks/green_shulker_box.png
+publicData:
+  author: DALL-E
+  description: "This game asset, identified as a green shulker box, is visually represented\
+    \ by a blurry, uniform green texture with subtle lighter green variations, suggesting\
+    \ a placeholder or abstract background element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Green Shulker Box block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 826
+storageId: 864bfa95-882e-47d9-a26b-6ae30063dfa2
+worldId: '@shared:m'

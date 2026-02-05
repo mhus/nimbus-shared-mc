@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820090
+  date: 2026-01-31T00:41:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:41:30.353+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_weathered_copper_chest.png
+path: textures/blocks/waxed_weathered_copper_chest.png
+publicData:
+  author: DALL-E
+  description: "This blurry, grid-like texture features warm, muted copper tones with\
+    \ subtle hints of reddish-brown, representing a waxed and weathered surface for\
+    \ a chest game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Weathered Copper Chest block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 842
+storageId: 8b232928-c858-451d-bec8-1181030e8249
+worldId: '@shared:m'

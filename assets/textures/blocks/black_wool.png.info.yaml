@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805921
+  date: 2026-01-30T20:45:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:45:21.332+00:00
+createdBy: AI-Generator
+enabled: true
+name: black_wool.png
+path: textures/blocks/black_wool.png
+publicData:
+  author: DALL-E
+  description: "A repeating grid of dark gray squares, each featuring a subtle light\
+    \ gradient towards its center, creates a structured, almost reflective texture,\
+    \ likely representing stylized black wool."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Black Wool block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 401
+storageId: cf081431-55d8-44de-bbe1-9e4587b976c1
+worldId: '@shared:m'

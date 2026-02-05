@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821435
+  date: 2026-01-31T01:03:55.000+00:00
+_schema: 1.0.0
+blockId: deepslate_tile_wall
+createdAt: 2026-01-31T01:03:55.086+00:00
+enabled: true
+publicData:
+  _id: deepslate_tile_wall
+  description: Minecraft Deepslate Tile Wall
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/deepslate_tile_wall.png
+            transparent: false
+  title: Deepslate Tile Wall
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:03:55.086+00:00
+worldId: '@shared:m'

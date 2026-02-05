@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809980
+  date: 2026-01-30T21:53:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:53:00.759+00:00
+createdBy: AI-Generator
+enabled: true
+name: dead_horn_coral_block.png
+path: textures/blocks/dead_horn_coral_block.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a dead horn coral block, characterized\
+    \ by its faded, light reddish-orange color and a rough, porous surface with subtle\
+    \ lighter highlights, designed as a tileable block texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dead Horn Coral Block block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 820
+storageId: 1887c2f3-62b7-486b-a199-57a5cbefef56
+worldId: '@shared:m'

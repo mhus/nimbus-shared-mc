@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808436
+  date: 2026-01-30T21:27:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:27:16.203+00:00
+createdBy: AI-Generator
+enabled: true
+name: copper_ore.png
+path: textures/blocks/copper_ore.png
+publicData:
+  author: DALL-E
+  description: "The image displays a small, indistinct, reddish-brown square with\
+    \ slight variations in tone, likely serving as a low-resolution icon or texture\
+    \ for copper ore in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Copper Ore block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 922
+storageId: f39bb0e7-893b-4184-b659-79a2d5774bf0
+worldId: '@shared:m'

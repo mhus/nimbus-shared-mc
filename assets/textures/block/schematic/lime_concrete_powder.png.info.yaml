@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.047+00:00
+createdBy: editor
+enabled: true
+name: lime_concrete_powder.png
+path: textures/block/schematic/lime_concrete_powder.png
+publicData:
+  category: textures
+  description: "The image displays a uniform, slightly textured surface in a muted\
+    \ yellowish-lime green color, representing a block of lime concrete powder for\
+    \ use in a game's building or crafting system."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: af98b1ed-ad50-4bfa-b3dc-eab3be23f540
+worldId: '@shared:m'

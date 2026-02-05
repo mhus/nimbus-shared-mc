@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029079
+  date: 2026-01-21T20:57:59.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:57:59.828+00:00
+createdBy: editor
+enabled: true
+name: wither_rose.png
+path: textures/block/plant/wither_rose.png
+publicData:
+  category: textures
+  color: "#060803"
+  description: "The image depicts a pixelated, dark green and brown flower resembling\
+    \ a rose, set against a black background. It appears to be a low-resolution digital\
+    \ asset."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 182
+storageId: e6a2c561-da39-4d70-9b36-39a315b3a138
+worldId: '@shared:m'

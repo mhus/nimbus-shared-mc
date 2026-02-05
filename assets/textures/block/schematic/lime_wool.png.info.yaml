@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.233+00:00
+createdBy: editor
+enabled: true
+name: lime_wool.png
+path: textures/block/schematic/lime_wool.png
+publicData:
+  category: textures
+  description: "A blurry, pixelated square game asset features a muted lime green\
+    \ color with subtle textural variations, representing a block of lime wool."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 01f8d9fb-029b-4d23-b4a4-25bf35337c10
+worldId: '@shared:m'

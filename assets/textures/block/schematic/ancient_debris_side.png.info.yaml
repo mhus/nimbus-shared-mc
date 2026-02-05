@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.190+00:00
+createdBy: editor
+enabled: true
+name: ancient_debris_side.png
+path: textures/block/schematic/ancient_debris_side.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts the side of an ancient debris block,\
+    \ featuring a reddish-brown, rough stone or brick-like texture with an irregular,\
+    \ dark grey to black, jagged metallic-looking deposit embedded in its center."
+  extension: .png
+  mimeType: image/png
+size: 325
+storageId: bbd8696e-53ea-4afd-aec1-d5be5f759038
+worldId: '@shared:m'

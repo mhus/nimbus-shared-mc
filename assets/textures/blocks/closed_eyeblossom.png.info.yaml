@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807945
+  date: 2026-01-30T21:19:05.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:19:05.795+00:00
+createdBy: AI-Generator
+enabled: true
+name: closed_eyeblossom.png
+path: textures/blocks/closed_eyeblossom.png
+publicData:
+  author: DALL-E
+  description: "This abstract, pixelated game asset depicts a closed eyeblossom, rendered\
+    \ with soft horizontal gradients of muted orange-brown and white, suggesting a\
+    \ compact, organic form."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Closed Eyeblossom block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 813
+storageId: fee05913-fbab-4264-9005-7e348f96d7f3
+worldId: '@shared:m'

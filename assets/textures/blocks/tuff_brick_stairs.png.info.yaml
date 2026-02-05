@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819218
+  date: 2026-01-31T00:26:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:26:58.786+00:00
+createdBy: AI-Generator
+enabled: true
+name: tuff_brick_stairs.png
+path: textures/blocks/tuff_brick_stairs.png
+publicData:
+  author: DALL-E
+  description: "This game asset is a muted orange-brown, softly textured block or\
+    \ material featuring a repeating pattern of horizontal, rounded, and slightly\
+    \ raised segments, suggesting a tuff brick surface suitable for building stairs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Tuff Brick Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 903
+storageId: 4fd232a2-413d-4784-9a24-d9c8f7f6a92a
+worldId: '@shared:m'

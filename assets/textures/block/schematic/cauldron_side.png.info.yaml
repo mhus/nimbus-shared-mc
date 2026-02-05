@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.678+00:00
+createdBy: editor
+enabled: true
+name: cauldron_side.png
+path: textures/block/schematic/cauldron_side.png
+publicData:
+  category: textures
+  description: "This heavily blurred game asset depicts the side of a cauldron, featuring\
+    \ a prominent rectangular block of muted green at the bottom beneath an indistinct,\
+    \ dark gray and black upper portion."
+  extension: .png
+  mimeType: image/png
+size: 305
+storageId: e7b9eae9-ce00-4120-b839-ce27e12c179b
+worldId: '@shared:m'

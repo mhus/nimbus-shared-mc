@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.751+00:00
+createdBy: editor
+enabled: true
+name: brain_coral_block.png
+path: textures/block/schematic/brain_coral_block.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a brain coral block, featuring a\
+    \ vibrant pink and magenta color palette with an undulating, textured surface\
+    \ that resembles the convoluted patterns of a brain, serving as an underwater\
+    \ building or decorative material."
+  extension: .png
+  mimeType: image/png
+size: 277
+storageId: 16eb0b58-a11b-41ac-8bd2-3545393110e4
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808948
+  date: 2026-01-30T21:35:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:35:48.245+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_sign.png
+path: textures/blocks/crimson_sign.png
+publicData:
+  author: DALL-E
+  description: "Blurred crimson and light pink squares form a repeating, glowing grid\
+    \ pattern, presenting a soft, ethereal texture suitable for a magical background,\
+    \ a UI highlight, or an illuminated element within a game sign."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Sign block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 608
+storageId: e2417f95-7862-461b-a34f-6a428bfc95ed
+worldId: '@shared:m'

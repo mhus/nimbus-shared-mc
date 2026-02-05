@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029417
+  date: 2026-01-21T21:03:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:03:37.188+00:00
+createdBy: editor
+enabled: true
+name: oak_leaves1.png
+path: textures/block/tree/oak_leaves1.png
+publicData:
+  category: textures
+  color: "#aba499"
+  description: "The image depicts a blurred, abstract texture that appears to represent\
+    \ a dense collection of oak leaves.  The leaves have a color palette of earthy\
+    \ browns and tans, suggesting a natural or autumnal theme."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 289
+storageId: b0d2a7d5-f5e2-46f7-b618-f24c7c093858
+worldId: '@shared:m'

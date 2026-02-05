@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814767
+  date: 2026-01-30T23:12:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:12:47.590+00:00
+createdBy: AI-Generator
+enabled: true
+name: pink_concrete_powder.png
+path: textures/blocks/pink_concrete_powder.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a uniform, light pastel pink texture with\
+    \ subtle granular details, representing a block of pink concrete powder."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pink Concrete Powder block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 737
+storageId: 027ab3c9-9e5f-4e6a-837d-c6a89131c795
+worldId: '@shared:m'

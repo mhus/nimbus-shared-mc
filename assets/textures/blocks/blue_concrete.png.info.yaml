@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806132
+  date: 2026-01-30T20:48:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:48:52.427+00:00
+createdBy: AI-Generator
+enabled: true
+name: blue_concrete.png
+path: textures/blocks/blue_concrete.png
+publicData:
+  author: DALL-E
+  description: "This tileable asset displays a soft, light blue background with a\
+    \ subtle repeating pattern of blurred darker blue cross shapes, creating a gentle,\
+    \ textured surface suitable for a stylized concrete or padded wall."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Blue Concrete block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 753
+storageId: 037a2b85-27b8-43fc-b480-89e8bb6d1302
+worldId: '@shared:m'

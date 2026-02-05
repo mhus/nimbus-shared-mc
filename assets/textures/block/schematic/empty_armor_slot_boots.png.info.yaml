@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.794+00:00
+createdBy: editor
+enabled: true
+name: empty_armor_slot_boots.png
+path: textures/block/schematic/empty_armor_slot_boots.png
+publicData:
+  category: textures
+  description: A blank white square represents an empty armor slot designated for
+    boots in a game interface.
+  extension: .png
+  mimeType: image/png
+size: 214
+storageId: d8a54a0d-718a-4b97-891f-75fa4a0bc0ba
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.747+00:00
+createdBy: editor
+enabled: true
+name: smoker_top.png
+path: textures/block/schematic/smoker_top.png
+publicData:
+  category: textures
+  description: "This pixelated asset depicts the light brown top of a smoker block,\
+    \ featuring a dark circular grate with a 3x3 grid pattern in the center, suggesting\
+    \ a ventilation or exhaust point."
+  extension: .png
+  mimeType: image/png
+size: 295
+storageId: 3e8be915-f810-4ca4-933e-cc24daf07e89
+worldId: '@shared:m'

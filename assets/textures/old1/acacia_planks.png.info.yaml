@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802730
+  date: 2026-01-30T19:52:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:10.156+00:00
+createdBy: editor
+enabled: true
+name: acacia_planks.png
+path: textures/old1/acacia_planks.png
+publicData:
+  author: DALL-E
+  description: "This square game asset features a warm, reddish-brown and orange texture\
+    \ of interlocking acacia planks, serving as a building block or crafting material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Acacia Planks texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 870
+storageId: 55b74d87-57ab-4139-be9d-19f35bfff61a
+worldId: '@shared:m'

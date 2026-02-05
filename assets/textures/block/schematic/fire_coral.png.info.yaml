@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.268+00:00
+createdBy: editor
+enabled: true
+name: fire_coral.png
+path: textures/block/schematic/fire_coral.png
+publicData:
+  category: textures
+  description: "A stylized, reddish-orange, irregularly branched coral formation,\
+    \ depicted with a soft, slightly blurred pixel art style, represents a vibrant\
+    \ fire coral likely for an underwater game environment."
+  extension: .png
+  mimeType: image/png
+size: 288
+storageId: 80d60cf2-e303-49c4-8bf2-bc8a98346828
+worldId: '@shared:m'

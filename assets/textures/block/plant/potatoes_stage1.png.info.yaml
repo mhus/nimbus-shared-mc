@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029002
+  date: 2026-01-21T20:56:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:56:42.661+00:00
+createdBy: editor
+enabled: true
+name: potatoes_stage1.png
+path: textures/block/plant/potatoes_stage1.png
+publicData:
+  category: textures
+  color: "#b2c5b6"
+  description: "The image shows a patch of pixelated, bright green vegetation, likely\
+    \ representing young potato plants. The vegetation is clustered towards the bottom\
+    \ of the frame against a bright white background."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 241
+storageId: a8694d35-4e9f-4a06-91d9-361fdd28a6aa
+worldId: '@shared:m'

@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802907
+  date: 2026-01-30T19:55:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:07.113+00:00
+createdBy: editor
+enabled: true
+name: carved_pumpkin.png
+path: textures/old1/carved_pumpkin.png
+publicData:
+  author: DALL-E
+  description: "A blurry, tiled game asset features a repeating pattern of glowing,\
+    \ rounded orange shapes, strongly suggesting stylized carved pumpkins against\
+    \ a dark, mottled background, perhaps for a decorative block or environmental\
+    \ texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Carved Pumpkin texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 974
+storageId: 70891f96-d76c-4f44-a45d-5cb06fc6f8a4
+worldId: '@shared:m'

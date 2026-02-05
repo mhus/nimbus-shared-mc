@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818803
+  date: 2026-01-31T00:20:03.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:20:03.110+00:00
+createdBy: AI-Generator
+enabled: true
+name: stripped_dark_oak_wood.png
+path: textures/blocks/stripped_dark_oak_wood.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a texture of stripped dark oak wood, featuring\
+    \ horizontal light beige to reddish-brown grain lines across its surface, suitable\
+    \ for building blocks or crafting materials."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stripped Dark Oak Wood block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 747
+storageId: 9cc6f554-e5b4-4b59-8db8-dbfe9e15ba0c
+worldId: '@shared:m'

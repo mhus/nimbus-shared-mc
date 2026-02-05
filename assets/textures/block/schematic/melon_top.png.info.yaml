@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.942+00:00
+createdBy: editor
+enabled: true
+name: melon_top.png
+path: textures/block/schematic/melon_top.png
+publicData:
+  category: textures
+  description: "A blurry, low-resolution game asset features a textured dark green\
+    \ surface, possibly a melon rind, with a small, indistinct reddish-brown oval\
+    \ at its center, representing the top or stem area of the fruit."
+  extension: .png
+  mimeType: image/png
+size: 296
+storageId: e952ebfb-38db-4f88-b40c-0d3c36e01168
+worldId: '@shared:m'

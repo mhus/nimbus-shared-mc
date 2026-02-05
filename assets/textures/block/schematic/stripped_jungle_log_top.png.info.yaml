@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.731+00:00
+createdBy: editor
+enabled: true
+name: stripped_jungle_log_top.png
+path: textures/block/schematic/stripped_jungle_log_top.png
+publicData:
+  category: textures
+  description: "This asset depicts a blurred, square-shaped cross-section of a stripped\
+    \ jungle log top, featuring warm reddish-brown and darker brown tones that subtly\
+    \ suggest exposed wood grain, intended for a block-based game environment."
+  extension: .png
+  mimeType: image/png
+size: 298
+storageId: 98ba0da3-4f77-4d07-887e-5135ec214129
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.173+00:00
+createdBy: editor
+enabled: true
+name: allium.png
+path: textures/block/schematic/allium.png
+publicData:
+  category: textures
+  description: "A pixelated green plant features a slender stem with small leaves\
+    \ and multiple small, rounded purple flower heads at its top, representing a decorative\
+    \ allium or similar flora for a game world."
+  extension: .png
+  mimeType: image/png
+size: 302
+storageId: 6a4397f9-39fe-4756-8c72-461f8caa0746
+worldId: '@shared:m'

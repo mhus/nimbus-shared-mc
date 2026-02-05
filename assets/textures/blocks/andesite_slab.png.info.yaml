@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804623
+  date: 2026-01-30T20:23:43.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:23:43.235+00:00
+createdBy: AI-Generator
+enabled: true
+name: andesite_slab.png
+path: textures/blocks/andesite_slab.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a smooth, flat, rectangular slab with a subtle\
+    \ horizontal gradient transitioning from a muted brownish-grey to a lighter beige,\
+    \ representing a polished andesite building block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Andesite Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 584
+storageId: efb844e8-284b-444e-b0a3-3a7d474ee149
+worldId: '@shared:m'

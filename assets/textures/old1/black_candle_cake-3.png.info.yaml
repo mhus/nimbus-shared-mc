@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802828
+  date: 2026-01-30T19:53:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:48.114+00:00
+createdBy: editor
+enabled: true
+name: black_candle_cake-3.png
+path: textures/old1/black_candle_cake-3.png
+publicData:
+  author: DALL-E
+  description: "This extremely pixelated and blurry game asset depicts a black candle\
+    \ cake, featuring a dark, rounded base with several slender, vertical black candles\
+    \ rising from it, all rendered with stark white and light gray highlights, serving\
+    \ as a thematic prop."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Black Candle Cake texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 991
+storageId: 9b17d43d-5862-44ee-a08d-ff6cedd25396
+worldId: '@shared:m'

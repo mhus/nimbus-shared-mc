@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808679
+  date: 2026-01-30T21:31:19.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:31:19.025+00:00
+createdBy: AI-Generator
+enabled: true
+name: creeper_head.png
+path: textures/blocks/creeper_head.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated texture displays a checkerboard pattern of\
+    \ alternating dark green and dull reddish-brown squares, characteristic of a blocky\
+    \ game asset, likely representing a Creeper's head."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Creeper Head block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 807
+storageId: 6d015739-2fcd-43ea-b433-da5672c05193
+worldId: '@shared:m'

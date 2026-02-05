@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815051
+  date: 2026-01-30T23:17:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:17:31.980+00:00
+createdBy: AI-Generator
+enabled: true
+name: podzol.png
+path: textures/blocks/podzol.png
+publicData:
+  author: DALL-E
+  description: "This game asset features a blurred, layered texture composed of horizontal\
+    \ bands in dark reddish-brown, muted teal, and orange-brown, interspersed with\
+    \ faint, grid-like white highlights, likely serving as a block texture for podzol\
+    \ soil."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Podzol block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 986
+storageId: 627d7fbe-2b06-4c94-b24e-9911c0f24baa
+worldId: '@shared:m'

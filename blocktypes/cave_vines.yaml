@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821349
+  date: 2026-01-31T01:02:29.000+00:00
+_schema: 1.0.0
+blockId: cave_vines
+createdAt: 2026-01-31T01:02:29.813+00:00
+enabled: true
+publicData:
+  _id: cave_vines
+  description: Minecraft Cave Vines
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/cave_vines.png
+            transparent: false
+  title: Cave Vines
+  type: PLANT
+updatedAt: 2026-01-31T01:02:29.813+00:00
+worldId: '@shared:m'

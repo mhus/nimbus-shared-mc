@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:33:52.600+00:00
+createdBy: editor
+enabled: true
+name: bee_nest_top.png
+path: textures/block/schematic/bee_nest_top.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a stylized top view of a bee nest\
+    \ or hive, featuring a central bright golden-yellow square that recedes into darker,\
+    \ concentric brown-gold squares, creating a subtle sense of depth and an entrance."
+  extension: .png
+  mimeType: image/png
+size: 2068
+storageId: caf0394a-6057-4447-b639-a5b26af88ca7
+worldId: '@shared:m'

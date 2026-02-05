@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821449
+  date: 2026-01-31T01:04:09.000+00:00
+_schema: 1.0.0
+blockId: end_stone_brick_slab
+createdAt: 2026-01-31T01:04:09.193+00:00
+enabled: true
+publicData:
+  _id: end_stone_brick_slab
+  description: Minecraft End Stone Brick Slab
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/end_stone_brick_slab.png
+            transparent: false
+  title: End Stone Brick Slab
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:04:09.193+00:00
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821478
+  date: 2026-01-31T01:04:38.000+00:00
+_schema: 1.0.0
+blockId: gray_glazed_terracotta
+createdAt: 2026-01-31T01:04:38.543+00:00
+enabled: true
+publicData:
+  _id: gray_glazed_terracotta
+  description: Minecraft Gray Glazed Terracotta
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/gray_glazed_terracotta.png
+            transparent: false
+  title: Gray Glazed Terracotta
+  type: DECORATION
+updatedAt: 2026-01-31T01:04:38.543+00:00
+worldId: '@shared:m'

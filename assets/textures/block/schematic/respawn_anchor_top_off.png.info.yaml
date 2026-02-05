@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762190
+  date: 2026-01-30T08:36:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:30.368+00:00
+createdBy: editor
+enabled: true
+name: respawn_anchor_top_off.png
+path: textures/block/schematic/respawn_anchor_top_off.png
+publicData:
+  category: textures
+  description: "A dark, pixelated square icon shows a dense, chaotic pattern of dim\
+    \ purple energy and tiny yellow sparks against a dark background, representing\
+    \ the uncharged or \"off\" state of a respawn anchor."
+  extension: .png
+  mimeType: image/png
+size: 391
+storageId: c310a624-b72e-4201-945a-c21f123323c5
+worldId: '@shared:m'

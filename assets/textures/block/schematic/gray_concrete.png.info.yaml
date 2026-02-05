@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.751+00:00
+createdBy: editor
+enabled: true
+name: gray_concrete.png
+path: textures/block/schematic/gray_concrete.png
+publicData:
+  category: textures
+  description: "This blurry, uniform texture features a muted gray-brown base with\
+    \ subtle lighter speckles, ideal for representing a concrete surface or wall in\
+    \ a game."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 5b988e4e-88a2-4583-ad0a-a6c95732fdc6
+worldId: '@shared:m'

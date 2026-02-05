@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762129
+  date: 2026-01-30T08:35:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:29.694+00:00
+createdBy: editor
+enabled: true
+name: birch_door_bottom.png
+path: textures/block/schematic/birch_door_bottom.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the bottom half of a light brown birch\
+    \ door, featuring two lighter rectangular panels set into its upper section."
+  extension: .png
+  mimeType: image/png
+size: 299
+storageId: 7c3e3ec0-d80d-4288-99d6-c1f5d318589c
+worldId: '@shared:m'

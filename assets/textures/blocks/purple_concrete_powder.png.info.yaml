@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815944
+  date: 2026-01-30T23:32:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:32:24.555+00:00
+createdBy: AI-Generator
+enabled: true
+name: purple_concrete_powder.png
+path: textures/blocks/purple_concrete_powder.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a light pastel purple, granular texture with subtle\
+    \ variations in shade, representing a block of purple concrete powder for a voxel-style\
+    \ game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Purple Concrete Powder block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 925
+storageId: 46323c9c-b3a5-4a25-8b5a-58c7d90ff664
+worldId: '@shared:m'

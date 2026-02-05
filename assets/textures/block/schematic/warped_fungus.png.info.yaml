@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.962+00:00
+createdBy: editor
+enabled: true
+name: warped_fungus.png
+path: textures/block/schematic/warped_fungus.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a warped fungus with a bulbous, light\
+    \ purple cap and a darker purple stem, accented by small red dots, suggesting\
+    \ an alien or corrupted plant-like game element."
+  extension: .png
+  mimeType: image/png
+size: 293
+storageId: 82d963e6-e4ca-4f27-8ffd-584b7d24870d
+worldId: '@shared:m'

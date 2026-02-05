@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.812+00:00
+createdBy: editor
+enabled: true
+name: jungle_planks1.png
+path: textures/block/schematic/jungle_planks1.png
+publicData:
+  category: textures
+  description: "This asset depicts a seamless, vertically striped wooden plank texture\
+    \ in varying shades of earthy brown, suitable for crafting jungle-themed platforms,\
+    \ floors, or architectural elements within a game."
+  extension: .png
+  mimeType: image/png
+size: 261
+storageId: 8292451e-e181-4388-8848-62dddba1b4ab
+worldId: '@shared:m'

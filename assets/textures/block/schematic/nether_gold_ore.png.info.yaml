@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.224+00:00
+createdBy: editor
+enabled: true
+name: nether_gold_ore.png
+path: textures/block/schematic/nether_gold_ore.png
+publicData:
+  category: textures
+  description: "This asset depicts a reddish-brown block with a rough, irregular texture,\
+    \ embedded with several glowing, golden-yellow nuggets or veins, representing\
+    \ a valuable ore found in a game's hellish or nether-like environment."
+  extension: .png
+  mimeType: image/png
+size: 307
+storageId: ab75a84b-fd64-42c3-8823-e14469e52101
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:36:35.170+00:00
+createdBy: editor
+enabled: true
+name: water_flow.png
+path: textures/block/schematic/water_flow.png
+publicData:
+  category: textures
+  description: "This game asset displays a seamless, tileable texture featuring horizontal\
+    \ wavy lines in varying shades of dark teal, designed to represent flowing water\
+    \ or a similar dynamic liquid surface."
+  extension: .png
+  mimeType: image/png
+size: 4265
+storageId: 2c85c405-7474-43e5-a6a3-0f620b7a9ce1
+worldId: '@shared:m'

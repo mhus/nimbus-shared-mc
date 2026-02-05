@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813906
+  date: 2026-01-30T22:58:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:58:26.631+00:00
+createdBy: AI-Generator
+enabled: true
+name: oxidized_copper_bulb.png
+path: textures/blocks/oxidized_copper_bulb.png
+publicData:
+  author: DALL-E
+  description: "The asset features a blurry, reddish-brown block with subtle texture\
+    \ variations, depicting an oxidized copper bulb intended as a game element, possibly\
+    \ for decoration or illumination."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oxidized Copper Bulb block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 937
+storageId: c93fea02-6f88-4ad6-bf0c-b3b136b79ae4
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820970
+  date: 2026-01-31T00:56:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:56:10.588+00:00
+createdBy: AI-Generator
+enabled: true
+name: yellow_banner.png
+path: textures/blocks/yellow_banner.png
+publicData:
+  author: DALL-E
+  description: "This asset features a blurred, repeating pattern of glowing yellow-gold\
+    \ square-like shapes arranged in a grid on a slightly darker golden background,\
+    \ suitable for a decorative banner or a tileable UI texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Yellow Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 668
+storageId: d467060f-10a4-4549-9c79-cf709bc7416b
+worldId: '@shared:m'

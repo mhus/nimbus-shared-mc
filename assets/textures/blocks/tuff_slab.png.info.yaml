@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819276
+  date: 2026-01-31T00:27:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:27:56.351+00:00
+createdBy: AI-Generator
+enabled: true
+name: tuff_slab.png
+path: textures/blocks/tuff_slab.png
+publicData:
+  author: DALL-E
+  description: "This blurred, tileable texture features a repeating grid pattern of\
+    \ soft orange-red squares alternating with muted greenish-beige squares, likely\
+    \ representing a stylized or distant view of a tuff slab block for in-game construction."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Tuff Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 702
+storageId: 38ca8cc6-52cc-472e-8c57-d256c85a7a34
+worldId: '@shared:m'

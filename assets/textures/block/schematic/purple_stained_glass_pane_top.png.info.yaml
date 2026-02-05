@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.290+00:00
+createdBy: editor
+enabled: true
+name: purple_stained_glass_pane_top.png
+path: textures/block/schematic/purple_stained_glass_pane_top.png
+publicData:
+  category: textures
+  description: "This asset represents the top section of a purple stained glass pane,\
+    \ featuring vibrant violet hues and a translucent quality, designed as a decorative\
+    \ architectural element for a game."
+  extension: .png
+  mimeType: image/png
+size: 206
+storageId: 2747c93f-c859-4810-9bf7-8cfd5efaf5aa
+worldId: '@shared:m'

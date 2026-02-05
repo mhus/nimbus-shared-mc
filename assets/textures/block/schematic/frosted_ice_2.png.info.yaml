@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.378+00:00
+createdBy: editor
+enabled: true
+name: frosted_ice_2.png
+path: textures/block/schematic/frosted_ice_2.png
+publicData:
+  category: textures
+  description: "This light blue, mottled texture features soft, irregular darker blue\
+    \ patterns, representing a frosted ice surface for a game environment."
+  extension: .png
+  mimeType: image/png
+size: 302
+storageId: a0e3b35f-08f3-49c4-861a-98a4e38f3ce5
+worldId: '@shared:m'

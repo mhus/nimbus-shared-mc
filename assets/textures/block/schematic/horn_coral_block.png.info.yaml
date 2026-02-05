@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.073+00:00
+createdBy: editor
+enabled: true
+name: horn_coral_block.png
+path: textures/block/schematic/horn_coral_block.png
+publicData:
+  category: textures
+  description: "This asset displays a blocky, pixelated texture in varying shades\
+    \ of bright yellow and muted orange, representing a horn coral block for a game."
+  extension: .png
+  mimeType: image/png
+size: 277
+storageId: c076bf18-5af8-4455-b91c-7c8e6e300d3c
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.655+00:00
+createdBy: editor
+enabled: true
+name: chorus_plant.png
+path: textures/block/schematic/chorus_plant.png
+publicData:
+  category: textures
+  description: "This game asset, identified as a chorus plant, is depicted as a heavily\
+    \ blurred, dark purple and grey rectangular form with indistinct shapes, suggesting\
+    \ an abstract or placeholder representation."
+  extension: .png
+  mimeType: image/png
+size: 262
+storageId: 10735ee8-495e-4699-b170-1d4466c56d90
+worldId: '@shared:m'

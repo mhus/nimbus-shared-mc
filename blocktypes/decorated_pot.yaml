@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821426
+  date: 2026-01-31T01:03:46.000+00:00
+_schema: 1.0.0
+blockId: decorated_pot
+createdAt: 2026-01-31T01:03:46.703+00:00
+enabled: true
+publicData:
+  _id: decorated_pot
+  description: Minecraft Decorated Pot
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/decorated_pot.png
+            transparent: false
+  title: Decorated Pot
+  type: DECORATION
+updatedAt: 2026-01-31T01:03:46.703+00:00
+worldId: '@shared:m'

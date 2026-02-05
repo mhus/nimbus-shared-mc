@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.356+00:00
+createdBy: editor
+enabled: true
+name: purple_terracotta.png
+path: textures/block/schematic/purple_terracotta.png
+publicData:
+  category: textures
+  description: "A blurred, seamless texture displays a surface of deep purple terracotta\
+    \ blocks, suitable for in-game building or environmental details."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: efdb9687-1a0f-424c-bc06-7cefbc15f0c4
+worldId: '@shared:m'

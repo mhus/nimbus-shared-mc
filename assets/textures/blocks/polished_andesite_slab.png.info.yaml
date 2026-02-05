@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815106
+  date: 2026-01-30T23:18:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:18:26.974+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_andesite_slab.png
+path: textures/blocks/polished_andesite_slab.png
+publicData:
+  author: DALL-E
+  description: "This blurry, uniformly medium-dark grey square texture represents\
+    \ a polished andesite slab, intended for use as a building or decorative block\
+    \ in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Andesite Slab block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 482
+storageId: 2c37f9af-e77e-4b02-ab4a-a7dbf5d540da
+worldId: '@shared:m'

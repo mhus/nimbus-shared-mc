@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.429+00:00
+createdBy: editor
+enabled: true
+name: orange_concrete_powder.png
+path: textures/block/schematic/orange_concrete_powder.png
+publicData:
+  category: textures
+  description: "This game asset presents a block texture of orange concrete powder,\
+    \ featuring a granular surface with subtle darker orange specks, characteristic\
+    \ of a loose, dusty material."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: 5557ecca-e749-4a78-92d7-65f5b2c044ed
+worldId: '@shared:m'

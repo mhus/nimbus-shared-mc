@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819386
+  date: 2026-01-31T00:29:46.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:29:46.753+00:00
+createdBy: AI-Generator
+enabled: true
+name: vault.png
+path: textures/blocks/vault.png
+publicData:
+  author: DALL-E
+  description: "This blurry image displays a repeating pattern of soft, warm orange-brown\
+    \ squares, suggestive of a textured, possibly metallic or gold-plated surface\
+    \ for a game vault or secure container."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Vault block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 918
+storageId: 85c0c427-1077-46e2-9ba3-d3f224e08a21
+worldId: '@shared:m'

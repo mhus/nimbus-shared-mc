@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810878
+  date: 2026-01-30T22:07:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:07:58.752+00:00
+createdBy: AI-Generator
+enabled: true
+name: end_gateway.png
+path: textures/blocks/end_gateway.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating grid of small, square-like elements\
+    \ with a gradient from deep red to amber-brown, forming a textured surface likely\
+    \ used for an \"end gateway\" block or portal in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a End Gateway block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 947
+storageId: d090f68d-6560-4dc5-a9e9-2a5a7a01a9d3
+worldId: '@shared:m'

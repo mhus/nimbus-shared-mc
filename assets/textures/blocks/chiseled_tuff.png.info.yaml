@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807847
+  date: 2026-01-30T21:17:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:17:27.226+00:00
+createdBy: AI-Generator
+enabled: true
+name: chiseled_tuff.png
+path: textures/blocks/chiseled_tuff.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset depicts a chiseled block of tuff, featuring\
+    \ a warm beige and light brown coloration with subtle patterns suggesting carved\
+    \ details, likely intended as a decorative building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chiseled Tuff block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 860
+storageId: 8ed5f51f-65bd-42b9-848c-7c32f373fb11
+worldId: '@shared:m'

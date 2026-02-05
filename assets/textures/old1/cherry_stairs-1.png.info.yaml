@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802936
+  date: 2026-01-30T19:55:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:36.048+00:00
+createdBy: editor
+enabled: true
+name: cherry_stairs-1.png
+path: textures/old1/cherry_stairs-1.png
+publicData:
+  author: DALL-E
+  description: "A pixelated, diamond-shaped game asset features a set of stairs rendered\
+    \ in various shades of cherry red and pink, with subtle darker outlines, all set\
+    \ against a light blue background."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Stairs texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 894
+storageId: b86b30c9-02bd-4cf5-9237-6082540a3fb7
+worldId: '@shared:m'

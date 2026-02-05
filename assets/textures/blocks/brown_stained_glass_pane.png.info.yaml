@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806752
+  date: 2026-01-30T20:59:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:59:12.624+00:00
+createdBy: AI-Generator
+enabled: true
+name: brown_stained_glass_pane.png
+path: textures/blocks/brown_stained_glass_pane.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a grid of blurred brown squares, each subtly lighter\
+    \ towards its center, representing a translucent brown stained glass pane for\
+    \ a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brown Stained Glass Pane block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 654
+storageId: 4e7649f7-2670-4c05-828e-2ad3abfbbac9
+worldId: '@shared:m'

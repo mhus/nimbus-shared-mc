@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812753
+  date: 2026-01-30T22:39:13.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:39:13.990+00:00
+createdBy: AI-Generator
+enabled: true
+name: lime_candle.png
+path: textures/blocks/lime_candle.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated asset depicts a lime green candle, characterized\
+    \ by its vibrant green hue, subtle horizontal lighter striations, and a hint of\
+    \ a darker vertical element possibly representing a wick."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Lime Candle block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 911
+storageId: 8f2d9935-fcb2-44b5-99b5-55c8d3e6d44c
+worldId: '@shared:m'

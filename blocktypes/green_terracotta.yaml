@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821487
+  date: 2026-01-31T01:04:47.000+00:00
+_schema: 1.0.0
+blockId: green_terracotta
+createdAt: 2026-01-31T01:04:47.993+00:00
+enabled: true
+publicData:
+  _id: green_terracotta
+  description: Minecraft Green Terracotta
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/green_terracotta.png
+            transparent: false
+  title: Green Terracotta
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:04:47.993+00:00
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.290+00:00
+createdBy: editor
+enabled: true
+name: podzol_top.png
+path: textures/block/schematic/podzol_top.png
+publicData:
+  category: textures
+  description: "This blurry, pixelated game asset depicts the top surface of a podzol\
+    \ block, featuring a mottled pattern of dark olive green and earthy brown tones,\
+    \ suggestive of rich soil covered with organic debris."
+  extension: .png
+  mimeType: image/png
+size: 281
+storageId: d56f2389-a323-41e7-9336-53ed4d4fd972
+worldId: '@shared:m'

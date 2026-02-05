@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805668
+  date: 2026-01-30T20:41:08.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:41:08.707+00:00
+createdBy: AI-Generator
+enabled: true
+name: black_banner.png
+path: textures/blocks/black_banner.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a seamless, tiled pattern of dark gray and black\
+    \ squares with subtle gradients, forming a textured background or UI element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Black Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 768
+storageId: 152f1b16-b33f-4403-9891-32e14110b5d8
+worldId: '@shared:m'

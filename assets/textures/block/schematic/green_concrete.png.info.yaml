@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.825+00:00
+createdBy: editor
+enabled: true
+name: green_concrete.png
+path: textures/block/schematic/green_concrete.png
+publicData:
+  category: textures
+  description: "This dark, muted green texture, featuring subtle blurred variations,\
+    \ represents a tileable surface asset like green concrete or a similar ground\
+    \ material for game environments."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 7ad5cdcd-9347-4278-9f9c-9d5c4136a43b
+worldId: '@shared:m'

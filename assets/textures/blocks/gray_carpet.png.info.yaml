@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811617
+  date: 2026-01-30T22:20:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:20:17.946+00:00
+createdBy: AI-Generator
+enabled: true
+name: gray_carpet.png
+path: textures/blocks/gray_carpet.png
+publicData:
+  author: DALL-E
+  description: "A tileable game asset featuring a mottled gray carpet texture, suitable\
+    \ for flooring, with subtle variations in light and dark gray creating a soft,\
+    \ uniform appearance."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gray Carpet block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 702
+storageId: fb945386-a561-42f4-8814-71d3fdf12a25
+worldId: '@shared:m'

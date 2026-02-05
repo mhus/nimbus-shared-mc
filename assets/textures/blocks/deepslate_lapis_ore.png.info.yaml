@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810354
+  date: 2026-01-30T21:59:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:59:14.983+00:00
+createdBy: AI-Generator
+enabled: true
+name: deepslate_lapis_ore.png
+path: textures/blocks/deepslate_lapis_ore.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset displays a repeating grid pattern of muted\
+    \ orange-brown square shapes against a dark brown, almost black, background, likely\
+    \ representing a deepslate lapis ore block texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Deepslate Lapis Ore block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 783
+storageId: 4a70df71-5b8c-4f7b-a859-f633e459d024
+worldId: '@shared:m'

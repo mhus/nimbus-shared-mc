@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802887
+  date: 2026-01-30T19:54:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:47.114+00:00
+createdBy: editor
+enabled: true
+name: cactus_flower.png
+path: textures/old1/cactus_flower.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated game asset depicts a stylized cactus flower,\
+    \ featuring muted green and reddish-orange tones with a lighter, possibly yellow\
+    \ or white, center, forming a symmetrical, somewhat spiky floral design."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cactus Flower texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 872
+storageId: 69d44895-84fc-4111-8fbb-0a77d05da858
+worldId: '@shared:m'

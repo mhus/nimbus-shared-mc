@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814956
+  date: 2026-01-30T23:15:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:15:56.546+00:00
+createdBy: AI-Generator
+enabled: true
+name: piston_head.png
+path: textures/blocks/piston_head.png
+publicData:
+  author: DALL-E
+  description: "This pixel art asset, named 'piston_head.png', displays a small, rectangular\
+    \ segment featuring a gradient of warm orange-brown hues intersected by three\
+    \ prominent, thin, horizontal white stripes, suggesting a mechanical component\
+    \ like a piston head or a material for crafting industrial elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Piston Head block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 896
+storageId: cd0be4ec-a856-4159-816c-3633b7c9c91e
+worldId: '@shared:m'

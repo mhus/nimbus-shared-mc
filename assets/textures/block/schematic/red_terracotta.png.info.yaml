@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.274+00:00
+createdBy: editor
+enabled: true
+name: red_terracotta.png
+path: textures/block/schematic/red_terracotta.png
+publicData:
+  category: textures
+  description: "This game asset is a seamless, reddish-brown terracotta texture featuring\
+    \ a slightly blurred, repeating pattern of irregular, block-like shapes, ideal\
+    \ for architectural elements like walls or flooring."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: 0753e4de-ee04-4fbe-bfb6-42747c134780
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.403+00:00
+createdBy: editor
+enabled: true
+name: lectern_top.png
+path: textures/block/schematic/lectern_top.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a simple, rectangular wooden lectern\
+    \ top in shades of brown, featuring a subtle central indentation or outline suggesting\
+    \ a surface for holding a book or scroll."
+  extension: .png
+  mimeType: image/png
+size: 247
+storageId: 857b5841-12e0-4de7-9a00-b7e2de92b539
+worldId: '@shared:m'

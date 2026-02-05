@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813790
+  date: 2026-01-30T22:56:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:56:30.068+00:00
+createdBy: AI-Generator
+enabled: true
+name: orange_terracotta.png
+path: textures/blocks/orange_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This seamless, tileable game texture displays a repeating pattern\
+    \ of warm, earthy orange and brown terracotta-like shades with subtle, rounded\
+    \ indentations, suitable for a block or surface material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Orange Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 879
+storageId: 347a21b8-b7a7-48e4-9cf5-9031484bf58d
+worldId: '@shared:m'

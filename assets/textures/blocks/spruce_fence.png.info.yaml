@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818133
+  date: 2026-01-31T00:08:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:08:53.910+00:00
+createdBy: AI-Generator
+enabled: true
+name: spruce_fence.png
+path: textures/blocks/spruce_fence.png
+publicData:
+  author: DALL-E
+  description: "The image shows a pixelated, blurry game asset of a spruce wood fence,\
+    \ presenting a pattern of vertical yellowish-brown elements accented with subtle\
+    \ green details."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Spruce Fence block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 867
+storageId: c2563c8f-45cf-4dbd-920c-5b91cbe8ffd0
+worldId: '@shared:m'

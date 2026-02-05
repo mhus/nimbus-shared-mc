@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.340+00:00
+createdBy: editor
+enabled: true
+name: lectern_front.png
+path: textures/block/schematic/lectern_front.png
+publicData:
+  category: textures
+  description: "A blurry, low-resolution image depicts the front of a lectern, featuring\
+    \ a dark rectangular panel with a prominent green section on the left, a red section\
+    \ in the middle, and a thin blue strip on the right, all set against a muted brown\
+    \ background."
+  extension: .png
+  mimeType: image/png
+size: 295
+storageId: 172a8742-4468-4ea1-aeb5-70114ace5ca0
+worldId: '@shared:m'

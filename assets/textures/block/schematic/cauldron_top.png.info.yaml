@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.699+00:00
+createdBy: editor
+enabled: true
+name: cauldron_top.png
+path: textures/block/schematic/cauldron_top.png
+publicData:
+  category: textures
+  description: "This asset displays a vibrant, blurred green square, likely representing\
+    \ the bubbling liquid or potion seen from the top of a cauldron, set against a\
+    \ darker, indistinct background."
+  extension: .png
+  mimeType: image/png
+size: 227
+storageId: 37c1a702-17e6-49a2-9529-1c51706aa9fe
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.031+00:00
+createdBy: editor
+enabled: true
+name: oak_log1.png
+path: textures/block/schematic/oak_log1.png
+publicData:
+  category: textures
+  description: "This blurry, pixelated texture displays a pattern of various brown\
+    \ rectangular patches, likely serving as a tileable surface for an oak log or\
+    \ tree bark in a game."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: 3c563e18-6aa4-4829-9f0f-9f5f89d561e2
+worldId: '@shared:m'

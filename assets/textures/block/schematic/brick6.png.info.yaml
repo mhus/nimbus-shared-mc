@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.936+00:00
+createdBy: editor
+enabled: true
+name: brick6.png
+path: textures/block/schematic/brick6.png
+publicData:
+  category: textures
+  description: "This pixelated game asset displays a rustic reddish-brown brick wall\
+    \ texture with darker brown mortar lines, arranged in a classic staggered pattern,\
+    \ suitable for environmental backgrounds or breakable blocks."
+  extension: .png
+  mimeType: image/png
+size: 354
+storageId: b77b5e84-64d1-4357-ae48-3cbe122aafc9
+worldId: '@shared:m'

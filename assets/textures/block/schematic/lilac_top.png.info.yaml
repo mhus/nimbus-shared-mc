@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.902+00:00
+createdBy: editor
+enabled: true
+name: lilac_top.png
+path: textures/block/schematic/lilac_top.png
+publicData:
+  category: textures
+  description: "A blurred, stylized game asset depicts the vibrant purple flower clusters\
+    \ and green stems of a plant, likely the top of a lilac or lavender, set against\
+    \ a dark green background, serving as environmental flora."
+  extension: .png
+  mimeType: image/png
+size: 285
+storageId: 9518aed8-8e41-4cfe-9a26-89eb127d18ea
+worldId: '@shared:m'

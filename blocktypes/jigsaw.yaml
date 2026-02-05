@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821504
+  date: 2026-01-31T01:05:04.000+00:00
+_schema: 1.0.0
+blockId: jigsaw
+createdAt: 2026-01-31T01:05:04.177+00:00
+enabled: true
+publicData:
+  _id: jigsaw
+  description: Minecraft Jigsaw
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/jigsaw.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/jigsaw.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/jigsaw.png
+            transparent: false
+  title: Jigsaw
+  type: UTILITY
+updatedAt: 2026-01-31T01:05:04.178+00:00
+worldId: '@shared:m'

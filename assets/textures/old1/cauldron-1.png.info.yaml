@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802907
+  date: 2026-01-30T19:55:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:07.161+00:00
+createdBy: editor
+enabled: true
+name: cauldron-1.png
+path: textures/old1/cauldron-1.png
+publicData:
+  author: DALL-E
+  description: "A dark, rounded cauldron sits over a glowing orange fire, suggesting\
+    \ an active brewing process for potions or concoctions."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cauldron texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 987
+storageId: 05c18994-58a9-48ed-9473-66a1d20ac851
+worldId: '@shared:m'

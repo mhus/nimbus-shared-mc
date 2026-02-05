@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817296
+  date: 2026-01-30T23:54:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:54:56.778+00:00
+createdBy: AI-Generator
+enabled: true
+name: sculk_sensor.png
+path: textures/blocks/sculk_sensor.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry, low-resolution image depicts a reddish-pink\
+    \ grid pattern with subtle highlights, representing an abstract or placeholder\
+    \ visual for a sculk sensor game element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Sculk Sensor block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 862
+storageId: f1f10b33-26a1-4b0f-9697-87c5c044dcdb
+worldId: '@shared:m'

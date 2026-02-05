@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811785
+  date: 2026-01-30T22:23:05.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:23:05.088+00:00
+createdBy: AI-Generator
+enabled: true
+name: gray_wool.png
+path: textures/blocks/gray_wool.png
+publicData:
+  author: DALL-E
+  description: "This is a seamless tileable texture featuring alternating horizontal\
+    \ stripes of light and medium gray, designed to represent a coarse gray wool fabric\
+    \ or a similar textile material in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gray Wool block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 701
+storageId: 1b0238db-76fb-48d4-af22-b47761115d63
+worldId: '@shared:m'

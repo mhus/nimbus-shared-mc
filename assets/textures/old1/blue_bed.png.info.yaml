@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802834
+  date: 2026-01-30T19:53:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:54.856+00:00
+createdBy: editor
+enabled: true
+name: blue_bed.png
+path: textures/old1/blue_bed.png
+publicData:
+  author: DALL-E
+  description: "A top-down pixel art bed features a vibrant blue frame, a lighter\
+    \ blue mattress, and two reddish-brown pillows, serving as a cozy furniture asset\
+    \ for player housing."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Bed texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 891
+storageId: f27003ad-ceb6-4019-9e8c-ca794e175a18
+worldId: '@shared:m'

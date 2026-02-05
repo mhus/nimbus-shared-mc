@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802834
+  date: 2026-01-30T19:53:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:54.709+00:00
+createdBy: editor
+enabled: true
+name: blue_banner.png
+path: textures/old1/blue_banner.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset depicts a symmetrical, dark blue banner-like\
+    \ element with a central horizontal lighter blue glow and faint, possibly metallic,\
+    \ decorative corner accents, likely serving as a UI background or title display."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Banner texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 913
+storageId: 43c61b96-d332-44a4-b125-6b4896128bf4
+worldId: '@shared:m'

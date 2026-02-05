@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.515+00:00
+createdBy: editor
+enabled: true
+name: polished_blackstone.png
+path: textures/block/schematic/polished_blackstone.png
+publicData:
+  category: textures
+  description: "This game asset presents a dark, smooth, and subtly textured square\
+    \ block of polished blackstone, featuring varying shades of charcoal and dark\
+    \ grey, suggesting a durable building material."
+  extension: .png
+  mimeType: image/png
+size: 293
+storageId: b049314f-693d-451a-8b30-f7a70c463ee3
+worldId: '@shared:m'

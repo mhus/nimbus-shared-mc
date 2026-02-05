@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817622
+  date: 2026-01-31T00:00:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:00:22.974+00:00
+createdBy: AI-Generator
+enabled: true
+name: smooth_quartz.png
+path: textures/blocks/smooth_quartz.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a smooth, light beige and off-white tiled texture\
+    \ with subtle hints of pink and yellow, likely representing a polished quartz\
+    \ block for construction or decorative purposes in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Smooth Quartz block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 847
+storageId: f3e72c2f-6325-4128-aae5-a4f8cf9c64a8
+worldId: '@shared:m'

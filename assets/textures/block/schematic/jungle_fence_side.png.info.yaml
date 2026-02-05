@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.660+00:00
+createdBy: editor
+enabled: true
+name: jungle_fence_side.png
+path: textures/block/schematic/jungle_fence_side.png
+publicData:
+  category: textures
+  description: "This asset depicts a simple brown wooden fence segment featuring a\
+    \ central vertical post with two horizontal rails extending from it, likely intended\
+    \ for a jungle-themed game environment."
+  extension: .png
+  mimeType: image/png
+size: 257
+storageId: bce663dd-89cb-49e2-8298-14e1542a537c
+worldId: '@shared:m'

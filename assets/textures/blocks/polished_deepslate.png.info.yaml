@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815339
+  date: 2026-01-30T23:22:19.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:22:19.012+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_deepslate.png
+path: textures/blocks/polished_deepslate.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurry, dark brown square with faint, repeating\
+    \ lighter specks, suggesting a tileable texture for polished deepslate."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Deepslate block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 490
+storageId: e7f49308-8cf1-4b10-a9e2-cd4a8dde54fd
+worldId: '@shared:m'

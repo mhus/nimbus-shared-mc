@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815033
+  date: 2026-01-30T23:17:13.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:17:13.053+00:00
+createdBy: AI-Generator
+enabled: true
+name: player_wall_head.png
+path: textures/blocks/player_wall_head.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry, low-resolution pixel art asset displays an\
+    \ abstract, repeating pattern of light green and pale pink squares, likely intended\
+    \ as a small sprite for a player's head or a wall texture in a highly pixelated\
+    \ game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Player Wall Head block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 881
+storageId: 9623ba79-bf71-49df-95c0-bf30be0a0ea9
+worldId: '@shared:m'

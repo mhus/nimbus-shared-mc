@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821427
+  date: 2026-01-31T01:03:47.000+00:00
+_schema: 1.0.0
+blockId: deepslate
+createdAt: 2026-01-31T01:03:47.225+00:00
+enabled: true
+publicData:
+  _id: deepslate
+  description: Minecraft Deepslate
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/deepslate.png
+            transparent: false
+  title: Deepslate
+  type: GROUND
+updatedAt: 2026-01-31T01:03:47.225+00:00
+worldId: '@shared:m'

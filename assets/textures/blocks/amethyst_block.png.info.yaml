@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804545
+  date: 2026-01-30T20:22:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:22:25.278+00:00
+createdBy: AI-Generator
+enabled: true
+name: amethyst_block.png
+path: textures/blocks/amethyst_block.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset depicts a block or tile texture,\
+    \ featuring a grid pattern with prominent purple and lavender hues, accented by\
+    \ white highlights and darker outlines, representing an amethyst-themed block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Amethyst Block block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 916
+storageId: 36dba46b-7f03-411d-b639-34b12b327106
+worldId: '@shared:m'

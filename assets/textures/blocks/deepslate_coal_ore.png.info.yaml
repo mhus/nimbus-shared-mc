@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810237
+  date: 2026-01-30T21:57:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:57:17.499+00:00
+createdBy: AI-Generator
+enabled: true
+name: deepslate_coal_ore.png
+path: textures/blocks/deepslate_coal_ore.png
+publicData:
+  author: DALL-E
+  description: "A blurred, reddish-brown square texture, likely representing a game\
+    \ asset for deepslate coal ore, suggests a dark, textured stone block with embedded,\
+    \ unrefined black minerals."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Deepslate Coal Ore block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 525
+storageId: 4eab703f-6f2d-40e6-89bd-50d193be6d1f
+worldId: '@shared:m'

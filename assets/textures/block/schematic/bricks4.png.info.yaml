@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.054+00:00
+createdBy: editor
+enabled: true
+name: bricks4.png
+path: textures/block/schematic/bricks4.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a texture of reddish-brown bricks,\
+    \ arranged in a staggered pattern, with slight color variations suggesting an\
+    \ aged or natural brick wall surface."
+  extension: .png
+  mimeType: image/png
+size: 308
+storageId: c4a0b347-de1f-496c-b186-240e144fa52c
+worldId: '@shared:m'

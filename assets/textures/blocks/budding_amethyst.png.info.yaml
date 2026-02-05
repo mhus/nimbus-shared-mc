@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806924
+  date: 2026-01-30T21:02:04.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:02:04.030+00:00
+createdBy: AI-Generator
+enabled: true
+name: budding_amethyst.png
+path: textures/blocks/budding_amethyst.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a cluster of small, light purple, crystalline formations,\
+    \ resembling budding amethyst crystals or a mineral deposit, set against a darker\
+    \ purplish-brown background, likely representing a collectible resource or decorative\
+    \ element within a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Budding Amethyst block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 870
+storageId: 43fcc7e0-f3ce-418d-955a-e116edfe7de8
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.261+00:00
+createdBy: editor
+enabled: true
+name: stone10.png
+path: textures/block/schematic/stone10.png
+publicData:
+  category: textures
+  description: "This blurry, seamless texture features a grid of muted brown and grey\
+    \ squares with subtle highlights, designed for a stone or tiled surface like a\
+    \ wall or ground in a game."
+  extension: .png
+  mimeType: image/png
+size: 313
+storageId: 4acd27f8-78d0-4659-bf69-213f178c7630
+worldId: '@shared:m'

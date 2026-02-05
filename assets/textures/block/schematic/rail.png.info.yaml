@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.798+00:00
+createdBy: editor
+enabled: true
+name: rail.png
+path: textures/block/schematic/rail.png
+publicData:
+  category: textures
+  description: "A pixel-art segment of train tracks features two dark vertical rails\
+    \ connected by two brown horizontal ties with small dark fastenings, all set against\
+    \ a muted green background."
+  extension: .png
+  mimeType: image/png
+size: 313
+storageId: eb775bc5-4f07-465c-a7ce-8895feb05b89
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818059
+  date: 2026-01-31T00:07:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:07:39.088+00:00
+createdBy: AI-Generator
+enabled: true
+name: sponge.png
+path: textures/blocks/sponge.png
+publicData:
+  author: DALL-E
+  description: "This game asset is a soft, repeating orange texture featuring blurred\
+    \ lighter square-like patterns, strongly resembling a porous sponge block or material\
+    \ for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Sponge block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 825
+storageId: 1968f5a7-8ab0-4c44-94dc-40193f4ab98d
+worldId: '@shared:m'

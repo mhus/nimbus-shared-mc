@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.321+00:00
+createdBy: editor
+enabled: true
+name: purple_stained_glass.png
+path: textures/block/schematic/purple_stained_glass.png
+publicData:
+  category: textures
+  description: "A pixel art icon depicts a vibrant purple, irregularly shaped panel,\
+    \ resembling a piece of stained glass, set within a dark grey border with small\
+    \ glowing purple accents at its corners."
+  extension: .png
+  mimeType: image/png
+size: 273
+storageId: b0cb6fc2-3af2-4e83-ad1b-df9a3faad341
+worldId: '@shared:m'

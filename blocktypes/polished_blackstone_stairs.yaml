@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821644
+  date: 2026-01-31T01:07:24.000+00:00
+_schema: 1.0.0
+blockId: polished_blackstone_stairs
+createdAt: 2026-01-31T01:07:24.792+00:00
+enabled: true
+publicData:
+  _id: polished_blackstone_stairs
+  description: Minecraft Polished Blackstone Stairs
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE
+            transparent: false
+  title: Polished Blackstone Stairs
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:07:24.792+00:00
+worldId: '@shared:m'

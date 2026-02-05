@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808417
+  date: 2026-01-30T21:26:57.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:26:57.108+00:00
+createdBy: AI-Generator
+enabled: true
+name: copper_lantern.png
+path: textures/blocks/copper_lantern.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a textured copper lantern, featuring a warm, medium\
+    \ orange-brown hue with a subtle gradient and a faint, grid-like pattern of subtle\
+    \ indentations on its left side, representing a metallic surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Copper Lantern block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 641
+storageId: ac8d8f4a-4329-427c-af92-e5755fb9d084
+worldId: '@shared:m'

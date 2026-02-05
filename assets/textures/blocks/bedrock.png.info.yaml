@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805216
+  date: 2026-01-30T20:33:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:33:36.929+00:00
+createdBy: AI-Generator
+enabled: true
+name: bedrock.png
+path: textures/blocks/bedrock.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a repeating pattern of reddish\
+    \ and yellowish-brown squares, creating a rough, stony texture suitable for bedrock\
+    \ or an unbreakable terrain block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bedrock block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 932
+storageId: 3201823a-ed99-4707-ae50-28dec9ee5bfb
+worldId: '@shared:m'

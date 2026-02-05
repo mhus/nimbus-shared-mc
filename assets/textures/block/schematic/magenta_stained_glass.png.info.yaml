@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.709+00:00
+createdBy: editor
+enabled: true
+name: magenta_stained_glass.png
+path: textures/block/schematic/magenta_stained_glass.png
+publicData:
+  category: textures
+  description: "A pixelated game asset features a vibrant, glowing magenta-purple\
+    \ irregular shape with rounded indents, set within a dark gray frame and accented\
+    \ by small bright corner pixels, likely serving as a decorative block or magical\
+    \ icon."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: 600852a9-3199-4054-abb4-a885f4bf5dcd
+worldId: '@shared:m'

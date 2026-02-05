@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821827
+  date: 2026-01-31T01:10:27.000+00:00
+_schema: 1.0.0
+blockId: waxed_weathered_chiseled_copper
+createdAt: 2026-01-31T01:10:27.927+00:00
+enabled: true
+publicData:
+  _id: waxed_weathered_chiseled_copper
+  description: Minecraft Waxed Weathered Chiseled Copper
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: "GENERATE: textures/block/waxed_weathered_chiseled_copper.png"
+            transparent: false
+  title: Waxed Weathered Chiseled Copper
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:10:27.928+00:00
+worldId: '@shared:m'

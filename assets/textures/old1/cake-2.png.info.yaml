@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802887
+  date: 2026-01-30T19:54:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:47.236+00:00
+createdBy: editor
+enabled: true
+name: cake-2.png
+path: textures/old1/cake-2.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurred image displays an abstract, grid-like\
+    \ pattern of muted reds, oranges, browns, and grays, suggesting a very low-resolution\
+    \ representation of a cake"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cake texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 981
+storageId: 3bc33276-7af8-4d35-ae51-0e76f53c210e
+worldId: '@shared:m'

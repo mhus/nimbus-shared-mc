@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814629
+  date: 2026-01-30T23:10:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:10:29.131+00:00
+createdBy: AI-Generator
+enabled: true
+name: piglin_wall_head.png
+path: textures/blocks/piglin_wall_head.png
+publicData:
+  author: DALL-E
+  description: "This game asset, identified as a 'piglin_wall_head', displays a heavily\
+    \ blurred and pixelated texture dominated by shades of tan and light brown, hinting\
+    \ at the blocky, stylized form"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Piglin Wall Head block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 861
+storageId: e6b2a071-4214-4334-9040-39de0bc0906f
+worldId: '@shared:m'

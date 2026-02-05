@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.805+00:00
+createdBy: editor
+enabled: true
+name: dead_brain_coral.png
+path: textures/block/schematic/dead_brain_coral.png
+publicData:
+  category: textures
+  description: "A small, pixelated asset depicts a lumpy, convoluted formation of\
+    \ dull purple and grey dead brain coral, suitable for an underwater environment."
+  extension: .png
+  mimeType: image/png
+size: 271
+storageId: ae0460e5-4cef-4adc-a436-164c1844942c
+worldId: '@shared:m'

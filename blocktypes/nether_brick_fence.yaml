@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821576
+  date: 2026-01-31T01:06:16.000+00:00
+_schema: 1.0.0
+blockId: nether_brick_fence
+createdAt: 2026-01-31T01:06:16.856+00:00
+enabled: true
+publicData:
+  _id: nether_brick_fence
+  description: Minecraft Nether Brick Fence
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/block/nether_bricks.png
+            transparent: false
+  title: Nether Brick Fence
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:06:16.856+00:00
+worldId: '@shared:m'

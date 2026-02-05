@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817442
+  date: 2026-01-30T23:57:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:57:22.387+00:00
+createdBy: AI-Generator
+enabled: true
+name: shulker_box.png
+path: textures/blocks/shulker_box.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a Shulker Box, a storage item from\
+    \ Minecraft, rendered in shades of light to olive green with a subtle, dotted\
+    \ texture suggestive of its blocky form."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Shulker Box block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 734
+storageId: e4204999-f959-459c-b92d-7e5be3828dbc
+worldId: '@shared:m'

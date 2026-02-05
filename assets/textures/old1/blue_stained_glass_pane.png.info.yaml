@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802849
+  date: 2026-01-30T19:54:09.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:09.951+00:00
+createdBy: editor
+enabled: true
+name: blue_stained_glass_pane.png
+path: textures/old1/blue_stained_glass_pane.png
+publicData:
+  author: DALL-E
+  description: "This pixelated icon depicts a square blue stained glass pane, featuring\
+    \ a radiant, concentric pattern of light to dark blue hues with a bright central\
+    \ highlight, suggesting a decorative building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Stained Glass Pane texture for high\
+      \ quality game development, designed for an overhead view. The texture must\
+      \ be seamless and tileable, ensuring it can be used as a repeating background\
+      \ in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 937
+storageId: 0b271025-31fd-4b26-b178-5b39026fdb20
+worldId: '@shared:m'

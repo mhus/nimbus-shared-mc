@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769028937
+  date: 2026-01-21T20:55:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:55:37.854+00:00
+createdBy: editor
+enabled: true
+name: lilac_bottom.png
+path: textures/block/plant/lilac_bottom.png
+publicData:
+  category: textures
+  color: "#a9b8ae"
+  description: "The image shows a stylized, pixelated green stem with purple, flower-like\
+    \ projections, likely representing a section of a lilac plant. The graphic has\
+    \ a simple, almost 8-bit aesthetic."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 317
+storageId: ef781a80-0262-4e4a-b1ed-be98096158af
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814300
+  date: 2026-01-30T23:05:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:05:00.549+00:00
+createdBy: AI-Generator
+enabled: true
+name: pale_oak_hanging_sign.png
+path: textures/blocks/pale_oak_hanging_sign.png
+publicData:
+  author: DALL-E
+  description: "A blurry, pixelated game asset displays a grid pattern in pale tan\
+    \ and off-white tones, abstractly representing a low-detail pale oak hanging sign."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pale Oak Hanging Sign block (FRONT side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 895
+storageId: 39b1f427-a02b-48c7-afd0-90913cbb333a
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813166
+  date: 2026-01-30T22:46:06.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:46:06.590+00:00
+createdBy: AI-Generator
+enabled: true
+name: mangrove_slab.png
+path: textures/blocks/mangrove_slab.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurred, repeating pattern of warm reddish-brown\
+    \ and golden-brown tones, suggesting a stylized or low-resolution texture for\
+    \ a mangrove wood slab in a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Mangrove Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 919
+storageId: 08618af8-96c1-43ee-9df8-8deddbfc01d1
+worldId: '@shared:m'

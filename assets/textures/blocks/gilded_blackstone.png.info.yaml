@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811267
+  date: 2026-01-30T22:14:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:14:27.432+00:00
+createdBy: AI-Generator
+enabled: true
+name: gilded_blackstone.png
+path: textures/blocks/gilded_blackstone.png
+publicData:
+  author: DALL-E
+  description: "A blurry, repeating grid pattern of dark brown and golden-brown squares\
+    \ suggests a textured game block, possibly gilded blackstone, with a subtle shimmering\
+    \ or metallic quality."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gilded Blackstone block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 711
+storageId: d7b4d146-8f5f-4ea4-8a4f-c9b9190faa36
+worldId: '@shared:m'

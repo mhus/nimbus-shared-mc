@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.648+00:00
+createdBy: editor
+enabled: true
+name: oak_bark_top.png
+path: textures/block/schematic/oak_bark_top.png
+publicData:
+  category: textures
+  description: "This game asset displays a rough, blocky texture of oak bark, featuring\
+    \ irregular rectangular segments in various shades of brown and tan, designed\
+    \ to represent the top surface of a tree trunk or a cut wooden block."
+  extension: .png
+  mimeType: image/png
+size: 333
+storageId: ea97b85b-1320-4d82-82eb-e1237f7a6eca
+worldId: '@shared:m'

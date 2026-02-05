@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802798
+  date: 2026-01-30T19:53:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:18.187+00:00
+createdBy: editor
+enabled: true
+name: beacon.png
+path: textures/old1/beacon.png
+publicData:
+  author: DALL-E
+  description: "This pixelated blue and white icon depicts a glowing, stylized symbol\
+    \ within a circular shape, likely representing a beacon or waypoint in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Beacon texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 824
+storageId: 60afc19f-df45-4390-b9bf-f8abffe8714e
+worldId: '@shared:m'

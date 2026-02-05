@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818314
+  date: 2026-01-31T00:11:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:11:54.321+00:00
+createdBy: AI-Generator
+enabled: true
+name: spruce_stairs.png
+path: textures/blocks/spruce_stairs.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry and pixelated game asset displays a pattern\
+    \ of muted green and light brown horizontal bands, representing a texture for\
+    \ spruce wood stairs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Spruce Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 762
+storageId: 74755f30-4301-4f44-bfd2-969384a2e6db
+worldId: '@shared:m'

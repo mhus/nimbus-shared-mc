@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805439
+  date: 2026-01-30T20:37:19.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:37:19.440+00:00
+createdBy: AI-Generator
+enabled: true
+name: birch_hanging_sign.png
+path: textures/blocks/birch_hanging_sign.png
+publicData:
+  author: DALL-E
+  description: "The asset displays a light beige-yellow rectangular texture featuring\
+    \ distinct horizontal white and light grey stripes, visually suggesting a planked\
+    \ surface suitable for a birch hanging sign."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Birch Hanging Sign block (PLANK side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 444
+storageId: 6a04233b-56d5-4933-a64b-7eb351c3aa87
+worldId: '@shared:m'

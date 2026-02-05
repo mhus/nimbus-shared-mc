@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.882+00:00
+createdBy: editor
+enabled: true
+name: stone_bricks2.png
+path: textures/block/schematic/stone_bricks2.png
+publicData:
+  category: textures
+  description: "This game asset features a seamless pattern of rectangular, brownish-grey\
+    \ stone bricks with subtle shading, designed for constructing walls or architectural\
+    \ elements in a game environment."
+  extension: .png
+  mimeType: image/png
+size: 294
+storageId: 8d7ac83a-a7c5-4d99-bbc0-f3b1b2fd287a
+worldId: '@shared:m'

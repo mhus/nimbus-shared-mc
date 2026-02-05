@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821800
+  date: 2026-01-31T01:10:00.000+00:00
+_schema: 1.0.0
+blockId: warped_stairs
+createdAt: 2026-01-31T01:10:00.222+00:00
+enabled: true
+publicData:
+  _id: warped_stairs
+  description: Minecraft Warped Stairs
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:textures/block/warped_planks.png
+            transparent: false
+  title: Warped Stairs
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:10:00.222+00:00
+worldId: '@shared:m'

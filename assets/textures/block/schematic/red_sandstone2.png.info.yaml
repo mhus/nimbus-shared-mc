@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.164+00:00
+createdBy: editor
+enabled: true
+name: red_sandstone2.png
+path: textures/block/schematic/red_sandstone2.png
+publicData:
+  category: textures
+  description: "This asset is a softly rendered, repeating tile texture of reddish-brown\
+    \ and orange rectangular blocks, representing a sandstone building material for\
+    \ a game environment."
+  extension: .png
+  mimeType: image/png
+size: 294
+storageId: 773cd778-bc8b-4c01-bdc1-3fce9e5fa484
+worldId: '@shared:m'

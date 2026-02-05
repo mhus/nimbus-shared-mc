@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807410
+  date: 2026-01-30T21:10:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:10:10.523+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_pressure_plate.png
+path: textures/blocks/cherry_pressure_plate.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a flat, light red or pink pressure plate,\
+    \ likely crafted from cherry wood or adorned with cherry-themed details, designed\
+    \ to activate a game mechanism when stepped upon."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Pressure Plate block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 700
+storageId: 72b34546-bd0d-443c-b728-323bc0ad7110
+worldId: '@shared:m'

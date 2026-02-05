@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.618+00:00
+createdBy: editor
+enabled: true
+name: redstone_lamp.png
+path: textures/block/schematic/redstone_lamp.png
+publicData:
+  category: textures
+  description: "This pixelated game asset displays a dark gray block with reddish-brown\
+    \ and orange squares arranged in a symmetrical pattern, signifying a redstone\
+    \ lamp in its unlit state."
+  extension: .png
+  mimeType: image/png
+size: 294
+storageId: 169adc59-da88-4541-b35a-eeb6bec29c32
+worldId: '@shared:m'

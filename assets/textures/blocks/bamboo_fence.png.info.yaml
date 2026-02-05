@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804834
+  date: 2026-01-30T20:27:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:27:14.643+00:00
+createdBy: AI-Generator
+enabled: true
+name: bamboo_fence.png
+path: textures/blocks/bamboo_fence.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a repeating pattern of light brown and tan\
+    \ rectangular segments, forming a texture that resembles a woven or stacked bamboo\
+    \ fence with visible horizontal joints."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bamboo Fence block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 821
+storageId: 33c9dfb1-afd6-4f17-8e09-b7bf97b23fc9
+worldId: '@shared:m'

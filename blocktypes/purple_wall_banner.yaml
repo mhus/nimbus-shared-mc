@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821686
+  date: 2026-01-31T01:08:06.000+00:00
+_schema: 1.0.0
+blockId: purple_wall_banner
+createdAt: 2026-01-31T01:08:06.103+00:00
+enabled: true
+publicData:
+  _id: purple_wall_banner
+  description: Minecraft Purple Wall Banner
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/purple_wall_banner.png
+            transparent: false
+  title: Purple Wall Banner
+  type: DECORATION
+updatedAt: 2026-01-31T01:08:06.103+00:00
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813297
+  date: 2026-01-30T22:48:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:48:17.622+00:00
+createdBy: AI-Generator
+enabled: true
+name: melon.png
+path: textures/blocks/melon.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a highly pixelated and blurred mosaic of\
+    \ warm orange and yellow squares, forming a repeating pattern that abstractly\
+    \ represents a melon."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Melon block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 824
+storageId: 07489c76-04ad-4d61-901e-7a42c5b95e31
+worldId: '@shared:m'

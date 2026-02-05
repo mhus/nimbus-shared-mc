@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811690
+  date: 2026-01-30T22:21:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:21:30.368+00:00
+createdBy: AI-Generator
+enabled: true
+name: gray_shulker_box.png
+path: textures/blocks/gray_shulker_box.png
+publicData:
+  author: DALL-E
+  description: "This image depicts a gray Shulker Box, represented by a pixelated,\
+    \ grid-patterned texture in various shades of gray, indicating a portable storage\
+    \ container from a block-based game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gray Shulker Box block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 779
+storageId: 023b0641-2725-4f45-ba19-9f7db073c6ed
+worldId: '@shared:m'

@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029642
+  date: 2026-01-21T21:07:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:07:22.331+00:00
+createdBy: editor
+enabled: true
+name: birch_log1.png
+path: textures/block/tree/birch_log1.png
+publicData:
+  category: textures
+  color: "#c7bcb2"
+  description: "The image shows a blurred and faded texture of a birch log, featuring\
+    \ light beige wood with darker brown, oblong marks and knots. It has a soft focus,\
+    \ suggesting it is intended for distant or stylized use."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 276
+storageId: 660bec00-6636-4aee-86d3-3f1adff090d3
+worldId: '@shared:m'

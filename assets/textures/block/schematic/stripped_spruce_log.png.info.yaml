@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.820+00:00
+createdBy: editor
+enabled: true
+name: stripped_spruce_log.png
+path: textures/block/schematic/stripped_spruce_log.png
+publicData:
+  category: textures
+  description: "A blurred, rectangular game asset displays a mottled pattern of medium\
+    \ to dark brown hues, representing the inner wood of a stripped spruce log, ready\
+    \ for crafting or construction."
+  extension: .png
+  mimeType: image/png
+size: 272
+storageId: ea98ad54-72cb-418f-aa9d-ee13d00cf3a9
+worldId: '@shared:m'

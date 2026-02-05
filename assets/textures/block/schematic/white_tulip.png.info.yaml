@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.582+00:00
+createdBy: editor
+enabled: true
+name: white_tulip.png
+path: textures/block/schematic/white_tulip.png
+publicData:
+  category: textures
+  description: "A pixel art white tulip features a pale, cream-colored bud atop a\
+    \ slender dark green stem with small leaves, serving as a decorative plant asset."
+  extension: .png
+  mimeType: image/png
+size: 296
+storageId: 6e9809f2-9285-4523-afb9-a9d2a2c59c2c
+worldId: '@shared:m'

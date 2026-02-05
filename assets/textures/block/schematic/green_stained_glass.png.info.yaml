@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.858+00:00
+createdBy: editor
+enabled: true
+name: green_stained_glass.png
+path: textures/block/schematic/green_stained_glass.png
+publicData:
+  category: textures
+  description: "A pixel art tile depicts a pale, translucent green, irregularly shaped\
+    \ central panel, suggestive of stained glass, set within a dark grey square frame\
+    \ with subtle green corner accents."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: d1088ff4-fae4-4f0b-86f6-c236b4f8df7c
+worldId: '@shared:m'

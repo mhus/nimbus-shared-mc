@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815542
+  date: 2026-01-30T23:25:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:25:42.151+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_tuff_slab.png
+path: textures/blocks/polished_tuff_slab.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a uniformly blurred, light orange-peach rectangle,\
+    \ which, based on its filename, represents a polished tuff slab, likely intended\
+    \ as a building material or decorative block in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Tuff Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 679
+storageId: 6b5bdc48-3d20-44d7-9d36-9a9860200444
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819064
+  date: 2026-01-31T00:24:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:24:24.884+00:00
+createdBy: AI-Generator
+enabled: true
+name: tripwire.png
+path: textures/blocks/tripwire.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated asset, composed of indistinct reddish-brown\
+    \ and light beige tones, likely represents a tripwire designed to be subtle and\
+    \ blend into its environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Tripwire block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 922
+storageId: c1c2801d-6648-457c-8912-e43f89183a64
+worldId: '@shared:m'

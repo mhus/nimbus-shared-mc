@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816894
+  date: 2026-01-30T23:48:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:48:14.862+00:00
+createdBy: AI-Generator
+enabled: true
+name: redstone_wire.png
+path: textures/blocks/redstone_wire.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset features a reddish-brown base with a grid\
+    \ of faint, lighter red glowing square patterns, representing a redstone wire."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Redstone Wire block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 818
+storageId: 6b5a6d3d-2e05-4e33-89b4-c6d89742ecaf
+worldId: '@shared:m'

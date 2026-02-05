@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812001
+  date: 2026-01-30T22:26:41.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:26:41.990+00:00
+createdBy: AI-Generator
+enabled: true
+name: green_stained_glass_pane.png
+path: textures/blocks/green_stained_glass_pane.png
+publicData:
+  author: DALL-E
+  description: "A blurry, vibrant green, rectangular pane of stained glass, ready\
+    \ for use as a decorative or structural game element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Green Stained Glass Pane block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 765
+storageId: a839101a-fbce-4fd2-8019-590fe189649f
+worldId: '@shared:m'

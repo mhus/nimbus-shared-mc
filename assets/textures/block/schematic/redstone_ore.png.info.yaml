@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.655+00:00
+createdBy: editor
+enabled: true
+name: redstone_ore.png
+path: textures/block/schematic/redstone_ore.png
+publicData:
+  category: textures
+  description: "A pixelated, rough-textured grey block is flecked with bright red\
+    \ square-shaped deposits, depicting a redstone ore block."
+  extension: .png
+  mimeType: image/png
+size: 339
+storageId: 1a43e922-3504-4614-92a8-af0ad4e24878
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802841
+  date: 2026-01-30T19:54:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:01.843+00:00
+createdBy: editor
+enabled: true
+name: blue_concrete.png
+path: textures/old1/blue_concrete.png
+publicData:
+  author: DALL-E
+  description: "This small, pixelated, spherical asset displays a smooth gradient\
+    \ from bright white to deep blue, suggesting a glowing or reflective orb that\
+    \ could serve as a collectible, power-up, or energy source in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Concrete texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 970
+storageId: abe186c9-252f-4395-81ab-c666a8e63417
+worldId: '@shared:m'

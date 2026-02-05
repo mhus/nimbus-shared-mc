@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802914
+  date: 2026-01-30T19:55:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:14.280+00:00
+createdBy: editor
+enabled: true
+name: cherry_door.png
+path: textures/old1/cherry_door.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset depicts a reddish-brown cherry wood\
+    \ door with a lighter frame, flanked by vertical green elements that resemble\
+    \ foliage with small red accents, serving as an entrance or exit in a top-down\
+    \ view."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Door texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 929
+storageId: 5cd4a2ed-7344-4855-a3d6-b59741046f51
+worldId: '@shared:m'

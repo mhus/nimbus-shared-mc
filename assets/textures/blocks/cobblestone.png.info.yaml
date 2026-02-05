@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808100
+  date: 2026-01-30T21:21:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:21:40.732+00:00
+createdBy: AI-Generator
+enabled: true
+name: cobblestone.png
+path: textures/blocks/cobblestone.png
+publicData:
+  author: DALL-E
+  description: "This blurred, abstract game asset displays a repeating pattern of\
+    \ soft, rounded, orange-brown shapes, each subtly lit from the top-left, creating\
+    \ a uniform, bumpy texture intended to represent a cobblestone surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cobblestone block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 839
+storageId: 42f8a564-cb85-466e-b5b4-2baeb3b0925e
+worldId: '@shared:m'

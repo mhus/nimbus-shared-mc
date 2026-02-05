@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.725+00:00
+createdBy: editor
+enabled: true
+name: crimson_roots_pot.png
+path: textures/block/schematic/crimson_roots_pot.png
+publicData:
+  category: textures
+  description: "This asset depicts a stylized cluster of deep crimson, root-like or\
+    \ floral growths with jagged edges, emerging from a darker red base against a\
+    \ dark green background, representing a mystical plant or resource."
+  extension: .png
+  mimeType: image/png
+size: 317
+storageId: 64f1fdeb-a20a-43be-a737-e9d1a778e360
+worldId: '@shared:m'

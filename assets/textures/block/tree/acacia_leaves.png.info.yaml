@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029169
+  date: 2026-01-21T20:59:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:59:29.765+00:00
+createdBy: editor
+enabled: true
+name: acacia_leaves.png
+path: textures/block/tree/acacia_leaves.png
+publicData:
+  category: textures
+  color: "#9a987d"
+  description: "The image shows a pixelated texture with a dappled pattern of light\
+    \ green and brown, resembling stylized acacia leaves. The high level of pixelation\
+    \ creates an abstract, mosaic-like effect."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 275
+storageId: 7d6c2473-6c86-457e-b01c-d4ace79f0cb3
+worldId: '@shared:m'

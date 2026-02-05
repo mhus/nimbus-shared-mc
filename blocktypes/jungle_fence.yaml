@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821506
+  date: 2026-01-31T01:05:06.000+00:00
+_schema: 1.0.0
+blockId: jungle_fence
+createdAt: 2026-01-31T01:05:06.261+00:00
+enabled: true
+publicData:
+  _id: jungle_fence
+  description: Minecraft Jungle Fence
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: textures/block/jungle_planks.png
+            transparent: false
+  title: Jungle Fence
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:05:06.261+00:00
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762190
+  date: 2026-01-30T08:36:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:30.883+00:00
+createdBy: editor
+enabled: true
+name: scaffolding_side.png
+path: textures/block/schematic/scaffolding_side.png
+publicData:
+  category: textures
+  description: "This asset depicts three evenly spaced, dark green horizontal beams\
+    \ set against a light brown, plank-textured background, representing a side section\
+    \ of scaffolding."
+  extension: .png
+  mimeType: image/png
+size: 295
+storageId: 8e8552b4-71bf-4f92-b4ae-db7152a7c3e9
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811838
+  date: 2026-01-30T22:23:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:23:58.837+00:00
+createdBy: AI-Generator
+enabled: true
+name: green_candle.png
+path: textures/blocks/green_candle.png
+publicData:
+  author: DALL-E
+  description: "This game asset, intended to be a green candle, appears as a heavily\
+    \ blurred, abstract grid pattern composed of various shades of green, featuring\
+    \ indistinct soft square shapes with subtle lighter centers."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Green Candle block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 790
+storageId: 59d8ddf9-3cd9-4428-ad72-c735c912df23
+worldId: '@shared:m'

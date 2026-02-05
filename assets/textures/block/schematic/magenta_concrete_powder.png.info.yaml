@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.611+00:00
+createdBy: editor
+enabled: true
+name: magenta_concrete_powder.png
+path: textures/block/schematic/magenta_concrete_powder.png
+publicData:
+  category: textures
+  description: "This asset displays a solid, slightly textured surface in a vibrant\
+    \ magenta color, representing a block of magenta concrete powder."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: 8f780caf-43c3-49d1-985d-8303d270fd06
+worldId: '@shared:m'

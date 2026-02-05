@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.374+00:00
+createdBy: editor
+enabled: true
+name: destroy_stage_8.png
+path: textures/block/schematic/destroy_stage_8.png
+publicData:
+  category: textures
+  description: "This asset depicts a blurry, dark grey, abstract starburst or snowflake-like\
+    \ pattern against a solid green background, likely representing a late stage (stage\
+    \ 8) in a destruction or damage animation effect."
+  extension: .png
+  mimeType: image/png
+size: 277
+storageId: 52ff6215-c7ac-4eaf-900f-758c157b9e4e
+worldId: '@shared:m'

@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821406
+  date: 2026-01-31T01:03:26.000+00:00
+_schema: 1.0.0
+blockId: cyan_candle_cake
+createdAt: 2026-01-31T01:03:26.844+00:00
+enabled: true
+publicData:
+  _id: cyan_candle_cake
+  description: Minecraft Cyan Candle Cake
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE (cyan_candle)
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: GENERATE (cake_top)
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: GENERATE (cake_bottom)
+            transparent: false
+  title: Cyan Candle Cake
+  type: DECORATION
+updatedAt: 2026-01-31T01:03:26.844+00:00
+worldId: '@shared:m'

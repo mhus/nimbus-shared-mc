@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.093+00:00
+createdBy: editor
+enabled: true
+name: lapis_block.png
+path: textures/block/schematic/lapis_block.png
+publicData:
+  category: textures
+  description: "This asset depicts a pixelated, deep blue block with subtle shading\
+    \ variations, suggesting a textured, cubic form representing a lapis lazuli building\
+    \ or crafting material."
+  extension: .png
+  mimeType: image/png
+size: 277
+storageId: 6e0a6403-33b5-4d98-a632-2d26a660ad29
+worldId: '@shared:m'

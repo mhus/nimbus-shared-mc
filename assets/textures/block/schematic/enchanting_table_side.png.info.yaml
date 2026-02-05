@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.859+00:00
+createdBy: editor
+enabled: true
+name: enchanting_table_side.png
+path: textures/block/schematic/enchanting_table_side.png
+publicData:
+  category: textures
+  description: "This pixel art asset shows the side view of an enchanting table, characterized\
+    \ by a central red, vertically-oriented rectangular element, likely a book, with\
+    \ a glowing light blue square detail, resting on a blocky, dark brown base, beneath\
+    \ a green top surface."
+  extension: .png
+  mimeType: image/png
+size: 333
+storageId: 6e2fe292-071c-4362-b5bb-04d3c3b59b96
+worldId: '@shared:m'

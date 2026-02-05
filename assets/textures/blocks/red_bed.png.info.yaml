@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816362
+  date: 2026-01-30T23:39:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:39:22.572+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_bed.png
+path: textures/blocks/red_bed.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a soft, blurred red and white checkered pattern,\
+    \ resembling a quilted texture, suitable for a red bed or blanket in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Bed block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 746
+storageId: b30918dc-d1ea-4736-a489-f74be03baf09
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820654
+  date: 2026-01-31T00:50:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:50:54.126+00:00
+createdBy: AI-Generator
+enabled: true
+name: white_banner.png
+path: textures/blocks/white_banner.png
+publicData:
+  author: DALL-E
+  description: "A blurry, light gray rectangular banner, appearing as a simple, unadorned\
+    \ background element with no discernible details or text."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a White Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 530
+storageId: 329b5286-cdee-4286-8a2d-b9e1156a367c
+worldId: '@shared:m'

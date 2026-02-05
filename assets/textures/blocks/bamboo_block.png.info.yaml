@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804774
+  date: 2026-01-30T20:26:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:26:14.299+00:00
+createdBy: AI-Generator
+enabled: true
+name: bamboo_block.png
+path: textures/blocks/bamboo_block.png
+publicData:
+  author: DALL-E
+  description: "This reddish-brown game block features a textured surface with horizontal\
+    \ segments in varying shades of brown and orange, resembling stacked bamboo planks,\
+    \ suitable for environmental construction."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bamboo Block block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 903
+storageId: 4072bd4d-3ec9-4c00-b8cf-fad0c3a4f726
+worldId: '@shared:m'

@@ -1,0 +1,18 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.183+00:00
+createdBy: editor
+enabled: true
+name: water_flow.png.mcmeta
+path: textures/block/schematic/water_flow.png.mcmeta
+publicData:
+  category: textures
+  extension: .mcmeta
+  mimeType: application/octet_stream
+size: 142
+storageId: 83bc9e20-fa5f-4ab8-a998-18a366845d23
+worldId: '@shared:m'

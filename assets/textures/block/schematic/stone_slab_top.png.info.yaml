@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.016+00:00
+createdBy: editor
+enabled: true
+name: stone_slab_top.png
+path: textures/block/schematic/stone_slab_top.png
+publicData:
+  category: textures
+  description: "This blurry, square pixelated texture, rendered in muted brown and\
+    \ grey tones, depicts the top surface of a stone slab with a subtle concentric\
+    \ square or beveled pattern."
+  extension: .png
+  mimeType: image/png
+size: 293
+storageId: 3e49ccb2-094f-4f34-975c-81d6bcc6db17
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.694+00:00
+createdBy: editor
+enabled: true
+name: stripped_dark_oak_log_top.png
+path: textures/block/schematic/stripped_dark_oak_log_top.png
+publicData:
+  category: textures
+  description: "This dark, blurry game asset shows a mottled pattern of dark and lighter\
+    \ browns, representing the textured top surface of a stripped dark oak log."
+  extension: .png
+  mimeType: image/png
+size: 285
+storageId: 0b307e3b-531e-4033-a188-fad0e9f3470c
+worldId: '@shared:m'

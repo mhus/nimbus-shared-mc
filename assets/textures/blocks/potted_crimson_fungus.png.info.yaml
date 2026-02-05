@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815691
+  date: 2026-01-30T23:28:11.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:28:11.871+00:00
+createdBy: AI-Generator
+enabled: true
+name: potted_crimson_fungus.png
+path: textures/blocks/potted_crimson_fungus.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a blurry crimson fungus, rendered\
+    \ in vibrant red and pink hues with subtle lighter horizontal bands suggesting\
+    \ a pot or base, likely intended as a small decorative plant."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Potted Crimson Fungus block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 973
+storageId: 86180979-0ffd-4621-81f8-3b6c097fcca8
+worldId: '@shared:m'

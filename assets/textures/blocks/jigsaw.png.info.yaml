@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812608
+  date: 2026-01-30T22:36:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:36:48.947+00:00
+createdBy: AI-Generator
+enabled: true
+name: jigsaw.png
+path: textures/blocks/jigsaw.png
+publicData:
+  author: DALL-E
+  description: "This blurry, warm-toned image features a repeating grid pattern of\
+    \ oranges, browns, and tans, resembling an abstract, textured background or a\
+    \ subtle UI element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Jigsaw block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 947
+storageId: 0fadbb72-51a4-4201-aca4-c74b1d69d236
+worldId: '@shared:m'

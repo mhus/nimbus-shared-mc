@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802864
+  date: 2026-01-30T19:54:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:24.365+00:00
+createdBy: editor
+enabled: true
+name: bricks.png
+path: textures/old1/bricks.png
+publicData:
+  author: DALL-E
+  description: "This blurry, tileable game asset features a muted blue and gray color\
+    \ palette with faint purplish-brown undertones, depicting a repeating pattern\
+    \ of small, light, rectangular shapes arranged in rows, likely intended as a brick\
+    \ or stone wall texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bricks texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 850
+storageId: b2761529-d4c0-4f7a-90f5-1024c4639573
+worldId: '@shared:m'

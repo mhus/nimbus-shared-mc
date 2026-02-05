@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821770
+  date: 2026-01-31T01:09:30.000+00:00
+_schema: 1.0.0
+blockId: structure_block
+createdAt: 2026-01-31T01:09:30.380+00:00
+enabled: true
+publicData:
+  _id: structure_block
+  description: Minecraft Structure Block
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:mc:textures/block/structure_block_side.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: GENERATE:mc:textures/block/structure_block_top.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: GENERATE:mc:textures/block/structure_block_bottom.png
+            transparent: false
+  title: Structure Block
+  type: UTILITY
+updatedAt: 2026-01-31T01:09:30.381+00:00
+worldId: '@shared:m'

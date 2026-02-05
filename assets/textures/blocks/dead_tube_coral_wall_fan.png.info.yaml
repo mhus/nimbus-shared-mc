@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810098
+  date: 2026-01-30T21:54:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:54:58.378+00:00
+createdBy: AI-Generator
+enabled: true
+name: dead_tube_coral_wall_fan.png
+path: textures/blocks/dead_tube_coral_wall_fan.png
+publicData:
+  author: DALL-E
+  description: "This asset is a blurry, pixelated texture featuring a soft gradient\
+    \ of light red and orange hues with white highlights, intended to represent a\
+    \ dead tube coral wall fan in a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dead Tube Coral Wall Fan block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 924
+storageId: d61d3b83-d870-42a2-8d99-ecf9b83ce5d5
+worldId: '@shared:m'

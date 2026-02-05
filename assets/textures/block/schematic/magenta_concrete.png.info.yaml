@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.635+00:00
+createdBy: editor
+enabled: true
+name: magenta_concrete.png
+path: textures/block/schematic/magenta_concrete.png
+publicData:
+  category: textures
+  description: "This asset features a uniform magenta surface with a very subtle,\
+    \ blurry texture, designed to represent a stylized concrete material for game\
+    \ environments."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 0e1fba87-2dc1-480e-b082-28cf7f565b02
+worldId: '@shared:m'

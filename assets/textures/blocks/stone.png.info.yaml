@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818429
+  date: 2026-01-31T00:13:49.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:13:49.427+00:00
+createdBy: AI-Generator
+enabled: true
+name: stone.png
+path: textures/blocks/stone.png
+publicData:
+  author: DALL-E
+  description: "This blurry, tiled game asset features a pattern of reddish-brown\
+    \ and dark brown rectangular shapes, representing a generic stone or brick texture\
+    \ for environmental use."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stone block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 765
+storageId: aaeb20da-755c-49f3-8112-d401601a4917
+worldId: '@shared:m'

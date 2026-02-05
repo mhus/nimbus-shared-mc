@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.614+00:00
+createdBy: editor
+enabled: true
+name: poppy.png
+path: textures/block/schematic/poppy.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts three vibrant red poppy-like flowers\
+    \ with dark green stems and leaves, likely intended as a decorative flora element\
+    \ for a game environment."
+  extension: .png
+  mimeType: image/png
+size: 260
+storageId: 6482284c-f08e-4986-95d8-74b3aab58072
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.937+00:00
+createdBy: editor
+enabled: true
+name: oak_leaves1.png
+path: textures/block/schematic/oak_leaves1.png
+publicData:
+  category: textures
+  description: "This pixelated game asset displays a repeating pattern of irregular,\
+    \ light brown shapes resembling stylized oak leaves against a dark green background,\
+    \ likely used as a foliage texture."
+  extension: .png
+  mimeType: image/png
+size: 289
+storageId: 255de096-152f-499d-b618-b15cc656dce8
+worldId: '@shared:m'

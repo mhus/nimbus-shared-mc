@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817900
+  date: 2026-01-31T00:05:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:05:00.193+00:00
+createdBy: AI-Generator
+enabled: true
+name: soul_campfire.png
+path: textures/blocks/soul_campfire.png
+publicData:
+  author: DALL-E
+  description: "This abstract, pixelated asset displays a repeating pattern of blurry\
+    \ horizontal bands in deep reddish-browns and dull golden-yellows, with subtle\
+    \ vertical bright points, likely representing a stylized, glowing effect or embers\
+    \ for a soul campfire."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Soul Campfire block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 921
+storageId: bdc83007-cda6-4faf-82f9-86faeb280665
+worldId: '@shared:m'

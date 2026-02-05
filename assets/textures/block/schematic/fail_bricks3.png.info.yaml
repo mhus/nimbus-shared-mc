@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.973+00:00
+createdBy: editor
+enabled: true
+name: fail_bricks3.png
+path: textures/block/schematic/fail_bricks3.png
+publicData:
+  category: textures
+  description: "This game asset depicts a repeating texture of a reddish-brown brick\
+    \ wall, featuring rectangular bricks arranged in a staggered pattern with thin\
+    \ light grey mortar lines, likely used as a background element or an unbreakable\
+    \ surface in a game."
+  extension: .png
+  mimeType: image/png
+size: 251
+storageId: cf5d46c1-6f23-4021-9c4e-bf5f10ea2366
+worldId: '@shared:m'

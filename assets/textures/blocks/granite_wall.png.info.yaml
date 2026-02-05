@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811473
+  date: 2026-01-30T22:17:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:17:53.101+00:00
+createdBy: AI-Generator
+enabled: true
+name: granite_wall.png
+path: textures/blocks/granite_wall.png
+publicData:
+  author: DALL-E
+  description: "A muted reddish-brown texture with subtle light and dark speckles,\
+    \ suggesting a rough stone surface, serves as a repeating tile for a granite wall\
+    \ in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Granite Wall block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 699
+storageId: 919b9aa1-131a-4bee-91c4-fab9c8a17971
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814841
+  date: 2026-01-30T23:14:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:14:01.605+00:00
+createdBy: AI-Generator
+enabled: true
+name: pink_stained_glass.png
+path: textures/blocks/pink_stained_glass.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a uniform light pink color with a very subtle,\
+    \ blurred grid pattern, functioning as a simple, tileable texture for pink stained\
+    \ glass."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pink Stained Glass block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 745
+storageId: c6f1e4c7-6f4b-4985-acb2-ef41c74c908c
+worldId: '@shared:m'

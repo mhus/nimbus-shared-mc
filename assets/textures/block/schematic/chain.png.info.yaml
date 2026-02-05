@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.112+00:00
+createdBy: editor
+enabled: true
+name: chain.png
+path: textures/block/schematic/chain.png
+publicData:
+  category: textures
+  description: "A dark, blurry vertical strip on the left side of the image features\
+    \ faint, very dark gray rectangular shapes, representing a chain asset for a game."
+  extension: .png
+  mimeType: image/png
+size: 193
+storageId: 0619b8c0-ae86-4590-ae39-7243024c2743
+worldId: '@shared:m'

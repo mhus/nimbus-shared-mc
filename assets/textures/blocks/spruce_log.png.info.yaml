@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818192
+  date: 2026-01-31T00:09:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:09:52.558+00:00
+createdBy: AI-Generator
+enabled: true
+name: spruce_log.png
+path: textures/blocks/spruce_log.png
+publicData:
+  author: DALL-E
+  description: "The image displays a very blurry, pixelated texture featuring alternating\
+    \ horizontal bands of muted reddish-pink and light beige, an abstract visual intended\
+    \ to represent a spruce log for use as a game resource or building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Spruce Log block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 837
+storageId: 5699f8e1-6da3-401f-9ddf-9cec946461ef
+worldId: '@shared:m'

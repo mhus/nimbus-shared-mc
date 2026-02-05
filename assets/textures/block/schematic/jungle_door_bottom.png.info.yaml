@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.596+00:00
+createdBy: editor
+enabled: true
+name: jungle_door_bottom.png
+path: textures/block/schematic/jungle_door_bottom.png
+publicData:
+  category: textures
+  description: "A pixel art depiction of the bottom half of a rustic wooden door,\
+    \ featuring vertical brown planks, dark metal bolts, and small green foliage accents,\
+    \ suggesting a jungle or natural environment."
+  extension: .png
+  mimeType: image/png
+size: 315
+storageId: c5a85371-adb2-4224-b644-aa3ca4f80fb1
+worldId: '@shared:m'

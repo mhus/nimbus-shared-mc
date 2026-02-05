@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814431
+  date: 2026-01-30T23:07:11.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:07:11.212+00:00
+createdBy: AI-Generator
+enabled: true
+name: pale_oak_sign.png
+path: textures/blocks/pale_oak_sign.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry image displays a repeating pattern\
+    \ of pale brown and cream horizontal gradient bands, creating a soft, luminous\
+    \ grid of rectangular shapes suitable for a generic background or placeholder\
+    \ texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pale Oak Sign block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 931
+storageId: c7243a4d-4555-4b03-8517-8db20d89e0a7
+worldId: '@shared:m'

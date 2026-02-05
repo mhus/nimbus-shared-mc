@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.557+00:00
+createdBy: editor
+enabled: true
+name: tnt_top2.png
+path: textures/block/schematic/tnt_top2.png
+publicData:
+  category: textures
+  description: "A dark, square game asset with a brown wooden border displays a 3x3\
+    \ grid of blurry blue circular shapes, each with a bright white center, likely\
+    \ representing the top fuse or indicator panel of a TNT block."
+  extension: .png
+  mimeType: image/png
+size: 251
+storageId: 03d8f2a4-747d-4f56-abc4-d67ece392767
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802887
+  date: 2026-01-30T19:54:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:47.009+00:00
+createdBy: editor
+enabled: true
+name: budding_amethyst-1.png
+path: textures/old1/budding_amethyst-1.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a budding amethyst crystal, showcasing\
+    \ vibrant purple hues emerging from a light green or teal base, suggesting an\
+    \ early growth stage of a valuable mineral."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Budding Amethyst texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 910
+storageId: a44e80c1-b13b-484c-90ec-eca0eecb337a
+worldId: '@shared:m'

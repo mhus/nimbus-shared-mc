@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.200+00:00
+createdBy: editor
+enabled: true
+name: composter_ready.png
+path: textures/block/schematic/composter_ready.png
+publicData:
+  category: textures
+  description: "This pixelated icon depicts a dark, mottled green and brown background\
+    \ with five glowing, off-white, irregular shapes, likely representing a composter\
+    \ full of ready-to-harvest compost."
+  extension: .png
+  mimeType: image/png
+size: 332
+storageId: 2aff61de-ce91-40ce-ab54-824a92dc8e90
+worldId: '@shared:m'

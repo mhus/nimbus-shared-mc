@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818555
+  date: 2026-01-31T00:15:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:15:55.119+00:00
+createdBy: AI-Generator
+enabled: true
+name: stone_slab.png
+path: textures/blocks/stone_slab.png
+publicData:
+  author: DALL-E
+  description: "This asset is a simple, rectangular stone slab or block, featuring\
+    \ a muted brown-grey color palette with subtle textural variations, designed as\
+    \ a tileable building or ground element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stone Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 684
+storageId: 69efa13a-4f43-4c3d-9cc3-f647b202e5c6
+worldId: '@shared:m'

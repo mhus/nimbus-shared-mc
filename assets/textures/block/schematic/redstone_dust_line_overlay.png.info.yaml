@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.454+00:00
+createdBy: editor
+enabled: true
+name: redstone_dust_line_overlay.png
+path: textures/block/schematic/redstone_dust_line_overlay.png
+publicData:
+  category: textures
+  description: "The image displays a completely blank white square, suggesting it\
+    \ may serve as a placeholder, a fully transparent overlay, or an alpha channel\
+    \ mask for the visual rendering of redstone dust lines within a game."
+  extension: .png
+  mimeType: image/png
+size: 83
+storageId: 17e3141e-d61e-4ac8-8a42-9047856b7a8e
+worldId: '@shared:m'

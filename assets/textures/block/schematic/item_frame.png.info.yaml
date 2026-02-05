@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:36:22.339+00:00
+createdBy: editor
+enabled: true
+name: item_frame.png
+path: textures/block/schematic/item_frame.png
+publicData:
+  category: textures
+  description: "This blurry, dark reddish-brown square with subtle horizontal texturing\
+    \ serves as a simple, rustic item frame or UI slot background."
+  extension: .png
+  mimeType: image/png
+size: 1754
+storageId: e6c21208-c58a-41a5-be31-5452f47671bd
+worldId: '@shared:m'

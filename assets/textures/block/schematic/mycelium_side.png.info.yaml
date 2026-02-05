@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.047+00:00
+createdBy: editor
+enabled: true
+name: mycelium_side.png
+path: textures/block/schematic/mycelium_side.png
+publicData:
+  category: textures
+  description: "This pixel art game asset depicts a side view of a block, featuring\
+    \ a brown, textured earth-like base topped with a vibrant purple and pink fuzzy\
+    \ layer representing mycelium, likely for a ground or terrain tile."
+  extension: .png
+  mimeType: image/png
+size: 326
+storageId: d802c332-4ba3-4789-82e6-3b7199f6a902
+worldId: '@shared:m'

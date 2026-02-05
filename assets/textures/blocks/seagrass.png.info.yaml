@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817404
+  date: 2026-01-30T23:56:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:56:44.296+00:00
+createdBy: AI-Generator
+enabled: true
+name: seagrass.png
+path: textures/blocks/seagrass.png
+publicData:
+  author: DALL-E
+  description: "This is a small, repeating tile texture featuring vertical, slightly\
+    \ blurry stripes in shades of olive and muted brownish-green, designed to represent\
+    \ seagrass or aquatic vegetation within a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Seagrass block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 752
+storageId: 58ff70d2-8b34-4283-9d7a-0eb94fa9f413
+worldId: '@shared:m'

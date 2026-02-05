@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.498+00:00
+createdBy: editor
+enabled: true
+name: basalt_side.png
+path: textures/block/schematic/basalt_side.png
+publicData:
+  category: textures
+  description: "This game asset features a dark brown and grey texture with an irregular,\
+    \ slightly bumpy pattern, representing the rugged side of a basalt rock or geological\
+    \ block."
+  extension: .png
+  mimeType: image/png
+size: 245
+storageId: b827c597-6c1b-4429-aab3-ec657c5127e7
+worldId: '@shared:m'

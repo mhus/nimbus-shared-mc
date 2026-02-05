@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.313+00:00
+createdBy: editor
+enabled: true
+name: cornflower.png
+path: textures/block/schematic/cornflower.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a small plant with three vibrant\
+    \ blue, rounded flowers atop a green stem with green leaves, serving as a decorative\
+    \ environmental element."
+  extension: .png
+  mimeType: image/png
+size: 292
+storageId: 278d3226-4517-437a-9f7e-2f6e81ec74c7
+worldId: '@shared:m'

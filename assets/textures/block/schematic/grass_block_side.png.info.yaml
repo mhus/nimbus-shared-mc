@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.710+00:00
+createdBy: editor
+enabled: true
+name: grass_block_side.png
+path: textures/block/schematic/grass_block_side.png
+publicData:
+  category: textures
+  description: "This pixelated asset displays the side of a game block, featuring\
+    \ a top section of vibrant green grass texture and a bottom section of earthy\
+    \ brown dirt, commonly used for terrain in voxel games."
+  extension: .png
+  mimeType: image/png
+size: 302
+storageId: e232ba14-c0df-48fa-8a4b-be7e522a028e
+worldId: '@shared:m'

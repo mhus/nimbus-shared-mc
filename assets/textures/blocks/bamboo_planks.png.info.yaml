@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804945
+  date: 2026-01-30T20:29:05.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:29:05.245+00:00
+createdBy: AI-Generator
+enabled: true
+name: bamboo_planks.png
+path: textures/blocks/bamboo_planks.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a repeating texture of light brown bamboo\
+    \ planks, characterized by horizontal bands with subtle, evenly spaced brighter\
+    \ highlights suggesting a woven or joined pattern, suitable for flooring or construction."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bamboo Planks block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 731
+storageId: 9c735030-664a-4101-8096-07cba6f13b51
+worldId: '@shared:m'

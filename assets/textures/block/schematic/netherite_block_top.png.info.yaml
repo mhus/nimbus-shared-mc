@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.495+00:00
+createdBy: editor
+enabled: true
+name: netherite_block_top.png
+path: textures/block/schematic/netherite_block_top.png
+publicData:
+  category: textures
+  description: "The asset displays the top face of a Netherite block, rendered in\
+    \ extremely dark and blurry shades of charcoal and deep grey, with faint, indistinct\
+    \ patterns suggesting a rugged, high-tier game material."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 3637f666-217f-42ea-b141-a8f3f8d87e91
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.800+00:00
+createdBy: editor
+enabled: true
+name: stripped_spruce_log_top.png
+path: textures/block/schematic/stripped_spruce_log_top.png
+publicData:
+  category: textures
+  description: "This blurry, mottled brown square texture, featuring subtle radial\
+    \ patterns, represents the top surface of a stripped spruce log."
+  extension: .png
+  mimeType: image/png
+size: 281
+storageId: 670fe24f-e4d0-4e5b-8b27-391d0d7077f9
+worldId: '@shared:m'

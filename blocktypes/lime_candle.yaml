@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821540
+  date: 2026-01-31T01:05:40.000+00:00
+_schema: 1.0.0
+blockId: lime_candle
+createdAt: 2026-01-31T01:05:40.274+00:00
+enabled: true
+publicData:
+  _id: lime_candle
+  description: Minecraft Lime Candle
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/lime_candle.png
+            transparent: false
+  title: Lime Candle
+  type: DECORATION
+updatedAt: 2026-01-31T01:05:40.274+00:00
+worldId: '@shared:m'

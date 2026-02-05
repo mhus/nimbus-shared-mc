@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.578+00:00
+createdBy: editor
+enabled: true
+name: loom_top1.png
+path: textures/block/schematic/loom_top1.png
+publicData:
+  category: textures
+  description: "This game asset depicts a top-down view of a brown wooden loom's working\
+    \ surface, featuring a grid of lighter tan vertical rectangles that suggest warp\
+    \ threads or reeds."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: de96b109-5bce-4813-98fe-c178d102a907
+worldId: '@shared:m'

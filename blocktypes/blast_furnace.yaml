@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821316
+  date: 2026-01-31T01:01:56.000+00:00
+_schema: 1.0.0
+blockId: blast_furnace
+createdAt: 2026-01-31T01:01:56.917+00:00
+enabled: true
+publicData:
+  _id: blast_furnace
+  description: Minecraft Blast Furnace
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/blast_furnace.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/blast_furnace.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/blast_furnace.png
+            transparent: false
+  title: Blast Furnace
+  type: UTILITY
+updatedAt: 2026-01-31T01:01:56.917+00:00
+worldId: '@shared:m'

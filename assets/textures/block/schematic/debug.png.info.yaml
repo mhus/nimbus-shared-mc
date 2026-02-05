@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.199+00:00
+createdBy: editor
+enabled: true
+name: debug.png
+path: textures/block/schematic/debug.png
+publicData:
+  category: textures
+  description: "This asset displays an 8x8 grid of squares, each with a soft black\
+    \ center surrounded by a vibrant, glowing border, collectively forming a smooth\
+    \ color gradient that transitions from cyan and yellow at the top to magenta and\
+    \ red at the bottom, likely serving as a debug texture or color test pattern."
+  extension: .png
+  mimeType: image/png
+size: 560
+storageId: 1a1136dc-b9fb-4bc9-8161-5c6a415d0120
+worldId: '@shared:m'

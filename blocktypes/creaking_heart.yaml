@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821389
+  date: 2026-01-31T01:03:09.000+00:00
+_schema: 1.0.0
+blockId: creaking_heart
+createdAt: 2026-01-31T01:03:09.578+00:00
+enabled: true
+publicData:
+  _id: creaking_heart
+  description: Minecraft Creaking Heart
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/creaking_heart.png
+            transparent: false
+  title: Creaking Heart
+  type: DECORATION
+updatedAt: 2026-01-31T01:03:09.578+00:00
+worldId: '@shared:m'

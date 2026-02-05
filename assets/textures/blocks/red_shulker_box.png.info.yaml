@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816684
+  date: 2026-01-30T23:44:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:44:44.906+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_shulker_box.png
+path: textures/blocks/red_shulker_box.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a blurred, pixelated red texture, strongly resembling\
+    \ the distinctive segmented pattern and deep red hues of a red Shulker Box from\
+    \ Minecraft, used for portable storage."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Shulker Box block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 938
+storageId: 80982265-5a6e-4196-ba1b-bf53f027ae8d
+worldId: '@shared:m'

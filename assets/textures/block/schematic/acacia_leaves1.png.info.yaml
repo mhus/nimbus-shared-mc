@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762031
+  date: 2026-01-30T08:33:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:51.976+00:00
+createdBy: editor
+enabled: true
+name: acacia_leaves1.png
+path: textures/block/schematic/acacia_leaves1.png
+publicData:
+  category: textures
+  description: "This asset displays a repeating, pixelated texture of irregular green\
+    \ and brown blotches, representing acacia leaves or general foliage for environmental\
+    \ detail in a game."
+  extension: .png
+  mimeType: image/png
+size: 255
+storageId: ec509781-370d-4411-bb5d-b00f042a479f
+worldId: '@shared:m'

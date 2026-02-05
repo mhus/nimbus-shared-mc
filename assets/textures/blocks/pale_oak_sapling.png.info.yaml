@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814394
+  date: 2026-01-30T23:06:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:06:34.319+00:00
+createdBy: AI-Generator
+enabled: true
+name: pale_oak_sapling.png
+path: textures/blocks/pale_oak_sapling.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a light orange or peach background texture featuring\
+    \ subtle horizontal bands with lighter highlights, suggesting a ridged or pleated\
+    \ surface suitable for a UI element or placeholder."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pale Oak Sapling block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 798
+storageId: 4f4f2d64-8c19-49ca-8dd5-82a00937e074
+worldId: '@shared:m'

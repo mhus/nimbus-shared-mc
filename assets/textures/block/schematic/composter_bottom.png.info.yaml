@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.160+00:00
+createdBy: editor
+enabled: true
+name: composter_bottom.png
+path: textures/block/schematic/composter_bottom.png
+publicData:
+  category: textures
+  description: "A blurry, pixelated brown rectangle with darker vertical stripes depicts\
+    \ the wooden bottom section of a game composter."
+  extension: .png
+  mimeType: image/png
+size: 269
+storageId: 62d3114f-0459-4813-b5f4-562a093b611e
+worldId: '@shared:m'

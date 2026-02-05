@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812976
+  date: 2026-01-30T22:42:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:42:56.435+00:00
+createdBy: AI-Generator
+enabled: true
+name: mangrove_fence_gate.png
+path: textures/blocks/mangrove_fence_gate.png
+publicData:
+  author: DALL-E
+  description: "This pixelated asset visually represents a mangrove fence gate, characterized\
+    \ by alternating horizontal bands of muted green and light beige, suggesting a\
+    \ rustic wooden barrier."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Mangrove Fence Gate block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 769
+storageId: 9f7c6d00-fa5e-4148-b60e-48057c27f732
+worldId: '@shared:m'

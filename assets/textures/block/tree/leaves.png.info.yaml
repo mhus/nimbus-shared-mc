@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029774
+  date: 2026-01-21T21:09:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:09:34.717+00:00
+createdBy: editor
+enabled: true
+name: leaves.png
+path: textures/block/tree/leaves.png
+publicData:
+  category: textures
+  color: "#4f852f"
+  description: "The image shows a tileable texture of stylized, blocky leaves in varying\
+    \ shades of green. It appears designed for use in pixel art or low-resolution\
+    \ environments."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 2500
+storageId: ee6e6c93-ab91-4efb-b9a8-15db08ad7bc8
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821447
+  date: 2026-01-31T01:04:07.000+00:00
+_schema: 1.0.0
+blockId: end_portal
+createdAt: 2026-01-31T01:04:07.088+00:00
+enabled: true
+publicData:
+  _id: end_portal
+  description: Minecraft End Portal
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/end_portal.png
+            transparent: false
+  title: End Portal
+  type: UTILITY
+updatedAt: 2026-01-31T01:04:07.089+00:00
+worldId: '@shared:m'

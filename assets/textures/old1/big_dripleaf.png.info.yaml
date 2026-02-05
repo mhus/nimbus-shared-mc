@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802806
+  date: 2026-01-30T19:53:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:26.623+00:00
+createdBy: editor
+enabled: true
+name: big_dripleaf.png
+path: textures/old1/big_dripleaf.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry and pixelated game asset displays a mottled\
+    \ texture of dark teal and green, interspersed with faint lighter blue-green specks,\
+    \ suggesting a stylized or distant representation of a large dripleaf plant."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Big Dripleaf texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 893
+storageId: 82095a15-ae52-4efe-bc18-392209e61205
+worldId: '@shared:m'

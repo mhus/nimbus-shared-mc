@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812340
+  date: 2026-01-30T22:32:20.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:32:20.854+00:00
+createdBy: AI-Generator
+enabled: true
+name: infested_cobblestone.png
+path: textures/blocks/infested_cobblestone.png
+publicData:
+  author: DALL-E
+  description: "This reddish-brown, blurry texture suggests a coarsely cobbled surface,\
+    \ possibly discolored or infested, with faint, darker variations hinting at an\
+    \ uneven ground or wall tile."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Infested Cobblestone block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 697
+storageId: 67f13719-11ab-4e85-b55c-706c00fbda8c
+worldId: '@shared:m'

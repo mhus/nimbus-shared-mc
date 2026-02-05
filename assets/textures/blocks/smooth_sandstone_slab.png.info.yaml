@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817764
+  date: 2026-01-31T00:02:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:02:44.118+00:00
+createdBy: AI-Generator
+enabled: true
+name: smooth_sandstone_slab.png
+path: textures/blocks/smooth_sandstone_slab.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a smooth, rectangular slab of sandstone, featuring\
+    \ a gradient of warm earthy tones from light tan to reddish-orange, likely serving\
+    \ as a building block or decorative surface in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Smooth Sandstone Slab block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 934
+storageId: 2c49b73e-8af4-4a2f-8a33-ca59c69619a8
+worldId: '@shared:m'

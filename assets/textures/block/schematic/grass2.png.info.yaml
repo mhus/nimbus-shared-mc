@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.694+00:00
+createdBy: editor
+enabled: true
+name: grass2.png
+path: textures/block/schematic/grass2.png
+publicData:
+  category: textures
+  description: "This asset depicts a small, blurry tuft of light brown, dry-looking\
+    \ grass or reeds fanning out against a dark green background, suitable for environmental\
+    \ detailing in a game."
+  extension: .png
+  mimeType: image/png
+size: 295
+storageId: 636a9313-18f9-44d2-ab67-fd1f918e150b
+worldId: '@shared:m'

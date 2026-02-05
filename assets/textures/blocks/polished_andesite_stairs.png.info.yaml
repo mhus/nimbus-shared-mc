@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815127
+  date: 2026-01-30T23:18:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:18:47.754+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_andesite_stairs.png
+path: textures/blocks/polished_andesite_stairs.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating, uniform grid pattern of soft, medium-gray\
+    \ squares delineated by subtle, darker gray lines, serving as a texture for polished\
+    \ andesite stairs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Andesite Stairs block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 491
+storageId: f805e863-a562-4149-bc95-afde7fbbe0d7
+worldId: '@shared:m'

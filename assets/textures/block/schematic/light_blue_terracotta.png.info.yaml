@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.605+00:00
+createdBy: editor
+enabled: true
+name: light_blue_terracotta.png
+path: textures/block/schematic/light_blue_terracotta.png
+publicData:
+  category: textures
+  description: "This game asset presents a seamless, light blue, textured surface\
+    \ composed of subtly defined rectangular blocks with slight variations in shade,\
+    \ suggesting a terracotta-style building material for walls or floors."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: b710526e-2aa0-4715-9e6a-553af87462eb
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.864+00:00
+createdBy: editor
+enabled: true
+name: stripped_warped_stem.png
+path: textures/block/schematic/stripped_warped_stem.png
+publicData:
+  category: textures
+  description: "This asset is a dark, mottled deep purple and indigo texture, depicting\
+    \ a stripped and warped stem with an irregular, organic pattern, likely intended\
+    \ for alien or fantasy flora."
+  extension: .png
+  mimeType: image/png
+size: 257
+storageId: 8a956897-44dd-44ae-ab87-63bd6d563b7f
+worldId: '@shared:m'

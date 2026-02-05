@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806599
+  date: 2026-01-30T20:56:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:56:39.218+00:00
+createdBy: AI-Generator
+enabled: true
+name: brown_candle_cake.png
+path: textures/blocks/brown_candle_cake.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating pattern of light and medium brown\
+    \ rectangular segments with a subtle vertical gradient, forming a tileable texture\
+    \ likely for a brown candle or cake in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brown Candle Cake block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 888
+storageId: a89a4989-3b3a-44f9-8aed-9cd8c03a334a
+worldId: '@shared:m'

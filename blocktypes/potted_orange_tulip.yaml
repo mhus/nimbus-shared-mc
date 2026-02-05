@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821666
+  date: 2026-01-31T01:07:46.000+00:00
+_schema: 1.0.0
+blockId: potted_orange_tulip
+createdAt: 2026-01-31T01:07:46.745+00:00
+enabled: true
+publicData:
+  _id: potted_orange_tulip
+  description: Minecraft Potted Orange Tulip
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: textures/block/plant/orange_tulip.png
+            transparent: false
+  title: Potted Orange Tulip
+  type: DECORATION
+updatedAt: 2026-01-31T01:07:46.746+00:00
+worldId: '@shared:m'

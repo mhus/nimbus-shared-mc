@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.059+00:00
+createdBy: editor
+enabled: true
+name: hopper_top.png
+path: textures/block/schematic/hopper_top.png
+publicData:
+  category: textures
+  description: "This asset depicts a dark green square surface, framed by a dark grey,\
+    \ slightly blurred border, representing the top face of a game block such as a\
+    \ hopper."
+  extension: .png
+  mimeType: image/png
+size: 259
+storageId: 195d450d-03ae-470f-a2a3-d3d2e146d838
+worldId: '@shared:m'

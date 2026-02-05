@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.259+00:00
+createdBy: editor
+enabled: true
+name: sunflower_top.png
+path: textures/block/schematic/sunflower_top.png
+publicData:
+  category: textures
+  description: "This blurry pixel art asset depicts a dark green, upward-reaching\
+    \ stem with several small, branching leaves, likely representing the upper portion\
+    \ of a sunflower plant in a game."
+  extension: .png
+  mimeType: image/png
+size: 439
+storageId: 81099035-7f24-4a47-aa92-c251f50725ff
+worldId: '@shared:m'

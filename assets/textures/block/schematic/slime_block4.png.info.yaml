@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.281+00:00
+createdBy: editor
+enabled: true
+name: slime_block4.png
+path: textures/block/schematic/slime_block4.png
+publicData:
+  category: textures
+  description: "This pixelated dark green square block features a lighter, swirling\
+    \ green pattern, likely representing a slime block."
+  extension: .png
+  mimeType: image/png
+size: 279
+storageId: 9aa7892f-cad2-4e12-838e-152db2490a21
+worldId: '@shared:m'

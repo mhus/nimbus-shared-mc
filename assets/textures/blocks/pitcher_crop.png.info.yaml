@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814974
+  date: 2026-01-30T23:16:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:16:14.183+00:00
+createdBy: AI-Generator
+enabled: true
+name: pitcher_crop.png
+path: textures/blocks/pitcher_crop.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry game asset displays a pattern of\
+    \ five thin, horizontal reddish-orange lines alternating with six wider, pale\
+    \ olive-green bands, creating a striped texture, with a small solid green block\
+    \ in the top-left corner, likely serving as a UI background or decorative element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pitcher Crop block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 967
+storageId: fe1903f2-86f4-43ef-a2f7-5ede6a2250a6
+worldId: '@shared:m'

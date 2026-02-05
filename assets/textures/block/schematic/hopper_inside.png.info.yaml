@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.034+00:00
+createdBy: editor
+enabled: true
+name: hopper_inside.png
+path: textures/block/schematic/hopper_inside.png
+publicData:
+  category: textures
+  description: "This asset features a dark charcoal gray, subtly textured background\
+    \ with faint, blurred darker specks, likely depicting the interior surface of\
+    \ a hopper or similar industrial container."
+  extension: .png
+  mimeType: image/png
+size: 253
+storageId: be9d2d73-a7f4-421f-a87f-98c75bab0f3e
+worldId: '@shared:m'

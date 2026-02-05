@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762190
+  date: 2026-01-30T08:36:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:30.237+00:00
+createdBy: editor
+enabled: true
+name: respawn_anchor_side1.png
+path: textures/block/schematic/respawn_anchor_side1.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the side view of a respawn anchor, featuring\
+    \ a blocky purple and dark violet structure with a lighter, almost glowing, T-shaped\
+    \ core in the center, all against a muted brown and grey background with a thin\
+    \ orange line at the top."
+  extension: .png
+  mimeType: image/png
+size: 400
+storageId: 40e3cf89-1800-4e56-8707-a0a2e67eeaf7
+worldId: '@shared:m'

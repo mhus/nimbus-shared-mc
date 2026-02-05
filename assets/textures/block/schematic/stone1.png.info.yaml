@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.090+00:00
+createdBy: editor
+enabled: true
+name: stone1.png
+path: textures/block/schematic/stone1.png
+publicData:
+  category: textures
+  description: "This blurry, brownish-grey texture features a repeating pattern of\
+    \ indistinct rectangular shapes, suitable for a simple stone wall or ground tile\
+    \ in a game."
+  extension: .png
+  mimeType: image/png
+size: 270
+storageId: fbbd0520-733e-4bac-9067-4095f6871146
+worldId: '@shared:m'

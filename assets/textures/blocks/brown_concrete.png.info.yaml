@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806640
+  date: 2026-01-30T20:57:20.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:57:20.247+00:00
+createdBy: AI-Generator
+enabled: true
+name: brown_concrete.png
+path: textures/blocks/brown_concrete.png
+publicData:
+  author: DALL-E
+  description: "This tileable game asset displays a grid of light brown and tan rectangular\
+    \ panels with subtle vertical gradients, creating a repeating pattern suitable\
+    \ for a stylized concrete wall or floor texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brown Concrete block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 776
+storageId: 78251d81-813d-449a-a2cd-54c007643556
+worldId: '@shared:m'

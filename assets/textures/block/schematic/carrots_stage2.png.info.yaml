@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.495+00:00
+createdBy: editor
+enabled: true
+name: carrots_stage2.png
+path: textures/block/schematic/carrots_stage2.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts two green, leafy sprouts, representing\
+    \ carrots at their second stage of growth."
+  extension: .png
+  mimeType: image/png
+size: 281
+storageId: b88e6d31-1b71-4989-b93d-5c42d9a254fd
+worldId: '@shared:m'

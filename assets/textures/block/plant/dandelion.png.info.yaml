@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769028857
+  date: 2026-01-21T20:54:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:54:17.303+00:00
+createdBy: editor
+enabled: true
+name: dandelion.png
+path: textures/block/plant/dandelion.png
+publicData:
+  category: textures
+  color: "#dbdccd"
+  description: "The image shows a pixelated, low-resolution yellow dandelion flower\
+    \ with a green stem and leaves. It appears to be designed for use in a retro-style\
+    \ game or application."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 248
+storageId: 07182878-cd2c-48e9-be77-5335aac27e0d
+worldId: '@shared:m'

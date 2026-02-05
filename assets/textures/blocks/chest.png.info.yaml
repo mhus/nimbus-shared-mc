@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807619
+  date: 2026-01-30T21:13:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:13:39.339+00:00
+createdBy: AI-Generator
+enabled: true
+name: chest.png
+path: textures/blocks/chest.png
+publicData:
+  author: DALL-E
+  description: "This asset is a seamless, repeating texture featuring a blurred pattern\
+    \ of golden-brown squares or diamonds with a metallic sheen, likely intended for\
+    \ a treasure chest's surface or ornate detailing."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chest block (FRONT side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 918
+storageId: efeb841d-201d-4ac0-9d52-ee26afad59e7
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821634
+  date: 2026-01-31T01:07:14.000+00:00
+_schema: 1.0.0
+blockId: piston_head
+createdAt: 2026-01-31T01:07:14.865+00:00
+enabled: true
+publicData:
+  _id: piston_head
+  description: Minecraft Piston Head
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/piston_head.png
+            transparent: false
+  title: Piston Head
+  type: BLOCK
+updatedAt: 2026-01-31T01:07:14.865+00:00
+worldId: '@shared:m'

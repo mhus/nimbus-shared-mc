@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812096
+  date: 2026-01-30T22:28:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:28:16.950+00:00
+createdBy: AI-Generator
+enabled: true
+name: hanging_roots.png
+path: textures/blocks/hanging_roots.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurred, reddish-brown grid pattern with subtle\
+    \ variations in shade, suggesting a generic textured background or a highly pixelated\
+    \ surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Hanging Roots block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 780
+storageId: ea1ccc60-6888-4be7-81d8-bc170e7d86fa
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817076
+  date: 2026-01-30T23:51:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:51:16.636+00:00
+createdBy: AI-Generator
+enabled: true
+name: respawn_anchor.png
+path: textures/blocks/respawn_anchor.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry game asset presents a checkerboard-like\
+    \ pattern of distinct red and green blocks with minimal lighter highlights, serving\
+    \ as an abstract or placeholder visual for a respawn anchor."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Respawn Anchor block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 925
+storageId: 3e82b9b6-d13c-4efa-8bc0-b7789f356e2e
+worldId: '@shared:m'

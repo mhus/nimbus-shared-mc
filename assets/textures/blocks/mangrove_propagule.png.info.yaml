@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813088
+  date: 2026-01-30T22:44:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:44:48.905+00:00
+createdBy: AI-Generator
+enabled: true
+name: mangrove_propagule.png
+path: textures/blocks/mangrove_propagule.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset depicts an elongated, reddish-brown\
+    \ object with a subtle green tip, representing a mangrove propagule or seedling."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Mangrove Propagule block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 894
+storageId: f1176021-d9f8-4ee6-9ef5-f6025909657a
+worldId: '@shared:m'

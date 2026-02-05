@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821325
+  date: 2026-01-31T01:02:05.000+00:00
+_schema: 1.0.0
+blockId: blue_wool
+createdAt: 2026-01-31T01:02:05.278+00:00
+enabled: true
+publicData:
+  _id: blue_wool
+  description: Minecraft Blue Wool
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/blue_wool.png
+            transparent: false
+  title: Blue Wool
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:02:05.279+00:00
+worldId: '@shared:m'

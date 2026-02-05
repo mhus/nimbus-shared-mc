@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.342+00:00
+createdBy: editor
+enabled: true
+name: tall_seagrass_bottom.png
+path: textures/block/schematic/tall_seagrass_bottom.png
+publicData:
+  category: textures
+  description: "This pixelated game asset displays several wavy, dark green vertical\
+    \ strands, designed to represent the bottom portion of tall seagrass for an underwater\
+    \ environment."
+  extension: .png
+  mimeType: image/png
+size: 855
+storageId: 48f79944-a6e3-4aee-8cb2-49431c07914a
+worldId: '@shared:m'

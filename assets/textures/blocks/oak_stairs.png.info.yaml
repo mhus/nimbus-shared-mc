@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813431
+  date: 2026-01-30T22:50:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:50:31.631+00:00
+createdBy: AI-Generator
+enabled: true
+name: oak_stairs.png
+path: textures/blocks/oak_stairs.png
+publicData:
+  author: DALL-E
+  description: "This heavily blurred asset, likely representing oak stairs, features\
+    \ a grid-like pattern of soft, light beige and tan glows, devoid of discernible\
+    \ architectural details or wood texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oak Stairs block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 796
+storageId: 5ad80026-458d-4af3-9717-00ae19669f4a
+worldId: '@shared:m'

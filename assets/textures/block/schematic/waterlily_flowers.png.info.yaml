@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.251+00:00
+createdBy: editor
+enabled: true
+name: waterlily_flowers.png
+path: textures/block/schematic/waterlily_flowers.png
+publicData:
+  category: textures
+  description: "Two small, pixelated flower sprites are depicted, one with pink petals\
+    \ and a yellow center and the other with white petals and a yellow center, representing\
+    \ decorative water lily flowers for a game environment."
+  extension: .png
+  mimeType: image/png
+size: 334
+storageId: a79f1c78-7d36-49e1-92f0-317651f8e0ee
+worldId: '@shared:m'

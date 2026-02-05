@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821706
+  date: 2026-01-31T01:08:26.000+00:00
+_schema: 1.0.0
+blockId: red_wall_banner
+createdAt: 2026-01-31T01:08:26.483+00:00
+enabled: true
+publicData:
+  _id: red_wall_banner
+  description: Minecraft Red Wall Banner
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/red_wall_banner.png
+            transparent: false
+  title: Red Wall Banner
+  type: DECORATION
+updatedAt: 2026-01-31T01:08:26.484+00:00
+worldId: '@shared:m'

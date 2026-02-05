@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821535
+  date: 2026-01-31T01:05:35.000+00:00
+_schema: 1.0.0
+blockId: light_gray_wall_banner
+createdAt: 2026-01-31T01:05:35.545+00:00
+enabled: true
+publicData:
+  _id: light_gray_wall_banner
+  description: Minecraft Light Gray Wall Banner
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:textures/entity/banner/light_gray.png
+            transparent: false
+  title: Light Gray Wall Banner
+  type: DECORATION
+updatedAt: 2026-01-31T01:05:35.546+00:00
+worldId: '@shared:m'

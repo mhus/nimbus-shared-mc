@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817254
+  date: 2026-01-30T23:54:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:54:14.081+00:00
+createdBy: AI-Generator
+enabled: true
+name: sculk.png
+path: textures/blocks/sculk.png
+publicData:
+  author: DALL-E
+  description: "This blurry, square game asset displays a warm, pixelated texture\
+    \ in shades of brown and orange, featuring a subtle grid of lighter, glowing points,\
+    \ and represents a sculk block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Sculk block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 884
+storageId: f41cbeab-1f76-4f75-9006-ba202777a4e6
+worldId: '@shared:m'

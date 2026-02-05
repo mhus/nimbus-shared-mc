@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.250+00:00
+createdBy: editor
+enabled: true
+name: nether_gold_ore1.png
+path: textures/block/schematic/nether_gold_ore1.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a dark reddish-brown ore block,\
+    \ likely from a Nether-like environment, embedded with multiple shiny, golden-yellow\
+    \ square flecks, representing Nether Gold Ore."
+  extension: .png
+  mimeType: image/png
+size: 315
+storageId: 316fa90c-f7bf-42fa-85f0-fa6a5e9c169c
+worldId: '@shared:m'

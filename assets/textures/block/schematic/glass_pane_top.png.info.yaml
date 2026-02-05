@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.532+00:00
+createdBy: editor
+enabled: true
+name: glass_pane_top.png
+path: textures/block/schematic/glass_pane_top.png
+publicData:
+  category: textures
+  description: "This asset depicts a vertical brown rectangular strip with a subtle\
+    \ gradient, likely representing the top wooden or metallic frame element of a\
+    \ glass pane or window in a game."
+  extension: .png
+  mimeType: image/png
+size: 204
+storageId: 4ea82ded-472f-4148-b099-b4a824dbc170
+worldId: '@shared:m'

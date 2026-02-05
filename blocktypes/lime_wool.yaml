@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821546
+  date: 2026-01-31T01:05:46.000+00:00
+_schema: 1.0.0
+blockId: lime_wool
+createdAt: 2026-01-31T01:05:46.021+00:00
+enabled: true
+publicData:
+  _id: lime_wool
+  description: Minecraft Lime Wool
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/lime_wool.png
+            transparent: false
+  title: Lime Wool
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:05:46.021+00:00
+worldId: '@shared:m'

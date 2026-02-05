@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029034
+  date: 2026-01-21T20:57:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:57:14.709+00:00
+createdBy: editor
+enabled: true
+name: spruce_sapling.png
+path: textures/block/plant/spruce_sapling.png
+publicData:
+  category: textures
+  color: "#353a31"
+  description: "The image shows a pixelated, small spruce sapling with green needles\
+    \ and a brown trunk against a black background. It appears to be a texture asset\
+    \ with a simple, low-resolution style."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 285
+storageId: c3b73174-986e-4d35-b3d4-800a2eb6ae32
+worldId: '@shared:m'

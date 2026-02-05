@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820534
+  date: 2026-01-31T00:48:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:48:54.681+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_cut_copper_slab.png
+path: textures/blocks/weathered_cut_copper_slab.png
+publicData:
+  author: DALL-E
+  description: "This small, pixelated game asset features a warm, reddish-brown and\
+    \ orange gradient, depicting the rough, slightly patterned surface of a weathered\
+    \ cut copper slab, intended as a building block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Cut Copper Slab block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 853
+storageId: f228de87-5114-4367-aa42-906dac8f0532
+worldId: '@shared:m'

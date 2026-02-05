@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804680
+  date: 2026-01-30T20:24:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:24:40.652+00:00
+createdBy: AI-Generator
+enabled: true
+name: anvil.png
+path: textures/blocks/anvil.png
+publicData:
+  author: DALL-E
+  description: "This image displays a blurry, glowing abstract pattern composed of\
+    \ intersecting reddish-brown and white lines forming a grid, resembling a textured\
+    \ background rather than a specific object."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Anvil block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 956
+storageId: ea9f46f2-be81-4a02-ac24-ed033ea43db9
+worldId: '@shared:m'

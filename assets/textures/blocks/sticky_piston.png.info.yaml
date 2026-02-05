@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818410
+  date: 2026-01-31T00:13:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:13:30.106+00:00
+createdBy: AI-Generator
+enabled: true
+name: sticky_piston.png
+path: textures/blocks/sticky_piston.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry and pixelated texture features a grid of light\
+    \ brown and beige hues with darker accents, visually suggesting a rough, block-like\
+    \ surface, and is identified by its filename as a sticky piston game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Sticky Piston block (FRONT side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 890
+storageId: 3136f128-bbca-41fc-831c-ea508089bd5e
+worldId: '@shared:m'

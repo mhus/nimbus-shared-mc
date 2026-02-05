@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.535+00:00
+createdBy: editor
+enabled: true
+name: dark_oak_trapdoor.png
+path: textures/block/schematic/dark_oak_trapdoor.png
+publicData:
+  category: textures
+  description: "A blurry, pixelated game asset displays a dark brown wooden texture\
+    \ with four distinct horizontal green stripes, representing a dark oak trapdoor."
+  extension: .png
+  mimeType: image/png
+size: 279
+storageId: 3680339f-5259-401a-a85f-c59568a3e6ca
+worldId: '@shared:m'

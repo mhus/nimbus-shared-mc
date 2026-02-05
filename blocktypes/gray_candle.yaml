@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821475
+  date: 2026-01-31T01:04:35.000+00:00
+_schema: 1.0.0
+blockId: gray_candle
+createdAt: 2026-01-31T01:04:35.929+00:00
+enabled: true
+publicData:
+  _id: gray_candle
+  description: Minecraft Gray Candle
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/gray_candle.png
+            transparent: false
+  title: Gray Candle
+  type: DECORATION
+updatedAt: 2026-01-31T01:04:35.929+00:00
+worldId: '@shared:m'

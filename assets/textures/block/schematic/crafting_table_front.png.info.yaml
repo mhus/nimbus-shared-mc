@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.442+00:00
+createdBy: editor
+enabled: true
+name: crafting_table_front.png
+path: textures/block/schematic/crafting_table_front.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts the front of a brown wooden crafting\
+    \ table or storage unit, featuring three distinct horizontal sections that resemble\
+    \ shelves or drawers."
+  extension: .png
+  mimeType: image/png
+size: 292
+storageId: 2a5c719e-5977-46de-b9fd-dffcfc891012
+worldId: '@shared:m'

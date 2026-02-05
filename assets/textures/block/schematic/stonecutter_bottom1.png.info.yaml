@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.319+00:00
+createdBy: editor
+enabled: true
+name: stonecutter_bottom1.png
+path: textures/block/schematic/stonecutter_bottom1.png
+publicData:
+  category: textures
+  description: "This blurry, square game asset depicts a muted brown-grey textured\
+    \ base, likely representing the bottom portion of a stonecutter structure with\
+    \ an indistinct, rough surface pattern."
+  extension: .png
+  mimeType: image/png
+size: 271
+storageId: f175c85c-fd9d-4fee-9409-c6e442cc4782
+worldId: '@shared:m'

@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029893
+  date: 2026-01-21T21:11:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:11:33.296+00:00
+createdBy: editor
+enabled: true
+name: spruce_leaves1.png
+path: textures/block/tree/spruce_leaves1.png
+publicData:
+  category: textures
+  color: "#7c9b86"
+  description: "The image depicts a repetitive texture of stylized, dark-green spruce\
+    \ or pine leaves arranged closely together. There are lighter highlights on some\
+    \ leaves, creating a sense of depth and variation."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 272
+storageId: 30e53d02-abf6-40a1-9cdb-210395a7f627
+worldId: '@shared:m'

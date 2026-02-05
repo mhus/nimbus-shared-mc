@@ -1,0 +1,25 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769028933
+  date: 2026-01-21T20:55:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:55:33.062+00:00
+createdBy: editor
+enabled: true
+name: lily_of_the_valley.png
+path: textures/block/plant/lily_of_the_valley.png
+publicData:
+  category: textures
+  color: "#c9d2c5"
+  description: "The image shows a pixelated representation of a lily of the valley\
+    \ plant, featuring green leaves and white, bell-shaped flowers against a white\
+    \ background. Its style suggests it is intended for use in a pixel art project\
+    \ or game."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 268
+storageId: c7a5636c-9408-41f6-bea2-058a20310e0e
+worldId: '@shared:m'

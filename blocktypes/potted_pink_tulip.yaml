@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821668
+  date: 2026-01-31T01:07:48.000+00:00
+_schema: 1.0.0
+blockId: potted_pink_tulip
+createdAt: 2026-01-31T01:07:48.322+00:00
+enabled: true
+publicData:
+  _id: potted_pink_tulip
+  description: Minecraft Potted Pink Tulip
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: textures/block/plant/pink_tulip.png
+            transparent: false
+  title: Potted Pink Tulip
+  type: DECORATION
+updatedAt: 2026-01-31T01:07:48.322+00:00
+worldId: '@shared:m'

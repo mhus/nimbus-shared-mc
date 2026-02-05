@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.697+00:00
+createdBy: editor
+enabled: true
+name: spruce_log_top.png
+path: textures/block/schematic/spruce_log_top.png
+publicData:
+  category: textures
+  description: "A blocky, brown game asset depicts the cut top of a spruce log, featuring\
+    \ blurry lighter brown patterns that suggest wood rings or a rough texture."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: db97a08d-bd59-4e27-ac97-89198ca44041
+worldId: '@shared:m'

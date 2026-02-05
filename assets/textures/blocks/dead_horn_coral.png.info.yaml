@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809962
+  date: 2026-01-30T21:52:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:52:42.097+00:00
+createdBy: AI-Generator
+enabled: true
+name: dead_horn_coral.png
+path: textures/blocks/dead_horn_coral.png
+publicData:
+  author: DALL-E
+  description: "This pixel art asset depicts a dead horn coral with a repeating pattern\
+    \ of reddish-pink and white gradient segments, forming a textured, ribbed surface\
+    \ suitable for an underwater environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dead Horn Coral block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 904
+storageId: 359c1a03-3b20-42b2-9770-12faaed70943
+worldId: '@shared:m'

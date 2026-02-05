@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.606+00:00
+createdBy: editor
+enabled: true
+name: orange_terracotta.png
+path: textures/block/schematic/orange_terracotta.png
+publicData:
+  category: textures
+  description: "This asset is a seamless, reddish-brown terracotta texture, featuring\
+    \ a subtle, blurry pattern of rectangular blocks, ideal for creating rustic walls\
+    \ or floors in a game."
+  extension: .png
+  mimeType: image/png
+size: 292
+storageId: 2ab64d24-46e4-4de7-a8e3-ab4323ee2ad2
+worldId: '@shared:m'

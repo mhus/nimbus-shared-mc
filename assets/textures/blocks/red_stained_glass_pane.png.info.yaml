@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816722
+  date: 2026-01-30T23:45:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:45:22.733+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_stained_glass_pane.png
+path: textures/blocks/red_stained_glass_pane.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a red stained glass pane, featuring a grid pattern\
+    \ where vibrant red hues concentrate at intersections, fading into a lighter cream\
+    \ color within each square, suggesting a textured, translucent window element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Stained Glass Pane block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 936
+storageId: 2f2941c3-ed0e-4d49-9f7d-a9d0e509833d
+worldId: '@shared:m'

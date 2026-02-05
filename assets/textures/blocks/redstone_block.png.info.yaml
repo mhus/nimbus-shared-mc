@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816795
+  date: 2026-01-30T23:46:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:46:35.975+00:00
+createdBy: AI-Generator
+enabled: true
+name: redstone_block.png
+path: textures/blocks/redstone_block.png
+publicData:
+  author: DALL-E
+  description: "A vibrant red, square-patterned block texture, featuring a grid of\
+    \ darker recessed squares and lighter raised squares, represents a redstone power\
+    \ source block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Redstone Block block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 753
+storageId: da7920e2-ca92-4bc0-9101-d83b27fb7f8e
+worldId: '@shared:m'

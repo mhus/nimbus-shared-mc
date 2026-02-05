@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802827
+  date: 2026-01-30T19:53:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:47.950+00:00
+createdBy: editor
+enabled: true
+name: black_candle_cake-1.png
+path: textures/old1/black_candle_cake-1.png
+publicData:
+  author: DALL-E
+  description: "A small, pixelated game icon features a dark, shadowy orb at its center,\
+    \ encircled by a glowing, faceted diamond-shaped frame in shades of light grey\
+    \ and white, suggesting a mystical power-up or collectible."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Black Candle Cake texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 769
+storageId: 3bd217a1-82f5-4f34-9d16-5b6297d35858
+worldId: '@shared:m'

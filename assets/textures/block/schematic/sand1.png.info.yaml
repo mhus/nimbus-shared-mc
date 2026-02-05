@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762190
+  date: 2026-01-30T08:36:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:30.571+00:00
+createdBy: editor
+enabled: true
+name: sand1.png
+path: textures/block/schematic/sand1.png
+publicData:
+  category: textures
+  description: "This seamless texture features blurred, organic patches of sandy-beige\
+    \ and light brown, suitable for representing ground elements like sand or dirt\
+    \ in a game."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 343b4e6a-1cc5-4379-83fe-4e27092f5439
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.909+00:00
+createdBy: editor
+enabled: true
+name: grindstone_round.png
+path: textures/block/schematic/grindstone_round.png
+publicData:
+  category: textures
+  description: "This game asset depicts a round, coarse, grey-brown grindstone, essential\
+    \ for sharpening weapons and tools within the game."
+  extension: .png
+  mimeType: image/png
+size: 210
+storageId: 1c9acf46-cdba-4174-9e9e-bea16ca15cbf
+worldId: '@shared:m'

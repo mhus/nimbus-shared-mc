@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802798
+  date: 2026-01-30T19:53:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:18.500+00:00
+createdBy: editor
+enabled: true
+name: beehive-2.png
+path: textures/old1/beehive-2.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts an orange and brown beehive, composed\
+    \ of hexagonal cells, set against a blurry green and blue outdoor background,\
+    \ representing a natural resource or potential hazard."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Beehive texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 972
+storageId: 116e5436-e3a4-4146-96eb-5adb6e0d2c8c
+worldId: '@shared:m'

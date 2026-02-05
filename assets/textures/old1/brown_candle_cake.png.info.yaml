@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802870
+  date: 2026-01-30T19:54:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:30.413+00:00
+createdBy: editor
+enabled: true
+name: brown_candle_cake.png
+path: textures/old1/brown_candle_cake.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a small, dark brown, multi-layered cake on a white\
+    \ plate, topped with several glowing yellow-orange candle flames, serving as a\
+    \ festive dessert or celebratory item."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brown Candle Cake texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 935
+storageId: cdf3db5b-26b5-4224-b40a-5ee08e342dfb
+worldId: '@shared:m'

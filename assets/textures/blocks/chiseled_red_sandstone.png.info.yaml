@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807771
+  date: 2026-01-30T21:16:11.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:16:11.174+00:00
+createdBy: AI-Generator
+enabled: true
+name: chiseled_red_sandstone.png
+path: textures/blocks/chiseled_red_sandstone.png
+publicData:
+  author: DALL-E
+  description: "This reddish-brown game asset presents a chiseled red sandstone block\
+    \ texture, characterized by its deep terracotta hue and a subtle, repeating carved\
+    \ pattern, serving as a decorative building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chiseled Red Sandstone block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 894
+storageId: a41ee54c-b0ca-48d6-bc37-21b9d048066d
+worldId: '@shared:m'

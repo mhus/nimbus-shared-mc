@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814592
+  date: 2026-01-30T23:09:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:09:52.700+00:00
+createdBy: AI-Generator
+enabled: true
+name: petrified_oak_slab.png
+path: textures/blocks/petrified_oak_slab.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a petrified oak slab, featuring a uniform\
+    \ grid of various brown squares that create a subtle, textured pattern reminiscent\
+    \ of hardened wood building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Petrified Oak Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 769
+storageId: 3d04e36b-f0ec-4c08-b44e-5f9276cdac53
+worldId: '@shared:m'

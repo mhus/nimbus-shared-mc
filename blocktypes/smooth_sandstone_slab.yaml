@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821734
+  date: 2026-01-31T01:08:54.000+00:00
+_schema: 1.0.0
+blockId: smooth_sandstone_slab
+createdAt: 2026-01-31T01:08:54.237+00:00
+enabled: true
+publicData:
+  _id: smooth_sandstone_slab
+  description: Minecraft Smooth Sandstone Slab
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/smooth_sandstone_slab.png
+            transparent: false
+  title: Smooth Sandstone Slab
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:08:54.237+00:00
+worldId: '@shared:m'

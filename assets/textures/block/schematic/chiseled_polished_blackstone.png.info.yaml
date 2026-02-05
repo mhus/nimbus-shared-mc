@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.260+00:00
+createdBy: editor
+enabled: true
+name: chiseled_polished_blackstone.png
+path: textures/block/schematic/chiseled_polished_blackstone.png
+publicData:
+  category: textures
+  description: "This pixelated, dark purple-grey block features a central rectangular\
+    \ carving with two square indentations, representing a chiseled and polished blackstone\
+    \ game element."
+  extension: .png
+  mimeType: image/png
+size: 283
+storageId: 52870225-f509-4c04-a00c-6831ee819d1f
+worldId: '@shared:m'

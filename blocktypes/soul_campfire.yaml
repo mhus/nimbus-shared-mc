@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821737
+  date: 2026-01-31T01:08:57.000+00:00
+_schema: 1.0.0
+blockId: soul_campfire
+createdAt: 2026-01-31T01:08:57.914+00:00
+enabled: true
+publicData:
+  _id: soul_campfire
+  description: Minecraft Soul Campfire
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/soul_campfire.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/soul_campfire.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/soul_campfire.png
+            transparent: false
+  title: Soul Campfire
+  type: UTILITY
+updatedAt: 2026-01-31T01:08:57.914+00:00
+worldId: '@shared:m'

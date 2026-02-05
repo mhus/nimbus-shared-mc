@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821751
+  date: 2026-01-31T01:09:11.000+00:00
+_schema: 1.0.0
+blockId: spruce_wall_sign
+createdAt: 2026-01-31T01:09:11.503+00:00
+enabled: true
+publicData:
+  _id: spruce_wall_sign
+  description: Minecraft Spruce Wall Sign
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/spruce_wall_sign.png
+            transparent: false
+  title: Spruce Wall Sign
+  type: DECORATION
+updatedAt: 2026-01-31T01:09:11.503+00:00
+worldId: '@shared:m'

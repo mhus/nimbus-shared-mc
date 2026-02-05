@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804391
+  date: 2026-01-30T20:19:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:19:51.479+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_shelf.png
+path: textures/blocks/acacia_shelf.png
+publicData:
+  author: DALL-E
+  description: "This asset presents a reddish-brown acacia wood texture with a subtle\
+    \ gradient and horizontal plank-like segments, suggesting a building block or\
+    \ surface for a game element such as a shelf."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Shelf block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 851
+storageId: 62a85ee0-8a8b-46f2-b2ea-485ba87ad2bb
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821738
+  date: 2026-01-31T01:08:58.000+00:00
+_schema: 1.0.0
+blockId: soul_lantern
+createdAt: 2026-01-31T01:08:58.972+00:00
+enabled: true
+publicData:
+  _id: soul_lantern
+  description: Minecraft Soul Lantern
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/soul_lantern.png
+            transparent: false
+  title: Soul Lantern
+  type: UTILITY
+updatedAt: 2026-01-31T01:08:58.972+00:00
+worldId: '@shared:m'

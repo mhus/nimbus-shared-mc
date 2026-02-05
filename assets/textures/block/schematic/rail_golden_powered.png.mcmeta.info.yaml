@@ -1,0 +1,18 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.761+00:00
+createdBy: editor
+enabled: true
+name: rail_golden_powered.png.mcmeta
+path: textures/block/schematic/rail_golden_powered.png.mcmeta
+publicData:
+  category: textures
+  extension: .mcmeta
+  mimeType: application/octet_stream
+size: 66
+storageId: c51c374a-fd2e-48cb-956c-008b0d569883
+worldId: '@shared:m'

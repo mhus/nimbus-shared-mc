@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819027
+  date: 2026-01-31T00:23:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:23:47.163+00:00
+createdBy: AI-Generator
+enabled: true
+name: trapped_chest.png
+path: textures/blocks/trapped_chest.png
+publicData:
+  author: DALL-E
+  description: "This heavily blurred image displays an abstract pattern of soft orange-red\
+    \ and light brown rectangular shapes arranged in a grid, possibly serving as a\
+    \ background texture or placeholder for an unidentified game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Trapped Chest block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 930
+storageId: d0627393-07a6-45ef-b6dd-8281ca8fa6b0
+worldId: '@shared:m'

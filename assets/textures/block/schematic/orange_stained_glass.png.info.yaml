@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.571+00:00
+createdBy: editor
+enabled: true
+name: orange_stained_glass.png
+path: textures/block/schematic/orange_stained_glass.png
+publicData:
+  category: textures
+  description: "This pixelated game asset features a dark gray frame surrounding a\
+    \ vibrant orange, irregularly-lobed central shape, representing a decorative orange\
+    \ stained glass block."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: 5277bc5a-84a1-4377-9ce9-786e560f9dc3
+worldId: '@shared:m'

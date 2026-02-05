@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802887
+  date: 2026-01-30T19:54:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:47.280+00:00
+createdBy: editor
+enabled: true
+name: cake-3.png
+path: textures/old1/cake-3.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset portrays a multi-layered cake, featuring\
+    \ a light bottom, a darker reddish-brown middle layer, and a pink top adorned\
+    \ with small red details, serving as a food item or celebratory collectible."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cake texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 912
+storageId: e2e6b6ae-9209-47a1-9775-63b7cc23c0f8
+worldId: '@shared:m'

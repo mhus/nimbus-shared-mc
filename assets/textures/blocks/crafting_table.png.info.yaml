@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808633
+  date: 2026-01-30T21:30:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:30:33.724+00:00
+createdBy: AI-Generator
+enabled: true
+name: crafting_table.png
+path: textures/blocks/crafting_table.png
+publicData:
+  author: DALL-E
+  description: "The provided game asset image is entirely blurred and appears as a\
+    \ uniform, light grey rectangle, making it impossible to discern any specific\
+    \ visual details, colors, shapes, or the game element it represents."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crafting Table block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 820
+storageId: 192f9bab-199a-4498-bfa0-16800fa08633
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804408
+  date: 2026-01-30T20:20:08.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:20:08.853+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_sign.png
+path: textures/blocks/acacia_sign.png
+publicData:
+  author: DALL-E
+  description: "This asset displays several horizontal brown bars, each featuring\
+    \ a central reddish-pink and white gradient glow, likely serving as a textured\
+    \ component for an acacia sign."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Sign block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 855
+storageId: ed4964c5-c53f-4b32-a119-440f2ee8a922
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812997
+  date: 2026-01-30T22:43:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:43:17.591+00:00
+createdBy: AI-Generator
+enabled: true
+name: mangrove_hanging_sign.png
+path: textures/blocks/mangrove_hanging_sign.png
+publicData:
+  author: DALL-E
+  description: "The game asset presents an extremely blurry and pixelated image with\
+    \ indistinct horizontal bands of muted green, white, and brownish-orange, rendering\
+    \ specific shapes or details of a hanging sign indecipherable."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Mangrove Hanging Sign block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 887
+storageId: 0f2f7cc1-7a74-4711-bae1-b9f5e5fc6f29
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.871+00:00
+createdBy: editor
+enabled: true
+name: green_terracotta.png
+path: textures/block/schematic/green_terracotta.png
+publicData:
+  category: textures
+  description: "This asset displays a blurry, repeating pattern of mottled dark olive\
+    \ green, representing a textured game block or surface, possibly a variation of\
+    \ green terracotta."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: bf93c613-0014-4fde-93eb-d658cd5d6818
+worldId: '@shared:m'

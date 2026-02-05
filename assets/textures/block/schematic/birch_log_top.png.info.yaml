@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762129
+  date: 2026-01-30T08:35:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:29.871+00:00
+createdBy: editor
+enabled: true
+name: birch_log_top.png
+path: textures/block/schematic/birch_log_top.png
+publicData:
+  category: textures
+  description: "This blurry, square pixel art texture features a light brown base\
+    \ with darker concentric lines and patterns, representing the cut top surface\
+    \ of a birch log."
+  extension: .png
+  mimeType: image/png
+size: 310
+storageId: f0c35edb-a51c-4581-a320-031e061f0692
+worldId: '@shared:m'

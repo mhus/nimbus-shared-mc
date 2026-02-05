@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.836+00:00
+createdBy: editor
+enabled: true
+name: light_gray_wool.png
+path: textures/block/schematic/light_gray_wool.png
+publicData:
+  category: textures
+  description: "This asset displays a mottled, light brownish-gray texture with subtle\
+    \ variations in shade, designed to represent a block or item of light gray wool\
+    \ in a game."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: e586a17e-d293-42f4-8ab8-a18408358d28
+worldId: '@shared:m'

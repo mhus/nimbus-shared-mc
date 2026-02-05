@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.048+00:00
+createdBy: editor
+enabled: true
+name: cyan_stained_glass.png
+path: textures/block/schematic/cyan_stained_glass.png
+publicData:
+  category: textures
+  description: "This pixel art tile features a vibrant cyan, rounded, gear-like central\
+    \ shape set against a dark grey background, with four glowing cyan corner accents,\
+    \ suggesting a decorative stained glass block or glowing crystal."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: 9db07573-e97f-47c3-9853-7d2ec1fb59e8
+worldId: '@shared:m'

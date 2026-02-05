@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821689
+  date: 2026-01-31T01:08:09.000+00:00
+_schema: 1.0.0
+blockId: quartz_block
+createdAt: 2026-01-31T01:08:09.236+00:00
+enabled: true
+publicData:
+  _id: quartz_block
+  description: Minecraft Quartz Block
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/quartz_block.png
+            transparent: false
+  title: Quartz Block
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:08:09.236+00:00
+worldId: '@shared:m'

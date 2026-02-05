@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807696
+  date: 2026-01-30T21:14:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:14:56.119+00:00
+createdBy: AI-Generator
+enabled: true
+name: chiseled_deepslate.png
+path: textures/blocks/chiseled_deepslate.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a dark, muted brownish-gray block with a subtly\
+    \ textured surface, featuring a repeating pattern of small, lighter square indentations\
+    \ that suggest a chiseled design, characteristic of a chiseled deepslate block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chiseled Deepslate block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 669
+storageId: 9f19cbc6-a2c2-4fff-a295-64a929bac019
+worldId: '@shared:m'

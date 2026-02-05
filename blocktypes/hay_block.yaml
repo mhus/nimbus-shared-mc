@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821490
+  date: 2026-01-31T01:04:50.000+00:00
+_schema: 1.0.0
+blockId: hay_block
+createdAt: 2026-01-31T01:04:50.601+00:00
+enabled: true
+publicData:
+  _id: hay_block
+  description: Minecraft Hay Block
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/hay_block.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/hay_block.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/hay_block.png
+            transparent: false
+  title: Hay Block
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:04:50.602+00:00
+worldId: '@shared:m'

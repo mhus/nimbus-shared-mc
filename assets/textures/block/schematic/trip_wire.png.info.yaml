@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.654+00:00
+createdBy: editor
+enabled: true
+name: trip_wire.png
+path: textures/block/schematic/trip_wire.png
+publicData:
+  category: textures
+  description: "This asset depicts a faint, almost transparent tripwire, rendered\
+    \ as a sparse, horizontal line of light gray and white pixels against a dark background,\
+    \ designed to be barely visible in-game."
+  extension: .png
+  mimeType: image/png
+size: 318
+storageId: ff4ffa6a-e924-430a-872c-72c52aaddccb
+worldId: '@shared:m'

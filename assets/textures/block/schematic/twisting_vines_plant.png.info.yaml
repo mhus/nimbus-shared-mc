@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.881+00:00
+createdBy: editor
+enabled: true
+name: twisting_vines_plant.png
+path: textures/block/schematic/twisting_vines_plant.png
+publicData:
+  category: textures
+  description: "A dark purple twisting vine game asset features small, brighter purple\
+    \ pointed growths along its length, suggesting a decorative or interactive plant\
+    \ element."
+  extension: .png
+  mimeType: image/png
+size: 309
+storageId: 531c88de-c38c-4579-8308-ab8dbc46430f
+worldId: '@shared:m'

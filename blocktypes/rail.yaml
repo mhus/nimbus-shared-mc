@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821691
+  date: 2026-01-31T01:08:11.000+00:00
+_schema: 1.0.0
+blockId: rail
+createdAt: 2026-01-31T01:08:11.848+00:00
+enabled: true
+publicData:
+  _id: rail
+  description: Minecraft Rail
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/rail.png
+            transparent: false
+  title: Rail
+  type: UTILITY
+updatedAt: 2026-01-31T01:08:11.848+00:00
+worldId: '@shared:m'

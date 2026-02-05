@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813753
+  date: 2026-01-30T22:55:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:55:53.845+00:00
+createdBy: AI-Generator
+enabled: true
+name: orange_stained_glass.png
+path: textures/blocks/orange_stained_glass.png
+publicData:
+  author: DALL-E
+  description: "This seamless texture features a repeating pattern of warm orange,\
+    \ amber, and brown hues, creating the appearance of a faceted stained glass panel\
+    \ suitable for decorative windows or light-emitting architectural elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Orange Stained Glass block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 992
+storageId: c1cd9398-03c7-4436-b192-8d962a22761c
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818448
+  date: 2026-01-31T00:14:08.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:14:08.118+00:00
+createdBy: AI-Generator
+enabled: true
+name: stone_brick_slab.png
+path: textures/blocks/stone_brick_slab.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated, reddish-brown texture features a faint, repeating\
+    \ pattern of darker and lighter squares, suggesting a tileable stone brick slab\
+    \ for in-game construction."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stone Brick Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 740
+storageId: 46e9045f-1b7c-46bc-9384-ba5a831dcbcd
+worldId: '@shared:m'

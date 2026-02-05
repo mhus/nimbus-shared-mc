@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816875
+  date: 2026-01-30T23:47:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:47:55.074+00:00
+createdBy: AI-Generator
+enabled: true
+name: redstone_wall_torch.png
+path: textures/blocks/redstone_wall_torch.png
+publicData:
+  author: DALL-E
+  description: "A blurry, pixelated game asset displays a grid of reddish-brown squares\
+    \ with subtle color variations, forming a textured surface likely intended for\
+    \ a redstone wall torch component."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Redstone Wall Torch block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 813
+storageId: 05bc2e6c-ed0f-44f4-a9e5-826841d80ec4
+worldId: '@shared:m'

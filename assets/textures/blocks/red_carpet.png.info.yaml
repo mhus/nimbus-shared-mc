@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816424
+  date: 2026-01-30T23:40:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:40:24.292+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_carpet.png
+path: textures/blocks/red_carpet.png
+publicData:
+  author: DALL-E
+  description: "This asset is a tileable red texture featuring blurred horizontal\
+    \ wavy lines in varying shades of red and lighter reddish-orange, suitable for\
+    \ a luxurious carpet or decorative background in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Carpet block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 786
+storageId: 91d9a3de-acfa-4788-8025-875aa16c477a
+worldId: '@shared:m'

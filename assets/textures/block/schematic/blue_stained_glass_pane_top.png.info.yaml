@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.474+00:00
+createdBy: editor
+enabled: true
+name: blue_stained_glass_pane_top.png
+path: textures/block/schematic/blue_stained_glass_pane_top.png
+publicData:
+  category: textures
+  description: "This game asset features a predominantly black texture with a faint,\
+    \ dark gray vertical band in the center, indicating a transparent or unlit top\
+    \ segment of a blue stained glass pane."
+  extension: .png
+  mimeType: image/png
+size: 206
+storageId: 7ed98172-7f8e-4850-b24a-7d12b863eb9b
+worldId: '@shared:m'

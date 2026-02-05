@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821570
+  date: 2026-01-31T01:06:10.000+00:00
+_schema: 1.0.0
+blockId: mossy_stone_brick_slab
+createdAt: 2026-01-31T01:06:10.050+00:00
+enabled: true
+publicData:
+  _id: mossy_stone_brick_slab
+  description: Minecraft Mossy Stone Brick Slab
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/block/mossy_stone_bricks.png
+            transparent: false
+  title: Mossy Stone Brick Slab
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:06:10.050+00:00
+worldId: '@shared:m'

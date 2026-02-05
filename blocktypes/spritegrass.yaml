@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769031616
+  date: 2026-01-21T21:40:16.000+00:00
+_schema: 1.0.0
+blockId: spritegrass
+createdAt: 2026-01-21T21:40:16.137+00:00
+enabled: true
+publicData:
+  _id: spritegrass
+  description: Custom block converted to BlockType
+  initialStatus: 0
+  modifiers:
+    "0":
+      visibility:
+        effectParameters: 8
+        rotation:
+          x: 0.0
+          "y": 0.0
+        scalingX: 0.1
+        scalingZ: 0.1
+        shape: 25
+        textures:
+          "0":
+            path: mc:textures/block/plant/grass-blade-3.png
+            uvMapping:
+              uScale: 0.1
+          "2": mc:textures/block/plant/grass-blade-2.png
+          "4": mc:textures/block/plant/grass-blade-1.png
+updatedAt: 2026-01-21T21:40:16.137+00:00
+worldId: '@shared:m'

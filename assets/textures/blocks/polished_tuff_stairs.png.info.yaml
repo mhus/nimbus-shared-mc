@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815561
+  date: 2026-01-30T23:26:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:26:01.844+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_tuff_stairs.png
+path: textures/blocks/polished_tuff_stairs.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating pattern of light brown and white rectangular\
+    \ blocks arranged in a staggered, step-like formation with a subtle gradient,\
+    \ representing polished tuff stairs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Tuff Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 728
+storageId: 632680a0-0f41-4e6b-b825-1379542309cf
+worldId: '@shared:m'

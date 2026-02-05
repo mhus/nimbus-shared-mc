@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819935
+  date: 2026-01-31T00:38:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:38:55.573+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_exposed_copper_grate.png
+path: textures/blocks/waxed_exposed_copper_grate.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a blurry, orange-brown grid pattern, representing\
+    \ a waxed exposed copper grate for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Exposed Copper Grate block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 842
+storageId: edbebad0-4384-47d5-b68f-b80dbd366324
+worldId: '@shared:m'

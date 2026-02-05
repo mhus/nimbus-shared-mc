@@ -1,0 +1,23 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1768930281
+  date: 2026-01-20T17:31:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-20T17:31:21.520+00:00
+createdBy: editor
+enabled: true
+name: fern1.png
+path: textures/block/plant/fern1.png
+publicData:
+  category: textures
+  color: "#454037"
+  description: "The image shows a small, stylized fern rendered in shades of beige\
+    \ and brown against a black background. The fern has a simple, symmetrical shape."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 266
+storageId: bf4918ef-ff51-4720-9d7d-80112a022de1
+worldId: '@shared:m'

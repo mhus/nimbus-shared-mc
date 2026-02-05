@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809593
+  date: 2026-01-30T21:46:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:46:33.527+00:00
+createdBy: AI-Generator
+enabled: true
+name: dark_oak_wood.png
+path: textures/blocks/dark_oak_wood.png
+publicData:
+  author: DALL-E
+  description: "A blurry, tiled brown texture features a grid of darker brown squares\
+    \ interspersed with lighter, faded brown horizontal and vertical bars, likely\
+    \ representing a stylized or low-resolution dark oak wood surface for a game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dark Oak Wood block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 907
+storageId: c7af25c4-5a69-4dfd-afbf-bd1a3ded092a
+worldId: '@shared:m'

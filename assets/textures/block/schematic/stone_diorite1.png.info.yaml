@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.952+00:00
+createdBy: editor
+enabled: true
+name: stone_diorite1.png
+path: textures/block/schematic/stone_diorite1.png
+publicData:
+  category: textures
+  description: "This asset displays a coarse, textured surface composed of various\
+    \ shades of gray, suggesting an uneven arrangement of light-colored diorite stone\
+    \ blocks suitable for a building material or natural rock formation in a game."
+  extension: .png
+  mimeType: image/png
+size: 328
+storageId: a53d9b95-d19f-4121-8f12-c1f7040125ef
+worldId: '@shared:m'

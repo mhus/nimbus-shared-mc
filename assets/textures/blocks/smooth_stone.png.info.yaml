@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817801
+  date: 2026-01-31T00:03:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:03:21.702+00:00
+createdBy: AI-Generator
+enabled: true
+name: smooth_stone.png
+path: textures/blocks/smooth_stone.png
+publicData:
+  author: DALL-E
+  description: "This image displays a grid of blurry, subtly varying reddish-brown\
+    \ and darker brown squares, representing a smooth stone texture asset for a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Smooth Stone block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 663
+storageId: 5ff3cbbc-5fec-48ff-b9c1-13e44dac457b
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:33:52.627+00:00
+createdBy: editor
+enabled: true
+name: beehive_front_honey.png
+path: textures/block/schematic/beehive_front_honey.png
+publicData:
+  category: textures
+  description: "A brown, blocky pixel art beehive is covered in glowing golden-orange\
+    \ honey dripping from its upper edge and pooling on its face, representing a valuable\
+    \ resource in the game."
+  extension: .png
+  mimeType: image/png
+size: 2097
+storageId: 13a4714c-0f24-4fdf-8fc0-1d95f26589ad
+worldId: '@shared:m'

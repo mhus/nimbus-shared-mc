@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806789
+  date: 2026-01-30T20:59:49.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:59:49.176+00:00
+createdBy: AI-Generator
+enabled: true
+name: brown_wall_banner.png
+path: textures/blocks/brown_wall_banner.png
+publicData:
+  author: DALL-E
+  description: "This blurry brown and beige asset features a subtle grid pattern of\
+    \ intersecting lighter and darker bands, likely intended as a textured background\
+    \ for a wall or banner."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brown Wall Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 820
+storageId: 19f7f4a8-3c30-4060-9092-18f6fb06f54a
+worldId: '@shared:m'

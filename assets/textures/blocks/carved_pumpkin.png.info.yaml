@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807146
+  date: 2026-01-30T21:05:46.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:05:46.567+00:00
+createdBy: AI-Generator
+enabled: true
+name: carved_pumpkin.png
+path: textures/blocks/carved_pumpkin.png
+publicData:
+  author: DALL-E
+  description: "The image displays a repeating, heavily blurred pattern composed of\
+    \ amorphous orange and brown color fields, with no discernible shapes or identifiable\
+    \ objects."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Carved Pumpkin block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 899
+storageId: b6f446a2-b47b-4e56-b7d8-37bfb86f0521
+worldId: '@shared:m'

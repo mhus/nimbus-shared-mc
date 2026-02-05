@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.906+00:00
+createdBy: editor
+enabled: true
+name: stone_bricks3.png
+path: textures/block/schematic/stone_bricks3.png
+publicData:
+  category: textures
+  description: "This game asset features a repeating pattern of muted brown and gray\
+    \ rectangular stone bricks with visible mortar lines, forming a textured surface\
+    \ ideal for constructing architectural elements like walls or floors."
+  extension: .png
+  mimeType: image/png
+size: 303
+storageId: d64492e4-e41f-484c-a3d9-f74411f380ba
+worldId: '@shared:m'

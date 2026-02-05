@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819859
+  date: 2026-01-31T00:37:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:37:39.892+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_exposed_copper_chain.png
+path: textures/blocks/waxed_exposed_copper_chain.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating texture pattern for waxed and exposed\
+    \ copper chain, featuring a warm, reddish-brown metallic hue with alternating\
+    \ lighter, reflective areas and darker, recessed sections suggesting individual\
+    \ links."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Exposed Copper Chain block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 885
+storageId: fe2afadb-d3d9-4c3a-8433-ecf3aac6f286
+worldId: '@shared:m'

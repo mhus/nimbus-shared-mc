@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762031
+  date: 2026-01-30T08:33:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:51.843+00:00
+createdBy: editor
+enabled: true
+name: acacia_bark_top.png
+path: textures/block/schematic/acacia_bark_top.png
+publicData:
+  category: textures
+  description: "A textured, blurry image in shades of brown and tan depicts the top\
+    \ surface of acacia bark, featuring subtle vertical striations suggesting a wood\
+    \ grain pattern."
+  extension: .png
+  mimeType: image/png
+size: 338
+storageId: dbe02a55-dc3b-4802-b614-715b47566bfb
+worldId: '@shared:m'

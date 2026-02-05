@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.168+00:00
+createdBy: editor
+enabled: true
+name: black_terracotta.png
+path: textures/block/schematic/black_terracotta.png
+publicData:
+  category: textures
+  description: "This dark, blurry image presents a mottled brown and nearly black\
+    \ texture, hinting at a rough, earthy surface, likely serving as a game asset\
+    \ for black terracotta building material or decorative blocks."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: a112bb6a-66ac-4419-9c05-9f6a5c44fd24
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.478+00:00
+createdBy: editor
+enabled: true
+name: purpur_pillar.png
+path: textures/block/schematic/purpur_pillar.png
+publicData:
+  category: textures
+  description: "This game asset presents a muted rosy-brown purpur pillar texture,\
+    \ featuring subtle vertical and horizontal lines that create a segmented, block-like\
+    \ architectural detail."
+  extension: .png
+  mimeType: image/png
+size: 277
+storageId: 8419693a-4015-41ff-b832-f6ca9d38a11a
+worldId: '@shared:m'

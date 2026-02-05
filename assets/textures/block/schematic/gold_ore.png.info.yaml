@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.603+00:00
+createdBy: editor
+enabled: true
+name: gold_ore.png
+path: textures/block/schematic/gold_ore.png
+publicData:
+  category: textures
+  description: "A pixelated icon depicts several bright golden-yellow nuggets embedded\
+    \ within a textured, brownish-grey rock, representing a valuable gold ore resource."
+  extension: .png
+  mimeType: image/png
+size: 345
+storageId: 20606003-e5c5-4a29-9d31-a4825f98214c
+worldId: '@shared:m'

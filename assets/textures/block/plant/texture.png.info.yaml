@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769030489
+  date: 2026-01-21T21:21:29.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-21T21:21:29.092+00:00
+createdBy: editor
+enabled: true
+name: texture.png
+path: textures/block/plant/texture.png
+publicData:
+  category: textures
+  description: "This asset depicts a cluster of vibrant yellow, cup-shaped flowers\
+    \ with slender green stems and lobed leaves, resembling buttercups, intended for\
+    \ use as a decorative environmental plant in a game."
+  extension: .png
+  mimeType: image/png
+size: 271199
+storageId: 74d898f3-295d-4d24-bb80-6a3101024738
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817119
+  date: 2026-01-30T23:51:59.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:51:59.940+00:00
+createdBy: AI-Generator
+enabled: true
+name: rose_bush.png
+path: textures/blocks/rose_bush.png
+publicData:
+  author: DALL-E
+  description: "This extremely pixelated and blurry game asset displays a repeating\
+    \ pattern of reddish-pink squares alternating with dark green squares, abstractly\
+    \ representing a rose bush or floral texture designed for a low-resolution game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Rose Bush block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 927
+storageId: 576b64ea-0611-471d-98f2-0a15f212981e
+worldId: '@shared:m'

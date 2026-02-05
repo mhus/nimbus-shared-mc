@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029266
+  date: 2026-01-21T21:01:06.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:01:06.675+00:00
+createdBy: editor
+enabled: true
+name: brown_mushroom.png
+path: textures/block/plant/brown_mushroom.png
+publicData:
+  category: textures
+  color: "#4f3833"
+  description: "The image shows a low-resolution, pixelated depiction of a brown mushroom\
+    \ with a tan stem against a black background. The mushroom cap appears partially\
+    \ cut off by a red border."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 285
+storageId: 80902e85-1e27-420e-91c0-109446e135a8
+worldId: '@shared:m'

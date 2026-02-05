@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816404
+  date: 2026-01-30T23:40:04.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:40:04.249+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_candle_cake.png
+path: textures/blocks/red_candle_cake.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating pattern of bright red, subtly shaded\
+    \ rectangular segments separated by thin, horizontal light beige lines, suggesting\
+    \ a UI element or a tileable texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Candle Cake block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 657
+storageId: 83c225d8-7cbc-4aa0-8f52-2a6113c70298
+worldId: '@shared:m'

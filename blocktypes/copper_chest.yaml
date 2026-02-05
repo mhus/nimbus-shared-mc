@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821380
+  date: 2026-01-31T01:03:00.000+00:00
+_schema: 1.0.0
+blockId: copper_chest
+createdAt: 2026-01-31T01:03:00.693+00:00
+enabled: true
+publicData:
+  _id: copper_chest
+  description: Minecraft Copper Chest
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/copper_chest.png
+            transparent: false
+  title: Copper Chest
+  type: UTILITY
+updatedAt: 2026-01-31T01:03:00.693+00:00
+worldId: '@shared:m'

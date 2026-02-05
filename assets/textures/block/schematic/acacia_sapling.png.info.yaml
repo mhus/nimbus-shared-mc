@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.101+00:00
+createdBy: editor
+enabled: true
+name: acacia_sapling.png
+path: textures/block/schematic/acacia_sapling.png
+publicData:
+  category: textures
+  description: "This pixel art image displays a small acacia sapling with a light\
+    \ brown trunk and branches, topped with clusters of olive green leaves, set against\
+    \ a dark green background."
+  extension: .png
+  mimeType: image/png
+size: 292
+storageId: d00b1cf9-d886-49c0-b147-b3ac6b690e6b
+worldId: '@shared:m'

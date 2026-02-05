@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.606+00:00
+createdBy: editor
+enabled: true
+name: wither_rose.png
+path: textures/block/schematic/wither_rose.png
+publicData:
+  category: textures
+  description: "This small, blurry pixel art sprite depicts a dark, humanoid figure\
+    \ with a brownish head and an olive-green body featuring bright green highlights,\
+    \ likely representing a character or mob within a game."
+  extension: .png
+  mimeType: image/png
+size: 182
+storageId: 3a5172d0-0e6e-43bf-bd40-95d79e746875
+worldId: '@shared:m'

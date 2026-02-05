@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.901+00:00
+createdBy: editor
+enabled: true
+name: cocoa_stage2.png
+path: textures/block/schematic/cocoa_stage2.png
+publicData:
+  category: textures
+  description: "This pixelated game asset features a reddish-brown cocoa pod or bean,\
+    \ showing a circular top view with a dark center and a ribbed rectangular side\
+    \ view, indicating the second stage of a cocoa-related item."
+  extension: .png
+  mimeType: image/png
+size: 280
+storageId: c5055c53-97f2-428c-a38a-343831595c6f
+worldId: '@shared:m'

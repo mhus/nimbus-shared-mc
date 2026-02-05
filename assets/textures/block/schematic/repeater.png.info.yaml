@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.864+00:00
+createdBy: editor
+enabled: true
+name: repeater.png
+path: textures/block/schematic/repeater.png
+publicData:
+  category: textures
+  description: "A pixelated icon features a dark red vertical bar centrally placed\
+    \ within a lighter brown rectangular frame, likely representing a repeater component\
+    \ in a crafting or circuit-building game."
+  extension: .png
+  mimeType: image/png
+size: 279
+storageId: de1bd04a-f279-4a20-9fe7-f07195fbd986
+worldId: '@shared:m'

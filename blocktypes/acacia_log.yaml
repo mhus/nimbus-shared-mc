@@ -1,0 +1,48 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821267
+  date: 2026-01-31T01:01:07.000+00:00
+_schema: 1.0.0
+blockId: acacia_log
+createdAt: 2026-01-31T01:01:07.715+00:00
+enabled: true
+publicData:
+  _id: acacia_log
+  description: Minecraft Acacia Log
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/acacia_log.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/acacia_log.png
+            transparent: false
+          "3":
+            backFaceCulling: true
+            path: mc:textures/block/tree/acacia_log.png
+            transparent: false
+          "4":
+            backFaceCulling: true
+            path: mc:textures/block/tree/acacia_log.png
+            transparent: false
+          "5":
+            backFaceCulling: true
+            path: mc:textures/block/tree/acacia_log.png
+            transparent: false
+          "6":
+            backFaceCulling: true
+            path: mc:textures/block/tree/acacia_log.png
+            transparent: false
+  title: Acacia Log
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:01:07.716+00:00
+worldId: '@shared:m'

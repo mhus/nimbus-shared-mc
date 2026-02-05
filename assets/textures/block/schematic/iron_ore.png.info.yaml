@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.251+00:00
+createdBy: editor
+enabled: true
+name: iron_ore.png
+path: textures/block/schematic/iron_ore.png
+publicData:
+  category: textures
+  description: "A small, pixelated, reddish-brown chunk of iron ore features bright,\
+    \ almost glowing highlights, set against a darker, textured background, indicating\
+    \ a valuable raw material."
+  extension: .png
+  mimeType: image/png
+size: 339
+storageId: f51a73a1-79f4-44d4-aae7-7fb573c09371
+worldId: '@shared:m'

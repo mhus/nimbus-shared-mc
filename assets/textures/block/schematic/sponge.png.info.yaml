@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.372+00:00
+createdBy: editor
+enabled: true
+name: sponge.png
+path: textures/block/schematic/sponge.png
+publicData:
+  category: textures
+  description: "This asset depicts a blurry, yellowish-brown texture with darker,\
+    \ reddish-brown, irregular recessed shapes, creating a porous and spongy appearance\
+    \ suitable for a game element like a sponge, porous block, or a soft, absorbent\
+    \ surface."
+  extension: .png
+  mimeType: image/png
+size: 255
+storageId: f24555d3-f393-4e42-8dc2-94a26f561296
+worldId: '@shared:m'

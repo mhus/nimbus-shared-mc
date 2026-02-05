@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.513+00:00
+createdBy: editor
+enabled: true
+name: quartz_block_bottom.png
+path: textures/block/schematic/quartz_block_bottom.png
+publicData:
+  category: textures
+  description: "This small, pixelated texture depicts the bottom face of a quartz\
+    \ block, featuring a light beige-brown color with subtle greyish shading and a\
+    \ rough, somewhat crystalline or stony appearance, intended for use in voxel-based\
+    \ game environments."
+  extension: .png
+  mimeType: image/png
+size: 293
+storageId: 1a6e413c-7a28-45b9-ba11-ffc3f26aff51
+worldId: '@shared:m'

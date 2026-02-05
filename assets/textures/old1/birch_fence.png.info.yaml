@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802813
+  date: 2026-01-30T19:53:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:33.547+00:00
+createdBy: editor
+enabled: true
+name: birch_fence.png
+path: textures/old1/birch_fence.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset depicts a birch fence texture, featuring\
+    \ pale gray vertical planks with subtle hints of green, likely representing moss\
+    \ or foliage."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Birch Fence texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 875
+storageId: 328da252-2225-4e1e-98e6-cf4f47495a71
+worldId: '@shared:m'

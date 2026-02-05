@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820690
+  date: 2026-01-31T00:51:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:51:30.125+00:00
+createdBy: AI-Generator
+enabled: true
+name: white_candle.png
+path: textures/blocks/white_candle.png
+publicData:
+  author: DALL-E
+  description: "This heavily blurred, predominantly white and light beige image represents\
+    \ a simple white candle, likely a cylindrical prop intended for illumination or\
+    \ decoration within a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a White Candle block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 647
+storageId: b3aa87ff-d8ee-4cd5-9cd5-23226e635270
+worldId: '@shared:m'

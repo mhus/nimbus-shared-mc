@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821773
+  date: 2026-01-31T01:09:33.000+00:00
+_schema: 1.0.0
+blockId: suspicious_sand
+createdAt: 2026-01-31T01:09:33.008+00:00
+enabled: true
+publicData:
+  _id: suspicious_sand
+  description: Minecraft Suspicious Sand
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:mc:textures/block/suspicious_sand.png
+            transparent: false
+  title: Suspicious Sand
+  type: GROUND
+updatedAt: 2026-01-31T01:09:33.008+00:00
+worldId: '@shared:m'

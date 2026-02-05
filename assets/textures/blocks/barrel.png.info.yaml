@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805137
+  date: 2026-01-30T20:32:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:32:17.428+00:00
+createdBy: AI-Generator
+enabled: true
+name: barrel.png
+path: textures/blocks/barrel.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry and pixelated game asset, identified as a barrel,\
+    \ features prominent vertical dark grey-blue stripes alternating with reddish-orange\
+    \ bands, creating a highly abstract representation of a wooden container."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Barrel block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 939
+storageId: f49d03f4-6e39-47f1-b18b-212f32f1d58f
+worldId: '@shared:m'

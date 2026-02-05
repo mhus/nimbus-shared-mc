@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.553+00:00
+createdBy: editor
+enabled: true
+name: dirt3.png
+path: textures/block/schematic/dirt3.png
+publicData:
+  category: textures
+  description: "This asset displays a seamless, repeating pattern of reddish-brown\
+    \ and dark brown, blurred, rounded shapes resembling clumpy dirt or a rough earthen\
+    \ texture, suitable for ground or wall surfaces in a game."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 966cf24e-b422-4794-8835-293d1eb20fdf
+worldId: '@shared:m'

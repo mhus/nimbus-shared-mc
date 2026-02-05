@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804909
+  date: 2026-01-30T20:28:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:28:29.783+00:00
+createdBy: AI-Generator
+enabled: true
+name: bamboo_mosaic_slab.png
+path: textures/blocks/bamboo_mosaic_slab.png
+publicData:
+  author: DALL-E
+  description: "This light brown, rectangular game asset displays a subtle, repeating\
+    \ grid-like pattern, suggesting a crafted bamboo mosaic slab used for building\
+    \ or decoration."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bamboo Mosaic Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 850
+storageId: b1172f10-4787-49c6-99fd-840ce2c77503
+worldId: '@shared:m'

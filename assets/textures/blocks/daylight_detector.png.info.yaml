@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809684
+  date: 2026-01-30T21:48:04.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:48:04.015+00:00
+createdBy: AI-Generator
+enabled: true
+name: daylight_detector.png
+path: textures/blocks/daylight_detector.png
+publicData:
+  author: DALL-E
+  description: "This pixelated golden-brown block features a grid pattern with a prominent\
+    \ circular arrangement of smaller squares in its center, representing a daylight\
+    \ detector."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Daylight Detector block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 714
+storageId: 44648de7-3afa-4f64-a67a-e279d0b53948
+worldId: '@shared:m'

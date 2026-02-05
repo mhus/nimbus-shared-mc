@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.177+00:00
+createdBy: editor
+enabled: true
+name: brown_stained_glass_pane_top.png
+path: textures/block/schematic/brown_stained_glass_pane_top.png
+publicData:
+  category: textures
+  description: "An extremely dark, almost black rectangular asset with a subtle vertical\
+    \ grey gradient, intended to represent the top portion of a brown stained glass\
+    \ pane in a game."
+  extension: .png
+  mimeType: image/png
+size: 206
+storageId: 680208fd-bec6-410d-8034-8d943d04a60a
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810794
+  date: 2026-01-30T22:06:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:06:34.368+00:00
+createdBy: AI-Generator
+enabled: true
+name: dropper.png
+path: textures/blocks/dropper.png
+publicData:
+  author: DALL-E
+  description: "This blurry asset displays horizontal bands of green, cyan, teal,\
+    \ and purple, overlaid with a subtle grid pattern, likely serving as a color selection\
+    \ tool or gradient display within a game's user interface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dropper block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 967
+storageId: 184e62a8-b7a9-4464-83d6-b48cb50005ba
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804583
+  date: 2026-01-30T20:23:03.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T20:23:03.926+00:00
+createdBy: AI-Generator
+enabled: true
+name: ancient_debris.png
+path: textures/blocks/ancient_debris.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset features a rugged, blocky texture in shades\
+    \ of deep orange and brown, interspersed with bright, glowing white specks, representing\
+    \ a valuable, ancient ore or material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Ancient Debris block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 1007
+storageId: b7271d9e-8a75-493a-85d6-051c2a9d294c
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.115+00:00
+createdBy: editor
+enabled: true
+name: acacia_trapdoor.png
+path: textures/block/schematic/acacia_trapdoor.png
+publicData:
+  category: textures
+  description: "This pixelated, square, reddish-brown asset depicts an acacia trapdoor\
+    \ with visible diagonal plank textures and a darker border."
+  extension: .png
+  mimeType: image/png
+size: 270
+storageId: 037c3fa9-3df3-4e88-bcf2-9097e664ebea
+worldId: '@shared:m'

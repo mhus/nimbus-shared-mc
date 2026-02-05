@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821494
+  date: 2026-01-31T01:04:54.000+00:00
+_schema: 1.0.0
+blockId: horn_coral_block
+createdAt: 2026-01-31T01:04:54.258+00:00
+enabled: true
+publicData:
+  _id: horn_coral_block
+  description: Minecraft Horn Coral Block
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/horn_coral_block.png
+            transparent: false
+  title: Horn Coral Block
+  type: DECORATION
+updatedAt: 2026-01-31T01:04:54.258+00:00
+worldId: '@shared:m'

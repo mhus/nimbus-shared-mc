@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821714
+  date: 2026-01-31T01:08:34.000+00:00
+_schema: 1.0.0
+blockId: resin_clump
+createdAt: 2026-01-31T01:08:34.857+00:00
+enabled: true
+publicData:
+  _id: resin_clump
+  description: Minecraft Resin Clump
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/resin_clump.png
+            transparent: false
+  title: Resin Clump
+  type: GROUND
+updatedAt: 2026-01-31T01:08:34.857+00:00
+worldId: '@shared:m'

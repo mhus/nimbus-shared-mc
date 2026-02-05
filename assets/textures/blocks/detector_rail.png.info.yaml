@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810476
+  date: 2026-01-30T22:01:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:01:16.961+00:00
+createdBy: AI-Generator
+enabled: true
+name: detector_rail.png
+path: textures/blocks/detector_rail.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset displays a repeating grid pattern\
+    \ of light green squares interspersed with darker gray-green elements, likely\
+    \ serving as a texture for a detector rail."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Detector Rail block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 832
+storageId: fec1d8cd-bfdb-4316-852d-5d72c76c8553
+worldId: '@shared:m'

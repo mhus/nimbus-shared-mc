@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.507+00:00
+createdBy: editor
+enabled: true
+name: white_concrete_powder.png
+path: textures/block/schematic/white_concrete_powder.png
+publicData:
+  category: textures
+  description: "This asset features a pale, off-white texture with subtle, blurred\
+    \ variations, representing a block of white concrete powder with a slightly granular\
+    \ appearance, suitable for construction or crafting in a game."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: a1535b24-f9d6-4ab1-b731-0232e7fd2192
+worldId: '@shared:m'

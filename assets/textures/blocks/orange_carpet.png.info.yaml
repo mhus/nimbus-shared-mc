@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813664
+  date: 2026-01-30T22:54:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:54:24.323+00:00
+createdBy: AI-Generator
+enabled: true
+name: orange_carpet.png
+path: textures/blocks/orange_carpet.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating, tileable pattern of blurred orange\
+    \ and yellow squares, creating a soft, textured appearance suitable for a carpet\
+    \ or floor covering in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Orange Carpet block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 886
+storageId: a536b01a-b686-4315-bdac-459d5f810958
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814731
+  date: 2026-01-30T23:12:11.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:12:11.877+00:00
+createdBy: AI-Generator
+enabled: true
+name: pink_carpet.png
+path: textures/blocks/pink_carpet.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a soft, blurry light pink carpet with subtle darker\
+    \ pink woven patterns, suitable for decorating game environments."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pink Carpet block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 753
+storageId: 5132aee2-a4a6-4f39-9b02-608cdee60dd2
+worldId: '@shared:m'

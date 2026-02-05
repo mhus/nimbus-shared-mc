@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.926+00:00
+createdBy: editor
+enabled: true
+name: structure_block_corner.png
+path: textures/block/schematic/structure_block_corner.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a dark square block with a glowing\
+    \ purple outline of a larger square and a smaller, solid inner square, likely\
+    \ representing a corner marker for a structure or boundary."
+  extension: .png
+  mimeType: image/png
+size: 233
+storageId: ee21f3dc-2d14-43c9-8abb-a83124792375
+worldId: '@shared:m'

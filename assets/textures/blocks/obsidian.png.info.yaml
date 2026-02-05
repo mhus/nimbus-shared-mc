@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813528
+  date: 2026-01-30T22:52:08.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:52:08.156+00:00
+createdBy: AI-Generator
+enabled: true
+name: obsidian.png
+path: textures/blocks/obsidian.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating checkered pattern of dark charcoal\
+    \ gray and glowing reddish-orange squares, forming a textured block or material\
+    \ tile suitable for representing obsidian, volcanic rock, or a heated surface\
+    \ in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Obsidian block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 828
+storageId: 63ee5cd0-999e-427e-8e54-9e923d703b17
+worldId: '@shared:m'

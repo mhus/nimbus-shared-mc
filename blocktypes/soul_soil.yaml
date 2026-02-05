@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821740
+  date: 2026-01-31T01:09:00.000+00:00
+_schema: 1.0.0
+blockId: soul_soil
+createdAt: 2026-01-31T01:09:00.013+00:00
+enabled: true
+publicData:
+  _id: soul_soil
+  description: Minecraft Soul Soil
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/soul_soil.png
+            transparent: false
+  title: Soul Soil
+  type: GROUND
+updatedAt: 2026-01-31T01:09:00.013+00:00
+worldId: '@shared:m'

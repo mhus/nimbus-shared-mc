@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802820
+  date: 2026-01-30T19:53:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:40.892+00:00
+createdBy: editor
+enabled: true
+name: birch_shelf-2.png
+path: textures/old1/birch_shelf-2.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a blurry, rectangular birch shelf unit, featuring\
+    \ light brown planks with darker accents, framed by subtle orange-gold highlights\
+    \ along its edges."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Birch Shelf texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 976
+storageId: 3ff2953c-463e-4258-a45a-485bb5c3c07e
+worldId: '@shared:m'

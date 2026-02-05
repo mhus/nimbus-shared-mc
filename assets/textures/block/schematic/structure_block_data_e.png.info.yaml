@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.945+00:00
+createdBy: editor
+enabled: true
+name: structure_block_data_e.png
+path: textures/block/schematic/structure_block_data_e.png
+publicData:
+  category: textures
+  description: "The asset features two glowing white-on-black pixel art icons, the\
+    \ top depicting a simple bulleted list within a rectangle, and the bottom showing\
+    \ a more complex data list with three central lines and four stacked bullet points\
+    \ on either side, likely indicating options for structure block data."
+  extension: .png
+  mimeType: image/png
+size: 196
+storageId: 2a22742a-667c-43a8-a14a-35369ba22ff1
+worldId: '@shared:m'

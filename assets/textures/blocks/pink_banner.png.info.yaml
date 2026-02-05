@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814652
+  date: 2026-01-30T23:10:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:10:52.301+00:00
+createdBy: AI-Generator
+enabled: true
+name: pink_banner.png
+path: textures/blocks/pink_banner.png
+publicData:
+  author: DALL-E
+  description: "This asset is a heavily blurred, predominantly pink image with lighter\
+    \ white accents, which, based on its filename, represents a soft pink banner likely\
+    \ intended for a game's user interface or decorative element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pink Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 714
+storageId: 2db63d18-6327-4c55-ae8b-dde5d7a6d0db
+worldId: '@shared:m'

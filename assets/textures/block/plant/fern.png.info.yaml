@@ -1,0 +1,23 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1768930278
+  date: 2026-01-20T17:31:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-20T17:31:18.407+00:00
+createdBy: editor
+enabled: true
+name: fern.png
+path: textures/block/plant/fern.png
+publicData:
+  category: textures
+  color: "#989285"
+  description: "The image shows a pixelated, somewhat blurry fern texture. The fern\
+    \ appears to be light brown with some green peeking through."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 323
+storageId: c505124b-8c54-4f85-950b-91d9ed1c955d
+worldId: '@shared:m'

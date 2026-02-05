@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.570+00:00
+createdBy: editor
+enabled: true
+name: light_blue_stained_glass.png
+path: textures/block/schematic/light_blue_stained_glass.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a light blue, slightly glowing,\
+    \ irregularly shaped central pane resembling stained glass or a magical portal,\
+    \ framed by a dark gray border with four small, bright blue corner accents."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: 2312d18e-e75e-43ad-bff5-79a465062ab5
+worldId: '@shared:m'

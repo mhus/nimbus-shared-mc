@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820070
+  date: 2026-01-31T00:41:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:41:10.886+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_weathered_copper_chain.png
+path: textures/blocks/waxed_weathered_copper_chain.png
+publicData:
+  author: DALL-E
+  description: "A blurred, tileable texture displays a repeating pattern of warm golden-orange\
+    \ and russet-brown tones, characteristic of waxed and weathered copper, likely\
+    \ intended for a chain or similar aged metallic game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Weathered Copper Chain block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 975
+storageId: 56c40b2e-7903-4e60-bbf7-f072c6c9dc23
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802729
+  date: 2026-01-30T19:52:09.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:09.983+00:00
+createdBy: editor
+enabled: true
+name: acacia_fence_gate.png
+path: textures/old1/acacia_fence_gate.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts an acacia fence gate, featuring\
+    \ reddish-brown and tan wooden planks arranged to form a functional barrier for\
+    \ controlled passage within a game world."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Acacia Fence Gate texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 912
+storageId: c941d346-31b7-4304-ad2b-222b0bcdad88
+worldId: '@shared:m'

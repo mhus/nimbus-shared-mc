@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813204
+  date: 2026-01-30T22:46:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:46:44.156+00:00
+createdBy: AI-Generator
+enabled: true
+name: mangrove_trapdoor.png
+path: textures/blocks/mangrove_trapdoor.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset features a grid-like pattern of muted reddish-orange\
+    \ and desaturated greenish-brown tones, likely representing a textured surface\
+    \ for a mangrove trapdoor."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Mangrove Trapdoor block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 861
+storageId: a3f4340d-2223-4e67-b68f-7f6136b65b59
+worldId: '@shared:m'

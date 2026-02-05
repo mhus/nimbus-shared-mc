@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811416
+  date: 2026-01-30T22:16:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:16:56.527+00:00
+createdBy: AI-Generator
+enabled: true
+name: granite.png
+path: textures/blocks/granite.png
+publicData:
+  author: DALL-E
+  description: "This image displays a repeating pattern of soft, blurry squares, transitioning\
+    \ from light gray and white centers to reddish-brown and dark gray edges, creating\
+    \ an abstract tiled texture suitable for a stylized stone or floor surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Granite block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 849
+storageId: d06b1822-2cd4-43b0-8c4b-1a7c87db1752
+worldId: '@shared:m'

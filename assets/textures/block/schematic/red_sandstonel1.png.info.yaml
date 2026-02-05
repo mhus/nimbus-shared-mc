@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.195+00:00
+createdBy: editor
+enabled: true
+name: red_sandstonel1.png
+path: textures/block/schematic/red_sandstonel1.png
+publicData:
+  category: textures
+  description: "This game asset presents a reddish-brown, subtly textured pattern\
+    \ of stacked rectangular blocks, strongly resembling a red sandstone wall or building\
+    \ material for environmental use."
+  extension: .png
+  mimeType: image/png
+size: 343
+storageId: 862075c5-ef9c-4214-9ae8-792a91df569c
+worldId: '@shared:m'

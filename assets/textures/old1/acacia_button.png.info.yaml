@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802729
+  date: 2026-01-30T19:52:09.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:09.839+00:00
+createdBy: editor
+enabled: true
+name: acacia_button.png
+path: textures/old1/acacia_button.png
+publicData:
+  author: DALL-E
+  description: "This blurry, square button displays a mottled pattern of greens and\
+    \ reddish-browns, set against a solid blue background, likely serving as a user\
+    \ interface element for an acacia-related item or action."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Acacia Button texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 896
+storageId: e7dec43e-b041-44ed-bce9-1ef7bd8a6c9a
+worldId: '@shared:m'

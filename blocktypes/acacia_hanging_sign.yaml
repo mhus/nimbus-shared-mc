@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821266
+  date: 2026-01-31T01:01:06.000+00:00
+_schema: 1.0.0
+blockId: acacia_hanging_sign
+createdAt: 2026-01-31T01:01:06.670+00:00
+enabled: true
+publicData:
+  _id: acacia_hanging_sign
+  description: Minecraft Acacia Hanging Sign
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/acacia_hanging_sign.png
+            transparent: false
+  title: Acacia Hanging Sign
+  type: DECORATION
+updatedAt: 2026-01-31T01:01:06.670+00:00
+worldId: '@shared:m'

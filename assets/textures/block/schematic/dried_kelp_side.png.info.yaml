@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.672+00:00
+createdBy: editor
+enabled: true
+name: dried_kelp_side.png
+path: textures/block/schematic/dried_kelp_side.png
+publicData:
+  category: textures
+  description: "A pixelated, rectangular game asset features a horizontal beige-yellowish\
+    \ strip centered against a dark green, subtly textured background, representing\
+    \ the side of a dried kelp block."
+  extension: .png
+  mimeType: image/png
+size: 295
+storageId: 2db5ac12-8e21-45fe-84be-9814de6bb5fc
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802834
+  date: 2026-01-30T19:53:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:54.753+00:00
+createdBy: editor
+enabled: true
+name: blast_furnace.png
+path: textures/old1/blast_furnace.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated image depicts a large, dark industrial structure\
+    \ with glowing orange and yellow accents, representing a blast furnace used for\
+    \ smelting materials."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blast Furnace texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 867
+storageId: 62218bc3-5723-416d-b8f8-f673a5d7ec75
+worldId: '@shared:m'

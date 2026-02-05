@@ -1,0 +1,32 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821505
+  date: 2026-01-31T01:05:05.000+00:00
+_schema: 1.0.0
+blockId: jungle_door
+createdAt: 2026-01-31T01:05:05.736+00:00
+enabled: true
+publicData:
+  _id: jungle_door
+  description: Minecraft Jungle Door
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "1":
+            backFaceCulling: true
+            path: textures/block/door/jungle_door_top.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: textures/block/door/jungle_door_bottom.png
+            transparent: false
+  title: Jungle Door
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:05:05.736+00:00
+worldId: '@shared:m'

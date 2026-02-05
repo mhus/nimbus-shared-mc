@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802730
+  date: 2026-01-30T19:52:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:10.499+00:00
+createdBy: editor
+enabled: true
+name: acacia_stairs.png
+path: textures/old1/acacia_stairs.png
+publicData:
+  author: DALL-E
+  description: "A blurry, pixelated game icon depicts a light gray diagonal stair-like\
+    \ structure with subtle reddish-brown accents, set against a dark green background,\
+    \ representing acacia stairs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Acacia Stairs texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 941
+storageId: ad8981c0-d3df-40a7-a069-06d297f4819b
+worldId: '@shared:m'

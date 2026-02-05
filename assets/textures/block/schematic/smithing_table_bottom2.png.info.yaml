@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.340+00:00
+createdBy: editor
+enabled: true
+name: smithing_table_bottom2.png
+path: textures/block/schematic/smithing_table_bottom2.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a dark reddish-brown square with a subtle\
+    \ dark border, representing the plain bottom segment of a smithing table."
+  extension: .png
+  mimeType: image/png
+size: 256
+storageId: 4bc18c59-456b-41d5-b46c-8f571e2d15b5
+worldId: '@shared:m'

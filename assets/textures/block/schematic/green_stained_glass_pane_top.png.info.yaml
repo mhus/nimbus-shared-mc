@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.846+00:00
+createdBy: editor
+enabled: true
+name: green_stained_glass_pane_top.png
+path: textures/block/schematic/green_stained_glass_pane_top.png
+publicData:
+  category: textures
+  description: "This asset presents a very dark, almost black rectangular texture\
+    \ with a subtle vertical gradient, representing the top segment of a green stained\
+    \ glass pane."
+  extension: .png
+  mimeType: image/png
+size: 206
+storageId: 187ed7c9-6243-456d-b62e-1878d16deedf
+worldId: '@shared:m'

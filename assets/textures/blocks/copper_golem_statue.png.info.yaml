@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808380
+  date: 2026-01-30T21:26:20.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:26:20.969+00:00
+createdBy: AI-Generator
+enabled: true
+name: copper_golem_statue.png
+path: textures/blocks/copper_golem_statue.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a small, blocky copper golem statue,\
+    \ rendered in shades of orange and brown with bright white highlights suggesting\
+    \ a metallic shine."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Copper Golem Statue block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 793
+storageId: 82e90c7f-231a-46be-8c64-79ef8ccdd2c4
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.466+00:00
+createdBy: editor
+enabled: true
+name: carrots_stage0.png
+path: textures/block/schematic/carrots_stage0.png
+publicData:
+  category: textures
+  description: "A tiny, pixelated green sprout with irregular, blocky shapes represents\
+    \ the very first growth stage of a carrot plant."
+  extension: .png
+  mimeType: image/png
+size: 200
+storageId: 7078c0e5-d200-4aab-a57b-8d7eeb8cdebf
+worldId: '@shared:m'

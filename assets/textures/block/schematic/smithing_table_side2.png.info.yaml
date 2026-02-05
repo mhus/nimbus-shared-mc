@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.487+00:00
+createdBy: editor
+enabled: true
+name: smithing_table_side2.png
+path: textures/block/schematic/smithing_table_side2.png
+publicData:
+  category: textures
+  description: "This pixel art game asset depicts a dark grey hammer with a brown\
+    \ handle lying on a reddish-brown wooden surface, likely representing a detail\
+    \ or side view of a smithing table."
+  extension: .png
+  mimeType: image/png
+size: 320
+storageId: 23635c09-9f8f-4ae7-aefc-ed35235ae918
+worldId: '@shared:m'

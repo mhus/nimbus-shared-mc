@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029683
+  date: 2026-01-21T21:08:03.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:08:03.020+00:00
+createdBy: editor
+enabled: true
+name: dark_oak_log.png
+path: textures/block/tree/dark_oak_log.png
+publicData:
+  category: textures
+  color: "#4f443a"
+  description: "The image displays a blurry, abstract representation of dark oak wood,\
+    \ with vertical lines and variations in brown tones suggesting a log texture.\
+    \ The image is low-resolution and lacks fine details."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 272
+storageId: b317ff97-b9e1-4ed2-9107-315e18c05c5f
+worldId: '@shared:m'

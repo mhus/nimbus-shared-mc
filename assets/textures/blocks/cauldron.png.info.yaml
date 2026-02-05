@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807166
+  date: 2026-01-30T21:06:06.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:06:06.803+00:00
+createdBy: AI-Generator
+enabled: true
+name: cauldron.png
+path: textures/blocks/cauldron.png
+publicData:
+  author: DALL-E
+  description: "The image presents an extremely blurry and abstract pattern of warm\
+    \ orange and brown hues with scattered lighter, indistinct circular forms, making\
+    \ it impossible to visually discern the intended cauldron game asset from the\
+    \ filename"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cauldron block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 821
+storageId: 42e02ab5-bceb-4537-b653-b1149cc5ff33
+worldId: '@shared:m'

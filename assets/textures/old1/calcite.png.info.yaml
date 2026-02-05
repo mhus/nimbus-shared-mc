@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802887
+  date: 2026-01-30T19:54:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:47.385+00:00
+createdBy: editor
+enabled: true
+name: calcite.png
+path: textures/old1/calcite.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a pixelated cluster of blue and teal mineral\
+    \ crystals with hints of white and dark blue, likely representing a calcite resource\
+    \ node or decorative geological formation."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Calcite texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 953
+storageId: 98485d32-ff5b-4064-a558-0679e2dab3fd
+worldId: '@shared:m'

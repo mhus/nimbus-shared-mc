@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.969+00:00
+createdBy: editor
+enabled: true
+name: pink_stained_glass.png
+path: textures/block/schematic/pink_stained_glass.png
+publicData:
+  category: textures
+  description: "A pixelated, square game asset depicts a vibrant, glowing pink central\
+    \ shape with an irregular, wavy outline, suggestive of a decorative stained glass\
+    \ block set within a dark frame with faint pink corner accents."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: 279a229f-b918-4b08-b1d6-ac85c37b9ae6
+worldId: '@shared:m'

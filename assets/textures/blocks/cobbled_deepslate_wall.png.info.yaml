@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808080
+  date: 2026-01-30T21:21:20.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:21:20.315+00:00
+createdBy: AI-Generator
+enabled: true
+name: cobbled_deepslate_wall.png
+path: textures/blocks/cobbled_deepslate_wall.png
+publicData:
+  author: DALL-E
+  description: "This highly blurred, reddish-orange image displays a faint grid pattern\
+    \ with lighter highlights, serving as an indistinct placeholder for a cobbled\
+    \ deepslate wall."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cobbled Deepslate Wall block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 858
+storageId: 45810200-f63a-4e41-afd6-332081b95037
+worldId: '@shared:m'

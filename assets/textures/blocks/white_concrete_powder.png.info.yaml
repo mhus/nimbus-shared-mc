@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820767
+  date: 2026-01-31T00:52:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:52:47.337+00:00
+createdBy: AI-Generator
+enabled: true
+name: white_concrete_powder.png
+path: textures/blocks/white_concrete_powder.png
+publicData:
+  author: DALL-E
+  description: "A blurry, light grey and white textured image depicts a granular or\
+    \ powdery substance, representing white concrete powder, likely used as a building\
+    \ material or crafting component in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a White Concrete Powder block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 589
+storageId: 2a31e9e6-b70d-4544-91c7-5ed8f9656b71
+worldId: '@shared:m'

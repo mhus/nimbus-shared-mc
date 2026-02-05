@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808309
+  date: 2026-01-30T21:25:09.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:25:09.119+00:00
+createdBy: AI-Generator
+enabled: true
+name: copper_bulb.png
+path: textures/blocks/copper_bulb.png
+publicData:
+  author: DALL-E
+  description: "This pixel-art asset displays a repeating pattern of reddish-orange,\
+    \ subtly shaded squares, resembling a textured copper block, likely representing\
+    \ the unlit or inactive state of a \"copper bulb\" game element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Copper Bulb block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 993
+storageId: a52ce2d2-c057-46b3-90f2-95b9d9c2198f
+worldId: '@shared:m'

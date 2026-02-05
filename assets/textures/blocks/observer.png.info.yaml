@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813509
+  date: 2026-01-30T22:51:49.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:51:49.741+00:00
+createdBy: AI-Generator
+enabled: true
+name: observer.png
+path: textures/blocks/observer.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating, blurred pattern of warm-toned light\
+    \ sources and soft dark spots, featuring hues of peach, yellow, and muted reddish-brown,\
+    \ creating a glowing, textured background or visual effect possibly related to\
+    \ observation or scanning."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Observer block (FRONT side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 918
+storageId: c8f6bd70-e672-4eeb-8651-b12a2a3c25a6
+worldId: '@shared:m'

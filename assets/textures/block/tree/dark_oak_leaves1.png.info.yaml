@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029674
+  date: 2026-01-21T21:07:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:07:54.421+00:00
+createdBy: editor
+enabled: true
+name: dark_oak_leaves1.png
+path: textures/block/tree/dark_oak_leaves1.png
+publicData:
+  category: textures
+  color: "#506b54"
+  description: "The image shows a dark green texture of overlapping oak leaves against\
+    \ a light gray background. The leaves are small and pixelated, creating a dense\
+    \ foliage pattern."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 288
+storageId: cf7c9b23-e394-458a-ae53-ae122c551ff8
+worldId: '@shared:m'

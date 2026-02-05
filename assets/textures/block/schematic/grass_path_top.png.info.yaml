@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.574+00:00
+createdBy: editor
+enabled: true
+name: grass_path_top.png
+path: textures/block/schematic/grass_path_top.png
+publicData:
+  category: textures
+  description: "This asset presents a blurry, earthy brown and olive-toned top-down\
+    \ view of a path, featuring irregular lighter and darker patches that suggest\
+    \ worn dirt or sparse grass."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: 5a83753c-1d9c-4fda-aa60-e88b2b921e38
+worldId: '@shared:m'

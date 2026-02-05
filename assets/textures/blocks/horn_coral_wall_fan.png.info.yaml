@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812285
+  date: 2026-01-30T22:31:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:31:25.261+00:00
+createdBy: AI-Generator
+enabled: true
+name: horn_coral_wall_fan.png
+path: textures/blocks/horn_coral_wall_fan.png
+publicData:
+  author: DALL-E
+  description: "This asset features a seamless, repeating pattern of soft, rounded,\
+    \ square-like forms in shades of pink and light red, creating a textured surface\
+    \ that could represent a stylized horn or fan coral wall in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Horn Coral Wall Fan block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 918
+storageId: 422cd0e8-e484-4791-8eb6-8dca5e277234
+worldId: '@shared:m'

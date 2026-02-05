@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807658
+  date: 2026-01-30T21:14:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:14:18.813+00:00
+createdBy: AI-Generator
+enabled: true
+name: chiseled_bookshelf.png
+path: textures/blocks/chiseled_bookshelf.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated texture displays a repeating grid of light\
+    \ beige squares with subtle shading, creating a chiseled, raised appearance suitable\
+    \ for a chiseled bookshelf game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chiseled Bookshelf block (FRONT side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 800
+storageId: 13cde196-b4a2-4682-ac36-12e3aae7f736
+worldId: '@shared:m'

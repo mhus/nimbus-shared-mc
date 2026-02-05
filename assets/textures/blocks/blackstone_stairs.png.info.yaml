@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805978
+  date: 2026-01-30T20:46:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:46:18.781+00:00
+createdBy: AI-Generator
+enabled: true
+name: blackstone_stairs.png
+path: textures/blocks/blackstone_stairs.png
+publicData:
+  author: DALL-E
+  description: "This pixelated grayscale game asset depicts a stepped pattern of dark\
+    \ gray and white squares, representing a section of blackstone stairs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Blackstone Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 688
+storageId: f7c13239-d556-43ab-bc04-caef6f76396f
+worldId: '@shared:m'

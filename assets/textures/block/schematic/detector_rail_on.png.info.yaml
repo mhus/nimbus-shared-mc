@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.417+00:00
+createdBy: editor
+enabled: true
+name: detector_rail_on.png
+path: textures/block/schematic/detector_rail_on.png
+publicData:
+  category: textures
+  description: "This pixel-art top-down view depicts a detector rail segment with\
+    \ dark gray tracks on brown ties, featuring a light gray pressure plate sensor\
+    \ between the rails, and a prominent red indicator light on the right, signifying\
+    \ its active or 'on' state, all set against a dark green background."
+  extension: .png
+  mimeType: image/png
+size: 391
+storageId: 8bd7a8e9-fdda-42ec-8d65-fc56bec2e291
+worldId: '@shared:m'

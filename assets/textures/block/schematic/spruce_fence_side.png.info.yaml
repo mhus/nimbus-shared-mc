@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.535+00:00
+createdBy: editor
+enabled: true
+name: spruce_fence_side.png
+path: textures/block/schematic/spruce_fence_side.png
+publicData:
+  category: textures
+  description: "A pixelated brown spruce fence segment displays a central vertical\
+    \ post connected by two horizontal rails against a dark background, representing\
+    \ a side view of a wooden barrier."
+  extension: .png
+  mimeType: image/png
+size: 257
+storageId: a1aa1520-d51b-4125-a1f8-f529dbdcbe38
+worldId: '@shared:m'

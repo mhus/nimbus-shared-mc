@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.890+00:00
+createdBy: editor
+enabled: true
+name: cocoa_stage1.png
+path: textures/block/schematic/cocoa_stage1.png
+publicData:
+  category: textures
+  description: "This game asset depicts a stage-one cocoa pod, appearing as a vertically\
+    \ ribbed, brownish-orange rectangular fruit hanging from a dark stem, alongside\
+    \ a smaller, blurry brown square element likely representing an"
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: 091cb9e1-bcab-47c4-b765-7d69a884088a
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.200+00:00
+createdBy: editor
+enabled: true
+name: lime_terracotta.png
+path: textures/block/schematic/lime_terracotta.png
+publicData:
+  category: textures
+  description: "This game asset displays a soft, seamless texture in a muted olive-green\
+    \ or lime shade, with subtle tonal variations, designed as a tileable block surface\
+    \ for a game, likely representing lime-colored terracotta."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: 02d95fef-ebbb-42b5-b8ef-e564edc963f8
+worldId: '@shared:m'

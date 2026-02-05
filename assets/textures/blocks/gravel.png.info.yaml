@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811513
+  date: 2026-01-30T22:18:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:18:33.111+00:00
+createdBy: AI-Generator
+enabled: true
+name: gravel.png
+path: textures/blocks/gravel.png
+publicData:
+  author: DALL-E
+  description: "This blurry, reddish-brown repeating texture displays subtle lighter\
+    \ square patterns, ideal for a game asset representing gravel or a similar ground\
+    \ surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gravel block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 894
+storageId: 21ba8ac1-714b-4bba-adb9-62027be09884
+worldId: '@shared:m'

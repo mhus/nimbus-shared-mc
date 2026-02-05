@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808985
+  date: 2026-01-30T21:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:36:25.575+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_stairs.png
+path: textures/blocks/crimson_stairs.png
+publicData:
+  author: DALL-E
+  description: "The asset presents a repeating pattern of blurry, muted crimson-red\
+    \ squares, each with subtle shading that creates a pillowed or beveled appearance,\
+    \ forming a tileable texture likely intended for a stepped surface"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 715
+storageId: 8997e961-1cd8-4478-bb04-2514f33b3aa3
+worldId: '@shared:m'

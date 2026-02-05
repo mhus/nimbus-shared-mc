@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.206+00:00
+createdBy: editor
+enabled: true
+name: brown_terracotta.png
+path: textures/block/schematic/brown_terracotta.png
+publicData:
+  category: textures
+  description: "This asset displays a dark reddish-brown, subtly textured surface\
+    \ with faint, irregular lighter shapes, serving as a tileable material likely\
+    \ representing brown terracotta or packed earth within a game environment."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: 9f531bf5-e689-48a7-8be2-894494efa53b
+worldId: '@shared:m'

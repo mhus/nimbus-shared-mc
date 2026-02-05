@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.394+00:00
+createdBy: editor
+enabled: true
+name: bamboo_stage0.png
+path: textures/block/schematic/bamboo_stage0.png
+publicData:
+  category: textures
+  description: "This blurry game asset depicts a young bamboo shoot, characterized\
+    \ by its elongated, conical shape with a wider yellowish-brown base transitioning\
+    \ to a lighter green, pointed tip, set against a solid dark green background."
+  extension: .png
+  mimeType: image/png
+size: 229
+storageId: 181009c4-2484-4117-a2f3-8ea1ce0a9d89
+worldId: '@shared:m'

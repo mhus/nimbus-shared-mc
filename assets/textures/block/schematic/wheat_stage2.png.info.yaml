@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.368+00:00
+createdBy: editor
+enabled: true
+name: wheat_stage2.png
+path: textures/block/schematic/wheat_stage2.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a young wheat plant in its early\
+    \ growth stage, featuring light green stalks and small, clover-like leaves against\
+    \ a darker green background."
+  extension: .png
+  mimeType: image/png
+size: 313
+storageId: 6946b79a-7844-45e2-9d88-84639ddd5216
+worldId: '@shared:m'

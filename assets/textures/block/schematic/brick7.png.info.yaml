@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.966+00:00
+createdBy: editor
+enabled: true
+name: brick7.png
+path: textures/block/schematic/brick7.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a seamless, reddish-brown brick texture,\
+    \ featuring rectangular blocks with subtle shading and darker grout lines, commonly\
+    \ used as a wall or ground tile in retro-style games."
+  extension: .png
+  mimeType: image/png
+size: 303
+storageId: 80bf6a76-b725-4e95-bc73-3012b43946ad
+worldId: '@shared:m'

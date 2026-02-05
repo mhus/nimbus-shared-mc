@@ -1,0 +1,18 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.629+00:00
+createdBy: editor
+enabled: true
+name: yellow_concrete.png
+path: textures/block/schematic/yellow_concrete.png
+publicData:
+  category: textures
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 6712d9dd-1946-4557-b62a-d1e18c70549b
+worldId: '@shared:m'

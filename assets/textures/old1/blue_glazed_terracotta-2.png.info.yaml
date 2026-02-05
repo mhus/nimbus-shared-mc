@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802841
+  date: 2026-01-30T19:54:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:01.905+00:00
+createdBy: editor
+enabled: true
+name: blue_glazed_terracotta-2.png
+path: textures/old1/blue_glazed_terracotta-2.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset displays a symmetrical, abstract\
+    \ pattern in shades of blue, light blue, and muted pinkish-brown, representing\
+    \ a blue glazed terracotta block texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Glazed Terracotta texture for high\
+      \ quality game development, designed for an overhead view. The texture must\
+      \ be seamless and tileable, ensuring it can be used as a repeating background\
+      \ in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 889
+storageId: 1ed50266-8e50-4d17-9747-74a028bec417
+worldId: '@shared:m'

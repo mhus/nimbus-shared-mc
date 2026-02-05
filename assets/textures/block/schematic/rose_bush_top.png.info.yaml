@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762190
+  date: 2026-01-30T08:36:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:30.501+00:00
+createdBy: editor
+enabled: true
+name: rose_bush_top.png
+path: textures/block/schematic/rose_bush_top.png
+publicData:
+  category: textures
+  description: "This pixel art game asset depicts the top of a rose bush, featuring\
+    \ dark green foliage with several deep red roses blooming, designed as a decorative\
+    \ environmental element."
+  extension: .png
+  mimeType: image/png
+size: 295
+storageId: 8439a78d-5303-4fbd-a7b2-ef57d734ce52
+worldId: '@shared:m'

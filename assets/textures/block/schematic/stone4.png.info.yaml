@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.149+00:00
+createdBy: editor
+enabled: true
+name: stone4.png
+path: textures/block/schematic/stone4.png
+publicData:
+  category: textures
+  description: "This blurry, tileable texture features a repeating pattern of indistinct,\
+    \ rectangular shapes in varying shades of desaturated brown and grey, designed\
+    \ to represent a stone or brick surface."
+  extension: .png
+  mimeType: image/png
+size: 267
+storageId: 4a5853d7-bdbc-477c-9b74-d9f1f65d3a09
+worldId: '@shared:m'

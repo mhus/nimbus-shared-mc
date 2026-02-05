@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029843
+  date: 2026-01-21T21:10:43.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:10:43.074+00:00
+createdBy: editor
+enabled: true
+name: poppy.png
+path: textures/block/plant/poppy.png
+publicData:
+  category: textures
+  color: "#d0cbc5"
+  description: "The image shows a small, pixelated illustration of a red poppy flower\
+    \ with a green stem and leaves.  The style is reminiscent of 8-bit or retro game\
+    \ graphics due to the low resolution and blocky pixels."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 260
+storageId: 2c1bd976-246b-4acc-92a4-ecb78e762a17
+worldId: '@shared:m'

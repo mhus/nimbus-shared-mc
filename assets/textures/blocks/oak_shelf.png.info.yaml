@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813375
+  date: 2026-01-30T22:49:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:49:35.389+00:00
+createdBy: AI-Generator
+enabled: true
+name: oak_shelf.png
+path: textures/blocks/oak_shelf.png
+publicData:
+  author: DALL-E
+  description: "A blurred, repeating texture features horizontal bands of warm, light\
+    \ brown-orange, separated by thinner, bright white lines, likely representing\
+    \ a stylized oak wood grain or multiple shelf surfaces."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oak Shelf block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 854
+storageId: 85803e77-3031-41a6-a3a0-cc4ab0d65121
+worldId: '@shared:m'

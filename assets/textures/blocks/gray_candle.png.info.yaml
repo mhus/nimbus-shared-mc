@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811572
+  date: 2026-01-30T22:19:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:19:32.646+00:00
+createdBy: AI-Generator
+enabled: true
+name: gray_candle.png
+path: textures/blocks/gray_candle.png
+publicData:
+  author: DALL-E
+  description: "A small, vertically elongated grey sprite, likely representing a candle,\
+    \ features subtle vertical color variations from light to dark grey."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gray Candle block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 719
+storageId: 5f88a744-6eb2-4d5e-be42-4bf5bd6b6ebd
+worldId: '@shared:m'

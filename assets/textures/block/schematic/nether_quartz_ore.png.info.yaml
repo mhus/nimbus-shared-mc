@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.320+00:00
+createdBy: editor
+enabled: true
+name: nether_quartz_ore.png
+path: textures/block/schematic/nether_quartz_ore.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a dark red, brick-patterned block,\
+    \ likely netherrack, embedded with several irregular, bright white crystalline\
+    \ formations, representing Nether Quartz Ore."
+  extension: .png
+  mimeType: image/png
+size: 339
+storageId: 09e642d4-b7a0-4652-ab60-33eb8634cf5f
+worldId: '@shared:m'

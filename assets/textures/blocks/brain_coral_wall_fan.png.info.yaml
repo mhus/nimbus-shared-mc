@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806423
+  date: 2026-01-30T20:53:43.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:53:43.999+00:00
+createdBy: AI-Generator
+enabled: true
+name: brain_coral_wall_fan.png
+path: textures/blocks/brain_coral_wall_fan.png
+publicData:
+  author: DALL-E
+  description: "This highly blurred game asset, suggestive of a brain coral wall fan,\
+    \ displays indistinct patches of soft pink, orange, and gray arranged in a grid,\
+    \ hinting at a textured underwater environment piece."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brain Coral Wall Fan block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 762
+storageId: 492e765d-2db0-4e84-a94c-3720f3d68159
+worldId: '@shared:m'

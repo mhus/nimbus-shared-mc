@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821647
+  date: 2026-01-31T01:07:27.000+00:00
+_schema: 1.0.0
+blockId: polished_deepslate_wall
+createdAt: 2026-01-31T01:07:27.411+00:00
+enabled: true
+publicData:
+  _id: polished_deepslate_wall
+  description: Minecraft Polished Deepslate Wall
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/polished_deepslate_wall.png
+            transparent: false
+  title: Polished Deepslate Wall
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:07:27.411+00:00
+worldId: '@shared:m'

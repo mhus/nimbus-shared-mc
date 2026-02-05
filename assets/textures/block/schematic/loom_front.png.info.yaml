@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.410+00:00
+createdBy: editor
+enabled: true
+name: loom_front.png
+path: textures/block/schematic/loom_front.png
+publicData:
+  category: textures
+  description: "This low-resolution, blurry game asset depicts the front of a loom,\
+    \ featuring a warm brown wooden frame with several lighter vertical elements at\
+    \ the top, a horizontal bar in the middle, and a darker rectangular base below,\
+    \ suggesting a device for weaving."
+  extension: .png
+  mimeType: image/png
+size: 234
+storageId: a5cf6ead-c7c0-4d77-bc61-6a393108ec8f
+worldId: '@shared:m'

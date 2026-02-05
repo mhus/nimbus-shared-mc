@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802730
+  date: 2026-01-30T19:52:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:10.850+00:00
+createdBy: editor
+enabled: true
+name: ancient_debris.png
+path: textures/old1/ancient_debris.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a block with a rough, mottled texture, primarily\
+    \ dark brown and grey, accented by glowing orange and gold specks, representing\
+    \ the valuable Ancient Debris."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Ancient Debris texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 907
+storageId: f04cea95-49f9-45c0-a57b-b835f89393a9
+worldId: '@shared:m'

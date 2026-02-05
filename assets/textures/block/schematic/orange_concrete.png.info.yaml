@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.466+00:00
+createdBy: editor
+enabled: true
+name: orange_concrete.png
+path: textures/block/schematic/orange_concrete.png
+publicData:
+  category: textures
+  description: "This asset features a blurred, warm orange-brown surface with subtle,\
+    \ irregular darker patches, likely serving as a stylized concrete or textured\
+    \ ground tile for a game environment."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: c9a0fff3-3e88-477b-8203-a052f851374d
+worldId: '@shared:m'

@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769028884
+  date: 2026-01-21T20:54:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:54:44.512+00:00
+createdBy: editor
+enabled: true
+name: grass_plant_yellow.png
+path: textures/block/plant/grass_plant_yellow.png
+publicData:
+  category: textures
+  color: "#47431d"
+  description: "The image shows a small, pixelated clump of yellow grass or plant\
+    \ blades set against a black background. The texture has a simplistic, almost\
+    \ 8-bit style, suggesting it's meant for a retro game or low-resolution environment."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 6074
+storageId: 0854c017-4aba-467b-a80f-8e104be12651
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802731
+  date: 2026-01-30T19:52:11.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:11.158+00:00
+createdBy: editor
+enabled: true
+name: andesite_wall.png
+path: textures/old1/andesite_wall.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a dark, mottled texture in cool grays and\
+    \ muted blues, suggesting a rough, stony surface suitable for an andesite wall\
+    \ or rocky terrain."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Andesite Wall texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 936
+storageId: 75777423-5f73-4410-b7cd-b438d4eda8b7
+worldId: '@shared:m'

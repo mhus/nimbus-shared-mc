@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810940
+  date: 2026-01-30T22:09:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:09:00.174+00:00
+createdBy: AI-Generator
+enabled: true
+name: end_rod.png
+path: textures/blocks/end_rod.png
+publicData:
+  author: DALL-E
+  description: "The asset displays a blurry, pixelated grid pattern in shades of reddish-orange\
+    \ and peach, featuring lighter central points within darker borders, likely serving\
+    \ as an abstract texture or placeholder for an End Rod."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a End Rod block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 913
+storageId: 82853e81-bc57-4ef8-8688-472989152b15
+worldId: '@shared:m'

@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.280+00:00
+createdBy: editor
+enabled: true
+name: anvil_top.png
+path: textures/block/schematic/anvil_top.png
+publicData:
+  category: textures
+  description: "This asset depicts the dark, rectangular top surface of an anvil,\
+    \ featuring a rough, mottled texture in shades of charcoal gray and black with\
+    \ subtle lighter gray highlights, suggesting a heavy, worn metal or stone object\
+    \ for crafting in a game."
+  extension: .png
+  mimeType: image/png
+size: 282
+storageId: da68ee4c-4037-4046-adba-7927994e37ec
+worldId: '@shared:m'

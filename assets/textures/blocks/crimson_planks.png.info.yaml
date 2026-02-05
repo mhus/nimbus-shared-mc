@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808874
+  date: 2026-01-30T21:34:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:34:34.370+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_planks.png
+path: textures/blocks/crimson_planks.png
+publicData:
+  author: DALL-E
+  description: "This small, pixelated game asset displays a repeating pattern of horizontal\
+    \ crimson planks, featuring varying shades of red, from bright to dark, with subtle\
+    \ white highlights, suggesting a textured building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Planks block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 911
+storageId: 664de89e-344f-47e1-aa95-c271db4c7e60
+worldId: '@shared:m'

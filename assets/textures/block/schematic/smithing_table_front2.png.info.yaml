@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.413+00:00
+createdBy: editor
+enabled: true
+name: smithing_table_front2.png
+path: textures/block/schematic/smithing_table_front2.png
+publicData:
+  category: textures
+  description: "A blurry pixel art icon for a smithing table, featuring a dark reddish-brown\
+    \ surface with two vertical orange and blue shapes resembling ingots or tools\
+    \ on the left, and an abstract blue inverted Y-shape on the right, likely depicting\
+    \ tongs or a similar metalworking instrument."
+  extension: .png
+  mimeType: image/png
+size: 326
+storageId: a7491564-1d11-420f-bcbf-d678be429b64
+worldId: '@shared:m'

@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821343
+  date: 2026-01-31T01:02:23.000+00:00
+_schema: 1.0.0
+blockId: cactus
+createdAt: 2026-01-31T01:02:23.538+00:00
+enabled: true
+publicData:
+  _id: cactus
+  description: Minecraft Cactus
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: textures/block/plant/cactus_side.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: textures/block/plant/cactus_top.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/cactus.png
+            transparent: false
+  title: Cactus
+  type: PLANT
+updatedAt: 2026-01-31T01:02:23.538+00:00
+worldId: '@shared:m'

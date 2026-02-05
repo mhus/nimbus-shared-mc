@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818489
+  date: 2026-01-31T00:14:49.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:14:49.695+00:00
+createdBy: AI-Generator
+enabled: true
+name: stone_brick_wall.png
+path: textures/blocks/stone_brick_wall.png
+publicData:
+  author: DALL-E
+  description: "This tiled game asset features a repeating pattern of earthy reddish-brown\
+    \ rectangular stone bricks with dark, recessed mortar lines, designed to represent\
+    \ a textured wall."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stone Brick Wall block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 696
+storageId: cd0a4e22-16ac-4ccc-8ee9-d99a9ec979a7
+worldId: '@shared:m'

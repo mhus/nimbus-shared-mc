@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029073
+  date: 2026-01-21T20:57:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:57:53.323+00:00
+createdBy: editor
+enabled: true
+name: wheat_stage7-1.png
+path: textures/block/plant/wheat_stage7-1.png
+publicData:
+  category: textures
+  color: "#c5a990"
+  description: "The image shows a pixelated, yellowish-brown representation of wheat,\
+    \ likely in a later stage of development. It has a simple, stylized design suitable\
+    \ for use as a game asset or texture."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 307
+storageId: 1669e191-9daf-44b6-9fca-05eec206bac8
+worldId: '@shared:m'

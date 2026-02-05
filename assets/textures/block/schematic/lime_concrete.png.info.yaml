@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.075+00:00
+createdBy: editor
+enabled: true
+name: lime_concrete.png
+path: textures/block/schematic/lime_concrete.png
+publicData:
+  category: textures
+  description: "This asset displays a blurry, muted lime green block with subtle variations\
+    \ in shade, suggesting a textured surface suitable for a game's lime concrete\
+    \ building material."
+  extension: .png
+  mimeType: image/png
+size: 233
+storageId: cf30a747-b126-4b10-bff9-686bf068d017
+worldId: '@shared:m'

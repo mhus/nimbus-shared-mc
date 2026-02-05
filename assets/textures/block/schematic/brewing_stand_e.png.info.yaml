@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.871+00:00
+createdBy: editor
+enabled: true
+name: brewing_stand_e.png
+path: textures/block/schematic/brewing_stand_e.png
+publicData:
+  category: textures
+  description: "A small, blurry, vertical stack of orange and red glowing pixels suggests\
+    \ an energy effect or indicator, likely for a brewing stand."
+  extension: .png
+  mimeType: image/png
+size: 180
+storageId: a614ca3a-8233-407a-97bc-297630203b89
+worldId: '@shared:m'

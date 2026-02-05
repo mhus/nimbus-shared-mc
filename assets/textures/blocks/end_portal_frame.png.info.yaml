@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810919
+  date: 2026-01-30T22:08:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:08:39.179+00:00
+createdBy: AI-Generator
+enabled: true
+name: end_portal_frame.png
+path: textures/blocks/end_portal_frame.png
+publicData:
+  author: DALL-E
+  description: "This blurry, reddish-orange tiled texture features a repeating pattern\
+    \ of soft, rounded squares or diamonds, with lighter highlights and darker shadows\
+    \ suggesting a raised, embossed surface, likely intended for a game's end portal\
+    \ frame."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a End Portal Frame block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 829
+storageId: 33eea163-af8f-4621-ab58-38cd71b82380
+worldId: '@shared:m'

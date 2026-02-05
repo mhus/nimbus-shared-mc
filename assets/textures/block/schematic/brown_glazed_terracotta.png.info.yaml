@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.141+00:00
+createdBy: editor
+enabled: true
+name: brown_glazed_terracotta.png
+path: textures/block/schematic/brown_glazed_terracotta.png
+publicData:
+  category: textures
+  description: "This pixel art block features a central brown octagonal design with\
+    \ a light grey center, accented by blue geometric patterns on a brown and beige\
+    \ background, representing a decorative glazed terracotta tile."
+  extension: .png
+  mimeType: image/png
+size: 256
+storageId: 3908cc12-1fc9-4e82-9ae2-66fa7f40fcb6
+worldId: '@shared:m'

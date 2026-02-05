@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:35:34.605+00:00
+createdBy: editor
+enabled: true
+name: dark_prismarine2.png
+path: textures/block/schematic/dark_prismarine2.png
+publicData:
+  category: textures
+  description: "This blurry, dark teal and greenish-blue pixelated texture features\
+    \ a subtle grid pattern of slightly raised or indented squares, suggesting a dark,\
+    \ possibly aquatic-themed building block or surface material like dark prismarine."
+  extension: .png
+  mimeType: image/png
+size: 3378
+storageId: 713be63d-28c3-4c50-9555-b9c18af9438f
+worldId: '@shared:m'

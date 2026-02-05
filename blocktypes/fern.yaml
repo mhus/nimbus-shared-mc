@@ -1,0 +1,34 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1768930608
+  date: 2026-01-20T17:36:48.000+00:00
+_schema: 1.0.0
+blockId: fern
+createdAt: 2026-01-20T17:36:48.920+00:00
+enabled: true
+publicData:
+  _id: fern
+  description: Fern Cross Plant
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics: {}
+      visibility:
+        rotation:
+          x: 0.0
+          "y": 0.0
+        shape: 2
+        textures:
+          "0": ""
+          "3":
+            backFaceCulling: false
+            path: mc:textures/block/plant/fern.png
+            transparencyMode: 1
+          "4":
+            backFaceCulling: false
+            path: mc:textures/block/plant/fern1.png
+            transparencyMode: 1
+  title: fern plant
+  type: PLANT
+updatedAt: 2026-01-20T17:36:48.920+00:00
+worldId: '@shared:m'

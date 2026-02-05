@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.369+00:00
+createdBy: editor
+enabled: true
+name: nether_wart_block.png
+path: textures/block/schematic/nether_wart_block.png
+publicData:
+  category: textures
+  description: "This game asset displays a dense, repeating texture of irregular reddish-orange\
+    \ and deep maroon shapes, forming a blocky, organic pattern characteristic of\
+    \ a nether wart block, suggesting a compacted plant material from a fiery realm."
+  extension: .png
+  mimeType: image/png
+size: 292
+storageId: 880c8abc-3f05-4a67-8572-1add38c67d9e
+worldId: '@shared:m'

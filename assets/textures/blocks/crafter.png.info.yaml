@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808613
+  date: 2026-01-30T21:30:13.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:30:13.753+00:00
+createdBy: AI-Generator
+enabled: true
+name: crafter.png
+path: textures/blocks/crafter.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated image displays a repeating horizontal texture\
+    \ composed of alternating reddish-pink and light yellowish-brown bands, each subtly\
+    \ textured with small, rounded protrusions, suggesting a soft, undulating surface\
+    \ for a game background or interface element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crafter block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 884
+storageId: f46192ad-0fe0-4d39-817f-29043a90fd51
+worldId: '@shared:m'

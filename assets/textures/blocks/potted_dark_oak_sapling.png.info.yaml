@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815730
+  date: 2026-01-30T23:28:50.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:28:50.207+00:00
+createdBy: AI-Generator
+enabled: true
+name: potted_dark_oak_sapling.png
+path: textures/blocks/potted_dark_oak_sapling.png
+publicData:
+  author: DALL-E
+  description: "This blurry, grid-like image displays an abstract pattern of soft-edged\
+    \ squares featuring radial gradients of reddish-brown and olive-green, possibly\
+    \ representing a highly pixelated or placeholder texture for a"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Potted Dark Oak Sapling block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 833
+storageId: 0421b596-d022-461c-bc40-d8f00b5ade6f
+worldId: '@shared:m'

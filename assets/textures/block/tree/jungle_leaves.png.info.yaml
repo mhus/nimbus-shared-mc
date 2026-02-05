@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029722
+  date: 2026-01-21T21:08:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:08:42.753+00:00
+createdBy: editor
+enabled: true
+name: jungle_leaves.png
+path: textures/block/tree/jungle_leaves.png
+publicData:
+  category: textures
+  color: "#a2998b"
+  description: "The image shows a pixelated texture with overlapping, vaguely leaf-shaped\
+    \ elements in muted greens and browns.  It has a slightly blurry, low-resolution\
+    \ appearance."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 283
+storageId: 2094ee86-9a4d-43f4-b614-6551eb046b45
+worldId: '@shared:m'

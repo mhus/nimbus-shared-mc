@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820411
+  date: 2026-01-31T00:46:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:46:51.817+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_copper_door.png
+path: textures/blocks/weathered_copper_door.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a warm, reddish-brown texture with subtle hints\
+    \ of darker weathering and faint panel lines, representing a weathered copper\
+    \ door."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Copper Door block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 883
+storageId: c87cab0d-871b-4d9c-9ab1-b4152e919bb7
+worldId: '@shared:m'

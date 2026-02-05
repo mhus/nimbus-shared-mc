@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802893
+  date: 2026-01-30T19:54:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:53.753+00:00
+createdBy: editor
+enabled: true
+name: campfire-3.png
+path: textures/old1/campfire-3.png
+publicData:
+  author: DALL-E
+  description: "This pixelated, diamond-shaped icon features a glowing orange and\
+    \ yellow core fading into dark brown edges, representing a stylized campfire or\
+    \ a light source in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Campfire texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 725
+storageId: 0cdc925f-61a4-4a7e-ae48-147a3b08d062
+worldId: '@shared:m'

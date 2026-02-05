@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.451+00:00
+createdBy: editor
+enabled: true
+name: jigsaw_side.png
+path: textures/block/schematic/jigsaw_side.png
+publicData:
+  category: textures
+  description: "This pixelated game icon features a light purple, upward-pointing\
+    \ arrow centered on a dark grey, slightly beveled square background, likely indicating\
+    \ an upgrade, level increase, or \"move up\" action."
+  extension: .png
+  mimeType: image/png
+size: 208
+storageId: 0da760a9-0ae7-439c-a13b-7d973fbb99b6
+worldId: '@shared:m'

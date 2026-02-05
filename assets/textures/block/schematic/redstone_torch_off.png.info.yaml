@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.739+00:00
+createdBy: editor
+enabled: true
+name: redstone_torch_off.png
+path: textures/block/schematic/redstone_torch_off.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts an inactive redstone torch, featuring\
+    \ a slender brown stick base topped with a dark, muted red block, indicating its\
+    \ unlit state."
+  extension: .png
+  mimeType: image/png
+size: 249
+storageId: 83672c15-0898-49f9-a383-b6e7d82b24ac
+worldId: '@shared:m'

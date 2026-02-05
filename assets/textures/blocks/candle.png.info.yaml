@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807063
+  date: 2026-01-30T21:04:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:04:23.990+00:00
+createdBy: AI-Generator
+enabled: true
+name: candle.png
+path: textures/blocks/candle.png
+publicData:
+  author: DALL-E
+  description: "This exceptionally blurry and pixelated asset displays a repeating\
+    \ grid pattern of soft brown and orange rectangular blocks, separated by faint\
+    \ horizontal white lines, which could represent a highly stylized or low-resolution"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Candle block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 851
+storageId: ecc202e0-db00-40f8-8e8e-aada984e8370
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.565+00:00
+createdBy: editor
+enabled: true
+name: stripped_acacia_log.png
+path: textures/block/schematic/stripped_acacia_log.png
+publicData:
+  category: textures
+  description: "This asset displays a blurred, reddish-brown block texture with subtle\
+    \ darker purplish-brown variations, likely representing the smooth, inner wood\
+    \ surface of a stripped acacia log for crafting or building in a game."
+  extension: .png
+  mimeType: image/png
+size: 262
+storageId: effef519-23e1-4268-8fb3-c8b02f51573b
+worldId: '@shared:m'

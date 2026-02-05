@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818650
+  date: 2026-01-31T00:17:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:17:30.910+00:00
+createdBy: AI-Generator
+enabled: true
+name: stripped_bamboo_block.png
+path: textures/blocks/stripped_bamboo_block.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a block of stripped bamboo, featuring horizontal\
+    \ stripes in alternating shades of earthy brown and light green, suggesting a\
+    \ natural, segmented texture suitable for crafting or building."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stripped Bamboo Block block (END side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 835
+storageId: 2f588d09-cfea-46f9-96b2-98ade35cd373
+worldId: '@shared:m'

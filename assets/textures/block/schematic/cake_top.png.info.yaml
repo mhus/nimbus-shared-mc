@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.374+00:00
+createdBy: editor
+enabled: true
+name: cake_top.png
+path: textures/block/schematic/cake_top.png
+publicData:
+  category: textures
+  description: "This blurry, top-down game asset depicts a light cream-colored square\
+    \ surface, likely the top of a cake, speckled with scattered dark brown square\
+    \ and plus-shaped elements that resemble chocolate chips or sprinkles."
+  extension: .png
+  mimeType: image/png
+size: 314
+storageId: b63b8166-f070-49b1-a94d-bb706048a78b
+worldId: '@shared:m'

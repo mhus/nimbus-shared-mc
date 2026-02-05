@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769821184
+  date: 2026-01-31T00:59:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:59:44.570+00:00
+createdBy: AI-Generator
+enabled: true
+name: yellow_terracotta.png
+path: textures/blocks/yellow_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This tileable texture features a warm, light yellowish-orange hue\
+    \ with a subtle, repeating grid pattern of slightly darker, blurred squares, suggesting\
+    \ a porous or bumpy surface suitable for a yellow terracotta block or wall in\
+    \ a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Yellow Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 801
+storageId: ab9c1df7-54cd-458d-bac1-c8334d01f14f
+worldId: '@shared:m'

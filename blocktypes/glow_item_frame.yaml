@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821469
+  date: 2026-01-31T01:04:29.000+00:00
+_schema: 1.0.0
+blockId: glow_item_frame
+createdAt: 2026-01-31T01:04:29.113+00:00
+enabled: true
+publicData:
+  _id: glow_item_frame
+  description: Minecraft Glow Item Frame
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/glow_item_frame.png
+            transparent: false
+  title: Glow Item Frame
+  type: DECORATION
+updatedAt: 2026-01-31T01:04:29.113+00:00
+worldId: '@shared:m'

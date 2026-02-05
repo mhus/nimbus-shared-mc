@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804428
+  date: 2026-01-30T20:20:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:20:28.202+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_slab.png
+path: textures/blocks/acacia_slab.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating pattern of alternating reddish-orange\
+    \ and lighter yellowish-tan horizontal stripes, suggesting a textured acacia wood\
+    \ slab or plank for building."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 979
+storageId: 21d5ae03-08f3-44c3-b551-ed05054105ee
+worldId: '@shared:m'

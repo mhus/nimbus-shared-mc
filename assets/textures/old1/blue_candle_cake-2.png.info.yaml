@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802841
+  date: 2026-01-30T19:54:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:01.583+00:00
+createdBy: editor
+enabled: true
+name: blue_candle_cake-2.png
+path: textures/old1/blue_candle_cake-2.png
+publicData:
+  author: DALL-E
+  description: "A blurry, pixelated icon depicts a blue cake adorned with three lit\
+    \ candles, representing a celebratory item or festive power-up within a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Candle Cake texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 969
+storageId: 73eba3c0-79ab-42d6-8e3a-d13942e17f3d
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805750
+  date: 2026-01-30T20:42:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:42:30.049+00:00
+createdBy: AI-Generator
+enabled: true
+name: black_carpet.png
+path: textures/blocks/black_carpet.png
+publicData:
+  author: DALL-E
+  description: "This dark, grayscale asset features a subtle, repeating grid-like\
+    \ texture of soft, rounded bumps, intended to represent a plush black carpet or\
+    \ sophisticated floor tiling within a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Black Carpet block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 679
+storageId: 6c719bd5-f02d-44f6-b878-a7f6c8c3a14c
+worldId: '@shared:m'

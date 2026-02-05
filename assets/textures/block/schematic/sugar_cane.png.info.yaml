@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.216+00:00
+createdBy: editor
+enabled: true
+name: sugar_cane.png
+path: textures/block/schematic/sugar_cane.png
+publicData:
+  category: textures
+  description: "This game asset depicts stylized sugar cane, featuring multiple vertical,\
+    \ segmented stalks in shades of light green and yellow-green, accented by small,\
+    \ dark green leaf elements."
+  extension: .png
+  mimeType: image/png
+size: 331
+storageId: 6015e1bf-d785-4e31-b2b6-25b9cc13619d
+worldId: '@shared:m'

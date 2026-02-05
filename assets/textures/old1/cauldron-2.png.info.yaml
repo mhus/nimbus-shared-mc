@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802907
+  date: 2026-01-30T19:55:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:07.222+00:00
+createdBy: editor
+enabled: true
+name: cauldron-2.png
+path: textures/old1/cauldron-2.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated asset depicts a dark blue, roughly cylindrical\
+    \ cauldron or container with a lighter blue top, set against a faint checkered\
+    \ background."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cauldron texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 973
+storageId: eb621bc8-ab04-48e2-b65b-b1b6cef7c900
+worldId: '@shared:m'

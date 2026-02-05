@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804256
+  date: 2026-01-30T20:17:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:17:36.190+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_door.png
+path: textures/blocks/acacia_door.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset displays alternating horizontal stripes of\
+    \ light beige and coral-orange, representing the texture or appearance of an acacia\
+    \ door."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Door block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 553
+storageId: f4dc6bc2-9f08-41e7-bb20-5eeb223f59d5
+worldId: '@shared:m'

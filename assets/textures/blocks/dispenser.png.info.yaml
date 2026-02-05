@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810648
+  date: 2026-01-30T22:04:08.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:04:08.500+00:00
+createdBy: AI-Generator
+enabled: true
+name: dispenser.png
+path: textures/blocks/dispenser.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry image shows a repeating grid pattern of muted\
+    \ olive green and dark brown squares, suggesting a tileable, abstract texture\
+    \ for a background or surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dispenser block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 879
+storageId: 82a3d82c-874e-478b-9dfe-03b47a26fcac
+worldId: '@shared:m'

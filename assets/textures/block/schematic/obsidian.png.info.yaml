@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.394+00:00
+createdBy: editor
+enabled: true
+name: obsidian.png
+path: textures/block/schematic/obsidian.png
+publicData:
+  category: textures
+  description: "This game asset displays a dark, textured surface composed of irregular,\
+    \ dark gray-black blocks with subtle reddish-purple highlights, resembling rough-cut\
+    \ obsidian."
+  extension: .png
+  mimeType: image/png
+size: 270
+storageId: e9aad4ef-5590-49a0-9b9c-8284ad1d51a5
+worldId: '@shared:m'

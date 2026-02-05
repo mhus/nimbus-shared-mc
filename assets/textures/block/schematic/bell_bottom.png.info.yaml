@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.732+00:00
+createdBy: editor
+enabled: true
+name: bell_bottom.png
+path: textures/block/schematic/bell_bottom.png
+publicData:
+  category: textures
+  description: "A small, blurry square asset displays a gradient from a bright golden-yellow\
+    \ outer edge to a dark brown center, resembling a metallic button or a decorative\
+    \ highlight on a dark green background."
+  extension: .png
+  mimeType: image/png
+size: 242
+storageId: 391c5a92-aac8-4307-a709-3fc469bc91e5
+worldId: '@shared:m'

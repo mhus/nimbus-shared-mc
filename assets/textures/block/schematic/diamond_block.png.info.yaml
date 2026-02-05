@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.444+00:00
+createdBy: editor
+enabled: true
+name: diamond_block.png
+path: textures/block/schematic/diamond_block.png
+publicData:
+  category: textures
+  description: "This game asset depicts a square block with a smooth, teal-blue surface\
+    \ and a glowing lighter blue square outline in its center, representing a valuable\
+    \ diamond or crystalline material."
+  extension: .png
+  mimeType: image/png
+size: 272
+storageId: cf31fd8c-9fdf-4d22-9883-eef27ac14137
+worldId: '@shared:m'

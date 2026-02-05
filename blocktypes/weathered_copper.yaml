@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821836
+  date: 2026-01-31T01:10:36.000+00:00
+_schema: 1.0.0
+blockId: weathered_copper
+createdAt: 2026-01-31T01:10:36.318+00:00
+enabled: true
+publicData:
+  _id: weathered_copper
+  description: Minecraft Weathered Copper
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/weathered_copper.png
+            transparent: false
+  title: Weathered Copper
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:10:36.318+00:00
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818077
+  date: 2026-01-31T00:07:57.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:07:57.440+00:00
+createdBy: AI-Generator
+enabled: true
+name: spore_blossom.png
+path: textures/blocks/spore_blossom.png
+publicData:
+  author: DALL-E
+  description: "This game asset, intended to depict a spore blossom, is presented\
+    \ as an extremely blurred and pixelated image, showing indistinct warm light orange\
+    \ and beige color fields arranged in a subtle grid pattern, making specific visual\
+    \ details and shapes impossible to discern."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Spore Blossom block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 845
+storageId: 0ce96634-3df4-4072-a1a4-18a282b19636
+worldId: '@shared:m'

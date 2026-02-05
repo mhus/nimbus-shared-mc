@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.745+00:00
+createdBy: editor
+enabled: true
+name: coal_ore2.png
+path: textures/block/schematic/coal_ore2.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts three irregular, dark grey-to-black\
+    \ lumps of coal ore embedded within a textured light brown rock surface, signifying\
+    \ a resource node."
+  extension: .png
+  mimeType: image/png
+size: 333
+storageId: 41e786bd-1cd3-4e53-8aee-91b7caea5b18
+worldId: '@shared:m'

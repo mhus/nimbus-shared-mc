@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.506+00:00
+createdBy: editor
+enabled: true
+name: loom_side1.png
+path: textures/block/schematic/loom_side1.png
+publicData:
+  category: textures
+  description: "This pixelated, brown wooden asset depicts the side view of a loom,\
+    \ showcasing its rustic frame and light-colored horizontal elements representing\
+    \ threads or weaving mechanisms."
+  extension: .png
+  mimeType: image/png
+size: 319
+storageId: 5a8ec2d9-0138-4dd9-a0c1-e716a77a45ab
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.652+00:00
+createdBy: editor
+enabled: true
+name: light_gray_concrete_powder.png
+path: textures/block/schematic/light_gray_concrete_powder.png
+publicData:
+  category: textures
+  description: "This asset displays a blurry, light gray and taupe mottled texture,\
+    \ representing a block of light gray concrete powder with a subtly granular appearance."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: 398705fd-74b7-4e29-9373-d74ed5794bc7
+worldId: '@shared:m'

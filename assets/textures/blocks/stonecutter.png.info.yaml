@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818592
+  date: 2026-01-31T00:16:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:16:32.494+00:00
+createdBy: AI-Generator
+enabled: true
+name: stonecutter.png
+path: textures/blocks/stonecutter.png
+publicData:
+  author: DALL-E
+  description: "This asset displays an extremely blurry and pixelated red grid pattern\
+    \ with indistinct darker red squares, making any specific objects or game elements\
+    \ unidentifiable due to the severe lack of detail."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stonecutter block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 805
+storageId: b30bdee5-a57f-4b41-ab92-c717b87263f0
+worldId: '@shared:m'

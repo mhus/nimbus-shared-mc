@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.987+00:00
+createdBy: editor
+enabled: true
+name: cyan_concrete.png
+path: textures/block/schematic/cyan_concrete.png
+publicData:
+  category: textures
+  description: "This asset depicts a uniformly colored, slightly textured teal-cyan\
+    \ surface, serving as a tileable texture for game elements such as cyan concrete."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: baf944e8-a588-472e-a765-534b11756000
+worldId: '@shared:m'

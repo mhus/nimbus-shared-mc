@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821803
+  date: 2026-01-31T01:10:03.000+00:00
+_schema: 1.0.0
+blockId: water_cauldron
+createdAt: 2026-01-31T01:10:03.876+00:00
+enabled: true
+publicData:
+  _id: water_cauldron
+  description: Minecraft Water Cauldron
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:textures/block/water_still.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: GENERATE:textures/block/cauldron_top.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: GENERATE:textures/block/cauldron_bottom.png
+            transparent: false
+  title: Water Cauldron
+  type: UTILITY
+updatedAt: 2026-01-31T01:10:03.876+00:00
+worldId: '@shared:m'

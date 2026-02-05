@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802879
+  date: 2026-01-30T19:54:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:39.394+00:00
+createdBy: editor
+enabled: true
+name: brown_wool.png
+path: textures/old1/brown_wool.png
+publicData:
+  author: DALL-E
+  description: "A pixelated, circular block of textured reddish-brown wool is depicted\
+    \ against a light blue-grey background, representing a game material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brown Wool texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 855
+storageId: 214efac2-fb2c-4535-9010-49683b6de20f
+worldId: '@shared:m'

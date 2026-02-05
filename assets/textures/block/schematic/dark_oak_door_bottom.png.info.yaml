@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.166+00:00
+createdBy: editor
+enabled: true
+name: dark_oak_door_bottom.png
+path: textures/block/schematic/dark_oak_door_bottom.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the bottom portion of a dark oak door,\
+    \ featuring a rich dark brown color with subtle vertical wood grain and a horizontal\
+    \ base panel."
+  extension: .png
+  mimeType: image/png
+size: 279
+storageId: c5555d90-2054-4c8b-a8b8-464028828715
+worldId: '@shared:m'

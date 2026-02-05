@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.295+00:00
+createdBy: editor
+enabled: true
+name: blast_furnace_front.png
+path: textures/block/schematic/blast_furnace_front.png
+publicData:
+  category: textures
+  description: "This low-resolution pixel art depicts the front of a blast furnace,\
+    \ showcasing a dark grey, blocky upper section with three subtle light grey pixel\
+    \ details on its face, set atop a lighter, reddish-brown base, representing an\
+    \ industrial crafting or processing structure."
+  extension: .png
+  mimeType: image/png
+size: 317
+storageId: a4e0bee7-b562-4002-9f95-1345b6c088a4
+worldId: '@shared:m'

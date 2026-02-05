@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812627
+  date: 2026-01-30T22:37:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:37:07.229+00:00
+createdBy: AI-Generator
+enabled: true
+name: light_gray_wool.png
+path: textures/blocks/light_gray_wool.png
+publicData:
+  author: DALL-E
+  description: "This asset is a light gray, tileable texture block, featuring a soft,\
+    \ slightly mottled surface with subtle variations in light gray and off-white,\
+    \ visually representing wool for crafting or building in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Light Gray Wool block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 662
+storageId: e10c5056-c82d-41ac-86f4-f5a57f7b7ac7
+worldId: '@shared:m'

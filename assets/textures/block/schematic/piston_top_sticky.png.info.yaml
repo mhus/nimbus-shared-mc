@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.194+00:00
+createdBy: editor
+enabled: true
+name: piston_top_sticky.png
+path: textures/block/schematic/piston_top_sticky.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts the brown top face of a sticky piston,\
+    \ featuring a dark green, irregular slime-like blob on its surface and dark grey\
+    \ side accents."
+  extension: .png
+  mimeType: image/png
+size: 332
+storageId: ed64c556-8815-4002-97ee-64d476e683d1
+worldId: '@shared:m'

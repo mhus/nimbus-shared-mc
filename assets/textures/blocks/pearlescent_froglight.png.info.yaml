@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814555
+  date: 2026-01-30T23:09:15.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:09:15.396+00:00
+createdBy: AI-Generator
+enabled: true
+name: pearlescent_froglight.png
+path: textures/blocks/pearlescent_froglight.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a pearlescent froglight block texture\
+    \ featuring alternating horizontal stripes of glowing light purple and soft green,\
+    \ suggesting a luminous, decorative block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pearlescent Froglight block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 867
+storageId: d29d6892-e8cf-41c7-a501-58af97a0d312
+worldId: '@shared:m'

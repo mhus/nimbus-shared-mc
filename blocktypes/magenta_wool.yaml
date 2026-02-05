@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821554
+  date: 2026-01-31T01:05:54.000+00:00
+_schema: 1.0.0
+blockId: magenta_wool
+createdAt: 2026-01-31T01:05:54.399+00:00
+enabled: true
+publicData:
+  _id: magenta_wool
+  description: Minecraft Magenta Wool
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/block/magenta_wool.png
+            transparent: false
+  title: Magenta Wool
+  type: DECORATION
+updatedAt: 2026-01-31T01:05:54.399+00:00
+worldId: '@shared:m'

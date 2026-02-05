@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815485
+  date: 2026-01-30T23:24:45.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:24:45.945+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_granite_slab.png
+path: textures/blocks/polished_granite_slab.png
+publicData:
+  author: DALL-E
+  description: "This blurry asset, suggested by its filename, depicts a light gray,\
+    \ rectangular polished granite slab with a smooth, possibly reflective surface\
+    \ and subtle darker specks, suitable for construction or decorative elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Granite Slab block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 747
+storageId: 481683b6-356c-43e9-bdd2-13cd7c133969
+worldId: '@shared:m'

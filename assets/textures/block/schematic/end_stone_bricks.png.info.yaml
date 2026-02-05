@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.949+00:00
+createdBy: editor
+enabled: true
+name: end_stone_bricks.png
+path: textures/block/schematic/end_stone_bricks.png
+publicData:
+  category: textures
+  description: "This game asset displays a square tile of muted, desaturated yellow-brown\
+    \ bricks, featuring darker brown-grey lines that define the textured rectangular\
+    \ shapes, representing a building block like End Stone Bricks."
+  extension: .png
+  mimeType: image/png
+size: 294
+storageId: 124ee73f-f92c-4593-a97b-82f7ea5b685c
+worldId: '@shared:m'

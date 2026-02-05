@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.981+00:00
+createdBy: editor
+enabled: true
+name: powered_rail.png
+path: textures/block/schematic/powered_rail.png
+publicData:
+  category: textures
+  description: "This asset displays a segment of railway track with two dark grey\
+    \ vertical rails connected by light brown ties, featuring two prominent vertical\
+    \ yellow bars in the center to signify a powered state, all against a dark green\
+    \ background."
+  extension: .png
+  mimeType: image/png
+size: 347
+storageId: 4d352d3b-b520-47d0-b4b3-ffb1be3a444f
+worldId: '@shared:m'

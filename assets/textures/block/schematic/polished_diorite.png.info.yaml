@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.551+00:00
+createdBy: editor
+enabled: true
+name: polished_diorite.png
+path: textures/block/schematic/polished_diorite.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a light beige-brown block with a\
+    \ symmetrical, repeating geometric pattern of squares and triangles, representing\
+    \ a polished diorite building material or decorative tile."
+  extension: .png
+  mimeType: image/png
+size: 296
+storageId: b453b0e6-c015-46de-aec3-44e0bd43a42b
+worldId: '@shared:m'

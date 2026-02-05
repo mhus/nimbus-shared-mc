@@ -1,0 +1,18 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.228+00:00
+createdBy: editor
+enabled: true
+name: water_still.png.mcmeta
+path: textures/block/schematic/water_still.png.mcmeta
+publicData:
+  category: textures
+  extension: .mcmeta
+  mimeType: application/octet_stream
+size: 109
+storageId: 32dd4a53-b9fb-4a64-9baa-7cbf7d548c5d
+worldId: '@shared:m'

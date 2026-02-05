@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.062+00:00
+createdBy: editor
+enabled: true
+name: cyan_terracotta.png
+path: textures/block/schematic/cyan_terracotta.png
+publicData:
+  category: textures
+  description: "This asset displays a blurry, repeating pattern of dark cyan or teal\
+    \ blocks, suggesting a tileable terracotta texture suitable for game environments."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: f48ab1e9-b26f-4b99-a2e2-a2a336c0f348
+worldId: '@shared:m'

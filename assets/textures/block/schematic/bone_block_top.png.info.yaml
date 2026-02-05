@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.605+00:00
+createdBy: editor
+enabled: true
+name: bone_block_top.png
+path: textures/block/schematic/bone_block_top.png
+publicData:
+  category: textures
+  description: "A small, pixelated square texture features a pale yellow-beige background\
+    \ with a muted brown, stylized circular or spiraling pattern in the center, representing\
+    \ the top surface of a bone block."
+  extension: .png
+  mimeType: image/png
+size: 282
+storageId: ff5f3927-1c21-463f-8551-507448da8024
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.169+00:00
+createdBy: editor
+enabled: true
+name: observer_back_on.png
+path: textures/block/schematic/observer_back_on.png
+publicData:
+  category: textures
+  description: "This image depicts a dark grey panel featuring a 2x2 grid of indicator\
+    \ lights, with three squares illuminated in bright red and one in a dimmer reddish-brown,\
+    \ likely representing an active or 'on' state for an observer unit's back panel."
+  extension: .png
+  mimeType: image/png
+size: 346
+storageId: 8ec6c20a-57cd-4bbe-af61-d54f8d65c902
+worldId: '@shared:m'

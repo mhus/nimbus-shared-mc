@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.177+00:00
+createdBy: editor
+enabled: true
+name: iron_block.png
+path: textures/block/schematic/iron_block.png
+publicData:
+  category: textures
+  description: "This dark, pixelated square icon, rendered in shades of grey and black,\
+    \ features faint internal divisions suggesting a textured metallic surface, representing\
+    \ an iron block or similar robust building material."
+  extension: .png
+  mimeType: image/png
+size: 277
+storageId: 025e3493-db2a-46f0-b98c-b84b10c19f6d
+worldId: '@shared:m'

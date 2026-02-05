@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816037
+  date: 2026-01-30T23:33:57.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:33:57.185+00:00
+createdBy: AI-Generator
+enabled: true
+name: purple_terracotta.png
+path: textures/blocks/purple_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a grid of square blocks in varying\
+    \ shades of magenta and deep purple, accented with lighter pinkish highlights\
+    \ that create a subtly raised, textured surface, likely representing a decorative\
+    \ terracotta building block or tile."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Purple Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 883
+storageId: 95876143-361c-4ba6-8d7f-1d291400dfa7
+worldId: '@shared:m'

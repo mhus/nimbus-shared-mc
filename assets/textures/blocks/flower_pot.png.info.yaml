@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811146
+  date: 2026-01-30T22:12:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:12:26.803+00:00
+createdBy: AI-Generator
+enabled: true
+name: flower_pot.png
+path: textures/blocks/flower_pot.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry and pixelated game asset presents a repeating\
+    \ grid of light brown and beige squares with subtle shading, forming an abstract\
+    \ or highly stylized representation of a flower pot."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Flower Pot block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 907
+storageId: 18239d77-0437-4e54-8d81-c42184cc0016
+worldId: '@shared:m'

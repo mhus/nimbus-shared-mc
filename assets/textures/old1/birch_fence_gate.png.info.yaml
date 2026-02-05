@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802806
+  date: 2026-01-30T19:53:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:26.663+00:00
+createdBy: editor
+enabled: true
+name: birch_fence_gate.png
+path: textures/old1/birch_fence_gate.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry image vaguely depicts a rectangular\
+    \ structure with muted gray and dark green tones, likely representing a birch\
+    \ fence gate with indistinct wooden planks and crossbeams."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Birch Fence Gate texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 931
+storageId: 7e8a3a35-559e-4374-8d72-e438858c3b07
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806941
+  date: 2026-01-30T21:02:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:02:21.242+00:00
+createdBy: AI-Generator
+enabled: true
+name: cactus.png
+path: textures/blocks/cactus.png
+publicData:
+  author: DALL-E
+  description: "This highly blurred texture, composed of alternating horizontal bands\
+    \ of deep reddish-brown and muted green, presents an abstract color palette that\
+    \ could represent a distant or stylized desert plant like a cactus within a game\
+    \ environment"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cactus block (BOTTOM side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 744
+storageId: 601bde05-46aa-4110-a245-45f0b9225028
+worldId: '@shared:m'

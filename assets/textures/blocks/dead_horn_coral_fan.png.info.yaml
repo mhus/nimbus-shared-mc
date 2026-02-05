@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810001
+  date: 2026-01-30T21:53:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:53:21.498+00:00
+createdBy: AI-Generator
+enabled: true
+name: dead_horn_coral_fan.png
+path: textures/blocks/dead_horn_coral_fan.png
+publicData:
+  author: DALL-E
+  description: "A blurry, tiled reddish-orange texture features soft, lighter square-shaped\
+    \ bumps, designed to represent the decaying, rough surface of a dead horn coral\
+    \ fan."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dead Horn Coral Fan block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 917
+storageId: ea3c76a6-610a-4933-a9fa-9202d5565a48
+worldId: '@shared:m'

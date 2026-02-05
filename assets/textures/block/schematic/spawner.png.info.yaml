@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.333+00:00
+createdBy: editor
+enabled: true
+name: spawner.png
+path: textures/block/schematic/spawner.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a dark, grid-like background adorned\
+    \ with glowing green, symmetrical geometric patterns that converge towards a central\
+    \ point, suggesting a technological or mystical spawner for game entities."
+  extension: .png
+  mimeType: image/png
+size: 308
+storageId: 6fdad804-61d0-400d-b028-634ae2aa0f74
+worldId: '@shared:m'

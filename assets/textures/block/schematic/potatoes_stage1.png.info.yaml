@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.757+00:00
+createdBy: editor
+enabled: true
+name: potatoes_stage1.png
+path: textures/block/schematic/potatoes_stage1.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the initial growth stage of a potato\
+    \ plant, featuring a dark green background representing soil with several small,\
+    \ vibrant green, rounded sprouts emerging from the bottom."
+  extension: .png
+  mimeType: image/png
+size: 241
+storageId: 7175dced-5ff1-49de-a234-b98bc98a39df
+worldId: '@shared:m'

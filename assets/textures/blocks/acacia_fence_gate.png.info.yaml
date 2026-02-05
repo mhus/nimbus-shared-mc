@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809476
+  date: 2026-01-30T21:44:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:44:36.594+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_fence_gate.png
+path: textures/blocks/acacia_fence_gate.png
+publicData:
+  author: DALL-E
+  description: "The heavily pixelated and blurry image displays a grid pattern of\
+    \ light green and brown squares, suggesting a placeholder or corrupted texture\
+    \ for an acacia fence gate asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Fence Gate block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 798
+storageId: c50ea3d3-c1c2-4dd8-ba6f-900d530256a8
+worldId: '@shared:m'

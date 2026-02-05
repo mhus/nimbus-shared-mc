@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.153+00:00
+createdBy: editor
+enabled: true
+name: black_stained_glass.png
+path: textures/block/schematic/black_stained_glass.png
+publicData:
+  category: textures
+  description: "A dark, pixelated square tile features a deep purplish-black translucent\
+    \ center framed by a darker, textured border, representing a piece of black stained\
+    \ glass."
+  extension: .png
+  mimeType: image/png
+size: 279
+storageId: 5c502e5b-29c0-4c68-bc5c-6603171c246e
+worldId: '@shared:m'

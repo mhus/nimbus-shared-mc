@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802850
+  date: 2026-01-30T19:54:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:10.038+00:00
+createdBy: editor
+enabled: true
+name: blue_shulker_box-2.png
+path: textures/old1/blue_shulker_box-2.png
+publicData:
+  author: DALL-E
+  description: "This image displays a highly pixelated and blurry blue texture, featuring\
+    \ various shades from deep to light blue with white highlights, creating a chaotic\
+    \ yet somewhat reflective surface, likely representing a texture or detail for\
+    \ a blue shulker box from a game like Minecraft."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Shulker Box texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 940
+storageId: 315b86cb-bfcf-4797-b787-39518e41324c
+worldId: '@shared:m'

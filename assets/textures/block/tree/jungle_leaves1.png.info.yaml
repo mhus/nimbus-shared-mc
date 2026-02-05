@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029724
+  date: 2026-01-21T21:08:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:08:44.882+00:00
+createdBy: editor
+enabled: true
+name: jungle_leaves1.png
+path: textures/block/tree/jungle_leaves1.png
+publicData:
+  category: textures
+  color: "#a2998b"
+  description: "The image shows a pixelated texture likely intended to represent foliage,\
+    \ predominantly in shades of brown and grey, with one small red accent.  The pixelated\
+    \ nature suggests a low-resolution, retro or stylized graphic style."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 283
+storageId: ea871262-5789-4696-b1d4-2de4df0922f2
+worldId: '@shared:m'

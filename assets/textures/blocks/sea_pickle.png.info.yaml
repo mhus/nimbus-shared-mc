@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817385
+  date: 2026-01-30T23:56:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:56:25.592+00:00
+createdBy: AI-Generator
+enabled: true
+name: sea_pickle.png
+path: textures/blocks/sea_pickle.png
+publicData:
+  author: DALL-E
+  description: "This low-resolution pixel art asset, likely representing a sea pickle,\
+    \ features a small, blocky form composed primarily of muted red and purple tones,\
+    \ with distinct patches of bright light green."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Sea Pickle block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 603
+storageId: 4925ad9c-9650-43e8-b2b1-edc464bb59a8
+worldId: '@shared:m'

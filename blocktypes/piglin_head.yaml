@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821624
+  date: 2026-01-31T01:07:04.000+00:00
+_schema: 1.0.0
+blockId: piglin_head
+createdAt: 2026-01-31T01:07:04.957+00:00
+enabled: true
+publicData:
+  _id: piglin_head
+  description: Minecraft Piglin Head
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/piglin_head.png
+            transparent: false
+  title: Piglin Head
+  type: DECORATION
+updatedAt: 2026-01-31T01:07:04.957+00:00
+worldId: '@shared:m'

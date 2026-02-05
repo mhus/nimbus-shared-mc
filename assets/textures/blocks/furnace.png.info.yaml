@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811245
+  date: 2026-01-30T22:14:05.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:14:05.754+00:00
+createdBy: AI-Generator
+enabled: true
+name: furnace.png
+path: textures/blocks/furnace.png
+publicData:
+  author: DALL-E
+  description: "This game asset, intended to represent a furnace based on its filename,\
+    \ displays a heavily blurred, solid orange rectangular form, making specific visual\
+    \ features and functional details indiscernible."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Furnace block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 841
+storageId: 1089dcaf-e7cc-4622-ac3c-a21f808cf658
+worldId: '@shared:m'

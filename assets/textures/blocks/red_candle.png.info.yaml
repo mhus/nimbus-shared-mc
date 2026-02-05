@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816382
+  date: 2026-01-30T23:39:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:39:42.286+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_candle.png
+path: textures/blocks/red_candle.png
+publicData:
+  author: DALL-E
+  description: "The image displays a blurred, repeating horizontal striped pattern\
+    \ in muted reddish-orange and light grey, likely representing a stylized or low-resolution\
+    \ texture for a game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Candle block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 774
+storageId: 2bdee940-f9ab-4562-bf3e-f041fa5c3c7a
+worldId: '@shared:m'

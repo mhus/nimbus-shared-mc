@@ -1,0 +1,23 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029007
+  date: 2026-01-21T20:56:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:56:47.575+00:00
+createdBy: editor
+enabled: true
+name: potatoes_stage3.png
+path: textures/block/plant/potatoes_stage3.png
+publicData:
+  category: textures
+  color: "#abbeaa"
+  description: "The image shows a pixelated representation of potato plants. The plants\
+    \ have green leaves and brown stems, suggesting a stage of growth."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 279
+storageId: 950d5d90-3ab1-4d8b-9506-009f0530a6b7
+worldId: '@shared:m'

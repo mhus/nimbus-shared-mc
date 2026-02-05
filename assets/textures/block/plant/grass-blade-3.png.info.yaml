@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769031034
+  date: 2026-01-21T21:30:34.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-21T21:30:34.461+00:00
+createdBy: editor
+enabled: true
+name: grass-blade-3.png
+path: textures/block/plant/grass-blade-3.png
+publicData:
+  category: textures
+  description: "This game asset depicts a stylized, vertically elongated blade of\
+    \ grass, rendered in shades of dark olive green with subtle lighter highlights,\
+    \ designed for a pixel art environment."
+  extension: .png
+  mimeType: image/png
+size: 5281
+storageId: 66281bb0-5724-4350-aba0-94a8019c63fc
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804483
+  date: 2026-01-30T20:21:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:21:23.739+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_wall_hanging_sign.png
+path: textures/blocks/acacia_wall_hanging_sign.png
+publicData:
+  author: DALL-E
+  description: "This game asset is an acacia wall-hanging sign, characterized by a\
+    \ pixelated pattern of alternating light and dark orange-brown squares, creating\
+    \ a warm, rustic wooden appearance for informational or decorative use."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Wall Hanging Sign block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 965
+storageId: 90dae79f-87b1-4b08-8427-d74fd356c4d5
+worldId: '@shared:m'

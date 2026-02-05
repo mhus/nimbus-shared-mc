@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821545
+  date: 2026-01-31T01:05:45.000+00:00
+_schema: 1.0.0
+blockId: lime_wall_banner
+createdAt: 2026-01-31T01:05:45.501+00:00
+enabled: true
+publicData:
+  _id: lime_wall_banner
+  description: Minecraft Lime Wall Banner
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/lime_wall_banner.png
+            transparent: false
+  title: Lime Wall Banner
+  type: DECORATION
+updatedAt: 2026-01-31T01:05:45.501+00:00
+worldId: '@shared:m'

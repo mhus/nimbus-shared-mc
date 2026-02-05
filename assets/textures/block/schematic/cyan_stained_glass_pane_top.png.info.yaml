@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.031+00:00
+createdBy: editor
+enabled: true
+name: cyan_stained_glass_pane_top.png
+path: textures/block/schematic/cyan_stained_glass_pane_top.png
+publicData:
+  category: textures
+  description: "This asset depicts a very dark, vertically shaded rectangular panel,\
+    \ representing the top segment of a cyan stained glass pane intended for decorative\
+    \ window construction."
+  extension: .png
+  mimeType: image/png
+size: 206
+storageId: 3a617f0a-007c-4509-ac30-5881e7679dc0
+worldId: '@shared:m'

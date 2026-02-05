@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.028+00:00
+createdBy: editor
+enabled: true
+name: acacia_log.png
+path: textures/block/schematic/acacia_log.png
+publicData:
+  category: textures
+  description: "This blurry, pixelated game asset features a vertical streaked pattern\
+    \ in warm brown and tan tones, depicting an acacia log."
+  extension: .png
+  mimeType: image/png
+size: 291
+storageId: 9244283f-32ad-4ab8-861f-39d1b58e9cd5
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817937
+  date: 2026-01-31T00:05:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:05:37.561+00:00
+createdBy: AI-Generator
+enabled: true
+name: soul_lantern.png
+path: textures/blocks/soul_lantern.png
+publicData:
+  author: DALL-E
+  description: "The image displays a highly blurred, grid-like pattern of soft teal,\
+    \ muted yellow-green, and dark blue squares, appearing as an abstract texture\
+    \ or an extremely out-of-focus object, potentially intended as a glowing visual\
+    \ effect for a soul lantern."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Soul Lantern block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 914
+storageId: 93382e9a-623b-4e34-a58d-b1ce1fe4d2fb
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821532
+  date: 2026-01-31T01:05:32.000+00:00
+_schema: 1.0.0
+blockId: light_gray_concrete_powder
+createdAt: 2026-01-31T01:05:32.424+00:00
+enabled: true
+publicData:
+  _id: light_gray_concrete_powder
+  description: Minecraft Light Gray Concrete Powder
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:textures/block/light_gray_concrete_powder.png
+            transparent: false
+  title: Light Gray Concrete Powder
+  type: GROUND
+updatedAt: 2026-01-31T01:05:32.424+00:00
+worldId: '@shared:m'

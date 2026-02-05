@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.771+00:00
+createdBy: editor
+enabled: true
+name: crimson_stem_top.png
+path: textures/block/schematic/crimson_stem_top.png
+publicData:
+  category: textures
+  description: "This pixelated square block features a vibrant, mottled texture of\
+    \ deep reds, oranges, and dark crimson, framed by a dark brown border, representing\
+    \ the organic top surface of a crimson stem."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 07eefa54-2586-4655-948d-e7381fc9f579
+worldId: '@shared:m'

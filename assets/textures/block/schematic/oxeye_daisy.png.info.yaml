@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.704+00:00
+createdBy: editor
+enabled: true
+name: oxeye_daisy.png
+path: textures/block/schematic/oxeye_daisy.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a small, white-petaled flower with an\
+    \ orange center and a dark green stem, representing an oxeye daisy for environmental\
+    \ decoration or crafting in a game."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: ab8c3374-27ea-49e9-be2c-0f1e8e16948f
+worldId: '@shared:m'

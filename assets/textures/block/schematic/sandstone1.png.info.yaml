@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762190
+  date: 2026-01-30T08:36:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:30.778+00:00
+createdBy: editor
+enabled: true
+name: sandstone1.png
+path: textures/block/schematic/sandstone1.png
+publicData:
+  category: textures
+  description: "This game asset depicts a simple, tiled pattern of light brown and\
+    \ tan rectangular blocks, suggesting a basic sandstone wall or floor texture for\
+    \ a game environment."
+  extension: .png
+  mimeType: image/png
+size: 277
+storageId: a8173b00-1466-49f4-a57b-db58eb87dc8f
+worldId: '@shared:m'

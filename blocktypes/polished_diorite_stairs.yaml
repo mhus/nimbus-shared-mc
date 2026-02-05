@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821648
+  date: 2026-01-31T01:07:28.000+00:00
+_schema: 1.0.0
+blockId: polished_diorite_stairs
+createdAt: 2026-01-31T01:07:28.978+00:00
+enabled: true
+publicData:
+  _id: polished_diorite_stairs
+  description: Minecraft Polished Diorite Stairs
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/polished_diorite_stairs.png
+            transparent: false
+  title: Polished Diorite Stairs
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:07:28.978+00:00
+worldId: '@shared:m'

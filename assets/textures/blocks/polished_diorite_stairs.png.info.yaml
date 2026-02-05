@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815449
+  date: 2026-01-30T23:24:09.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:24:09.361+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_diorite_stairs.png
+path: textures/blocks/polished_diorite_stairs.png
+publicData:
+  author: DALL-E
+  description: "This game asset features a light gray, subtly mottled texture with\
+    \ darker speckles, representing a polished diorite stair block for building in\
+    \ a pixel-art style environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Diorite Stairs block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 629
+storageId: da3c05bc-a0bc-442f-80fa-84b8509b26eb
+worldId: '@shared:m'

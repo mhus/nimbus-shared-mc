@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808930
+  date: 2026-01-30T21:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:35:30.249+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_shelf.png
+path: textures/blocks/crimson_shelf.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a vibrant crimson red, horizontally banded\
+    \ texture with subtle highlights, suggesting a ribbed or grooved surface suitable\
+    \ for a decorative shelf or platform."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Shelf block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 944
+storageId: 9220a050-ae6d-49da-8760-3eb4092a7390
+worldId: '@shared:m'

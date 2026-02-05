@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806561
+  date: 2026-01-30T20:56:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:56:01.070+00:00
+createdBy: AI-Generator
+enabled: true
+name: brown_bed.png
+path: textures/blocks/brown_bed.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating pattern of brown squares with bright\
+    \ white, gradient-filled centers, creating a quilted or padded texture suitable\
+    \ for a bed's mattress or headboard."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brown Bed block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 733
+storageId: 709dd2c7-92b8-4f3b-8a18-d2fabc7d831c
+worldId: '@shared:m'

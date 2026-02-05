@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.504+00:00
+createdBy: editor
+enabled: true
+name: spruce_fence_gate.png
+path: textures/block/schematic/spruce_fence_gate.png
+publicData:
+  category: textures
+  description: "This asset depicts a blurry, pixelated spruce fence gate, rendered\
+    \ in shades of warm brown, featuring vertical posts and horizontal rails forming\
+    \ a basic wooden barrier."
+  extension: .png
+  mimeType: image/png
+size: 287
+storageId: 26a79051-5664-41c2-9f0b-b9d2a6f27fa2
+worldId: '@shared:m'

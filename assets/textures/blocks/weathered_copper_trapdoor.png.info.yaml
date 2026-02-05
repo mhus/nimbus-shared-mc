@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820493
+  date: 2026-01-31T00:48:13.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:48:13.538+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_copper_trapdoor.png
+path: textures/blocks/weathered_copper_trapdoor.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a blurry, warm reddish-brown and orange texture\
+    \ with subtle lighter mottling, representing a weathered copper trapdoor."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Copper Trapdoor block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 871
+storageId: 58f4f68c-b56d-4b21-b5f7-67c1a87a32ba
+worldId: '@shared:m'

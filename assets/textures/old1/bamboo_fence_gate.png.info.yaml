@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802748
+  date: 2026-01-30T19:52:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:28.067+00:00
+createdBy: editor
+enabled: true
+name: bamboo_fence_gate.png
+path: textures/old1/bamboo_fence_gate.png
+publicData:
+  author: DALL-E
+  description: "This pixelated asset depicts a rustic bamboo fence gate, featuring\
+    \ two vertical light brown posts supporting a darker brown horizontal top bar,\
+    \ with an open central passage and a hint of green at its base."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bamboo Fence Gate texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 940
+storageId: 99b70055-747a-4e01-8cae-518354816136
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.757+00:00
+createdBy: editor
+enabled: true
+name: emerald_block.png
+path: textures/block/schematic/emerald_block.png
+publicData:
+  category: textures
+  description: "A blurry, pixelated square asset displays a block in varying shades\
+    \ of emerald green, suggesting a valuable resource or building material."
+  extension: .png
+  mimeType: image/png
+size: 273
+storageId: c97b99b7-19f5-4a7e-ab0f-d0599c0efe4d
+worldId: '@shared:m'

@@ -1,0 +1,45 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769722078
+  date: 2026-01-29T21:27:58.000+00:00
+_schema: 1.0.0
+blockId: s
+createdAt: 2026-01-29T21:27:58.455+00:00
+enabled: true
+publicData:
+  _id: s
+  description: ""
+  initialStatus: 0
+  modifiers:
+    "0":
+      audio:
+        - enabled: true
+          loop: false
+          path: n:audio/steps/step_stone1.ogg
+          type: steps
+          volume: 1.0
+        - enabled: true
+          loop: false
+          path: n:audio/steps/step_stone2.ogg
+          type: steps
+          volume: 1.0
+        - enabled: true
+          loop: false
+          path: n:audio/steps/step_stone3.ogg
+          type: steps
+          volume: 1.0
+      physics:
+        autoClimbable: true
+        solid: true
+      visibility:
+        rotation:
+          x: 0.0
+          "y": 0.0
+        shape: 1
+        textures:
+          "0":
+            path: n:textures/block/ground/stone.png
+  title: Stone Test
+  type: GROUND
+updatedAt: 2026-01-31T15:48:08.826+00:00
+worldId: '@shared:m'

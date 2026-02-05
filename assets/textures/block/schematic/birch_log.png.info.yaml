@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762129
+  date: 2026-01-30T08:35:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:29.903+00:00
+createdBy: editor
+enabled: true
+name: birch_log.png
+path: textures/block/schematic/birch_log.png
+publicData:
+  category: textures
+  description: "This game asset displays a creamy beige texture adorned with irregular\
+    \ dark brown-gray spots, representing the distinctive bark of a birch log or tree."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 6b8fe2f7-a726-4ae1-bdbf-9d20e3283224
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818690
+  date: 2026-01-31T00:18:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:18:10.991+00:00
+createdBy: AI-Generator
+enabled: true
+name: stripped_birch_wood.png
+path: textures/blocks/stripped_birch_wood.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a light, warm beige and brown, horizontally striped\
+    \ wood texture with faint, darker rectangular details, representing stripped birch\
+    \ wood planks or logs for building in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stripped Birch Wood block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 673
+storageId: a47490d2-46ad-4892-91d6-727b298f9de7
+worldId: '@shared:m'

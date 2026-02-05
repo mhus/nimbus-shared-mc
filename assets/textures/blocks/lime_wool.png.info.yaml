@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812959
+  date: 2026-01-30T22:42:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:42:39.117+00:00
+createdBy: AI-Generator
+enabled: true
+name: lime_wool.png
+path: textures/blocks/lime_wool.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a square, pixelated block with a textured surface\
+    \ in various shades of lime green, representing a lime wool block commonly used\
+    \ for building or crafting in a voxel-style game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Lime Wool block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 838
+storageId: dc47cd31-c857-4fd9-9356-97c169ca9fa5
+worldId: '@shared:m'

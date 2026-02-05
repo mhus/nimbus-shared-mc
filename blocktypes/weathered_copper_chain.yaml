@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821837
+  date: 2026-01-31T01:10:37.000+00:00
+_schema: 1.0.0
+blockId: weathered_copper_chain
+createdAt: 2026-01-31T01:10:37.896+00:00
+enabled: true
+publicData:
+  _id: weathered_copper_chain
+  description: Minecraft Weathered Copper Chain
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/weathered_copper_chain.png
+            transparent: false
+  title: Weathered Copper Chain
+  type: DECORATION
+updatedAt: 2026-01-31T01:10:37.896+00:00
+worldId: '@shared:m'

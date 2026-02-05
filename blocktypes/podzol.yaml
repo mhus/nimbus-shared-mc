@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821637
+  date: 2026-01-31T01:07:17.000+00:00
+_schema: 1.0.0
+blockId: podzol
+createdAt: 2026-01-31T01:07:17.487+00:00
+enabled: true
+publicData:
+  _id: podzol
+  description: Minecraft Podzol
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/podzol.png
+            transparent: false
+  title: Podzol
+  type: GROUND
+updatedAt: 2026-01-31T01:07:17.487+00:00
+worldId: '@shared:m'

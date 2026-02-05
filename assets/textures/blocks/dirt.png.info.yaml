@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810611
+  date: 2026-01-30T22:03:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:03:31.221+00:00
+createdBy: AI-Generator
+enabled: true
+name: dirt.png
+path: textures/blocks/dirt.png
+publicData:
+  author: DALL-E
+  description: "This asset is a repeating seamless texture featuring a grid of reddish-orange\
+    \ square tiles with subtle gradient shading, designed to represent stylized dirt\
+    \ or ground in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dirt block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 796
+storageId: 3be8a394-e1f4-4921-9a1a-06dbb4d700bf
+worldId: '@shared:m'

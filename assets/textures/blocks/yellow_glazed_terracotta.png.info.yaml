@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769821109
+  date: 2026-01-31T00:58:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:58:29.377+00:00
+createdBy: AI-Generator
+enabled: true
+name: yellow_glazed_terracotta.png
+path: textures/blocks/yellow_glazed_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This blurred image depicts a repeating pattern of warm yellow-orange\
+    \ interlocking '7'-shaped elements, suggesting a decorative glazed terracotta\
+    \ building block for a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Yellow Glazed Terracotta block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 619
+storageId: ca840694-d999-4922-9db8-de3bd7eee988
+worldId: '@shared:m'

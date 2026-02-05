@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808855
+  date: 2026-01-30T21:34:15.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:34:15.442+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_nylium.png
+path: textures/blocks/crimson_nylium.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a repeating pattern of soft, reddish-pink\
+    \ squares with lighter, glowing centers, forming a textured surface suitable for\
+    \ a crimson-themed organic block or ground cover."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Nylium block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 919
+storageId: f9d06426-b94b-4a06-b9b8-ef3c62e8579e
+worldId: '@shared:m'

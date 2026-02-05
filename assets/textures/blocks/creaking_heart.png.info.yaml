@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808655
+  date: 2026-01-30T21:30:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:30:55.729+00:00
+createdBy: AI-Generator
+enabled: true
+name: creaking_heart.png
+path: textures/blocks/creaking_heart.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating grid pattern composed of soft, square\
+    \ cells that transition with a gradient from a muted, reddish-orange border to\
+    \ a bright, luminous white center, creating a subtly textured"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Creaking Heart block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 877
+storageId: a03ec1b6-ef70-4df8-b298-6e8e5c23f23b
+worldId: '@shared:m'

@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029220
+  date: 2026-01-21T21:00:20.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:00:20.939+00:00
+createdBy: editor
+enabled: true
+name: bamboo_small_leaves.png
+path: textures/block/tree/bamboo_small_leaves.png
+publicData:
+  category: textures
+  color: "#68735c"
+  description: "The image shows a blurred, pixelated cluster of small, stylized bamboo\
+    \ leaves in various shades of green, set against a gray background. It appears\
+    \ to be a low-resolution texture intended for use as a graphical asset."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 237
+storageId: ac87c1e3-93ef-446a-81a7-c01f6fb84ee8
+worldId: '@shared:m'

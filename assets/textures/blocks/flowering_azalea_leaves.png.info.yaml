@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811187
+  date: 2026-01-30T22:13:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:13:07.640+00:00
+createdBy: AI-Generator
+enabled: true
+name: flowering_azalea_leaves.png
+path: textures/blocks/flowering_azalea_leaves.png
+publicData:
+  author: DALL-E
+  description: "This blurry texture features a repeating pattern of soft light green\
+    \ and pale pink squares, likely intended to represent flowering azalea leaves\
+    \ with a delicate, abstract quality for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Flowering Azalea Leaves block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 951
+storageId: 3f288499-f3a0-4f68-b24c-685c5d70f0c0
+worldId: '@shared:m'

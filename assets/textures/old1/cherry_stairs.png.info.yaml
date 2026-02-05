@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802938
+  date: 2026-01-30T19:55:38.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:38.458+00:00
+createdBy: editor
+enabled: true
+name: cherry_stairs.png
+path: textures/old1/cherry_stairs.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a reddish-brown, blocky staircase\
+    \ or ramp, possibly made of wood, set against a light blue background speckled\
+    \ with bright pink elements resembling cherry blossoms or petals, suggesting an\
+    \ environmental traversal piece."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Stairs texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 986
+storageId: fbd13f04-5a56-4195-b9d1-21e033c87aec
+worldId: '@shared:m'

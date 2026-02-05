@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807038
+  date: 2026-01-30T21:03:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:03:58.416+00:00
+createdBy: AI-Generator
+enabled: true
+name: campfire.png
+path: textures/blocks/campfire.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry reddish-brown game asset, featuring\
+    \ faint, darker grid-like patterns, is identified as a campfire, likely serving\
+    \ as an abstract representation of glowing embers or logs within a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Campfire block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 923
+storageId: 69ed9921-dfce-4478-81ae-464ac09a7eb9
+worldId: '@shared:m'

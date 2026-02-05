@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806247
+  date: 2026-01-30T20:50:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:50:47.796+00:00
+createdBy: AI-Generator
+enabled: true
+name: blue_stained_glass_pane.png
+path: textures/blocks/blue_stained_glass_pane.png
+publicData:
+  author: DALL-E
+  description: "A tileable, symmetrical texture featuring a soft, blurry pattern of\
+    \ light blue and white hues, abstractly representing a decorative blue stained\
+    \ glass pane or glowing translucent block in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Blue Stained Glass Pane block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 894
+storageId: a7cfba82-2790-43f4-854d-7c9ade7625e1
+worldId: '@shared:m'

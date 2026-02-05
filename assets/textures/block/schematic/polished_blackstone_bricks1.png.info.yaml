@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.457+00:00
+createdBy: editor
+enabled: true
+name: polished_blackstone_bricks1.png
+path: textures/block/schematic/polished_blackstone_bricks1.png
+publicData:
+  category: textures
+  description: "This dark grey, tiled texture features smooth, rectangular blocks\
+    \ arranged in a classic brick pattern, representing polished blackstone bricks\
+    \ for in-game construction."
+  extension: .png
+  mimeType: image/png
+size: 255
+storageId: 58e80a7d-771b-47d4-9f32-ff840d4bb530
+worldId: '@shared:m'

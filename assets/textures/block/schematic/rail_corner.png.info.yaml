@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.720+00:00
+createdBy: editor
+enabled: true
+name: rail_corner.png
+path: textures/block/schematic/rail_corner.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a dark grey, L-shaped rail corner with\
+    \ a brown, textured central support, designed to create turns in a track system."
+  extension: .png
+  mimeType: image/png
+size: 305
+storageId: 27d596cf-268d-4380-a79b-3c0923e29ba4
+worldId: '@shared:m'

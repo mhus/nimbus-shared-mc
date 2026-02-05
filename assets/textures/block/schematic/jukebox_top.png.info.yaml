@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.559+00:00
+createdBy: editor
+enabled: true
+name: jukebox_top.png
+path: textures/block/schematic/jukebox_top.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts the top view of a dark grey or black\
+    \ vinyl record with a small white glint on the left and a white record arm or\
+    \ needle on the right, set against a blurry brown background, likely representing\
+    \ the interactive top portion of a jukebox or turntable."
+  extension: .png
+  mimeType: image/png
+size: 331
+storageId: 608925d0-d468-4f2a-a804-e96cee4a3eaf
+worldId: '@shared:m'

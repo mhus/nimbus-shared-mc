@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.894+00:00
+createdBy: editor
+enabled: true
+name: twisting_vines.png
+path: textures/block/schematic/twisting_vines.png
+publicData:
+  category: textures
+  description: "A softly rendered, dark purple twisting vine features multiple lighter\
+    \ purple, almost glowing nodes or leaves, representing an exotic or hazardous\
+    \ plant element."
+  extension: .png
+  mimeType: image/png
+size: 283
+storageId: c5f38d65-aab1-46c9-b78d-9e9b80b6f05f
+worldId: '@shared:m'

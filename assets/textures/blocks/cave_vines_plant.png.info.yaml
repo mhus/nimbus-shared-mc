@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807206
+  date: 2026-01-30T21:06:46.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:06:46.951+00:00
+createdBy: AI-Generator
+enabled: true
+name: cave_vines_plant.png
+path: textures/blocks/cave_vines_plant.png
+publicData:
+  author: DALL-E
+  description: "This blurry, abstract texture depicts horizontal bands of deep red,\
+    \ orange, and muted green, suggestive of cave vines or a subterranean plant element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cave Vines Plant block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 902
+storageId: 94ae0a30-3d97-4c5e-a7eb-bd4b9d05bd97
+worldId: '@shared:m'

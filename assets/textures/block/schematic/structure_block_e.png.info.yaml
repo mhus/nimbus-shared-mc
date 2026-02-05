@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.018+00:00
+createdBy: editor
+enabled: true
+name: structure_block_e.png
+path: textures/block/schematic/structure_block_e.png
+publicData:
+  category: textures
+  description: "This pixel art asset displays two small, white, monochrome icons:\
+    \ an upper one resembling a simple house with a pointed roof, and a lower one\
+    \ depicting a small, four-legged vehicle or creature, both suggesting elements\
+    \ for a structure block's functionality."
+  extension: .png
+  mimeType: image/png
+size: 207
+storageId: 8b355c2e-ac09-40a1-af3a-c0671f0491db
+worldId: '@shared:m'

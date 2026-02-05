@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814822
+  date: 2026-01-30T23:13:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:13:42.363+00:00
+createdBy: AI-Generator
+enabled: true
+name: pink_shulker_box.png
+path: textures/blocks/pink_shulker_box.png
+publicData:
+  author: DALL-E
+  description: "A pixelated, cubic pink shulker box from Minecraft is shown, rendered\
+    \ with varied shades of pink that create a textured appearance, functioning as\
+    \ a portable storage block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pink Shulker Box block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 850
+storageId: 3121abb7-b1d8-4204-bf48-0a9debd4a14a
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.104+00:00
+createdBy: editor
+enabled: true
+name: red_sandstone_top.png
+path: textures/block/schematic/red_sandstone_top.png
+publicData:
+  category: textures
+  description: "This blurry, reddish-orange texture with darker, irregular splotches\
+    \ represents the weathered top surface of a red sandstone block, suitable for\
+    \ desert-themed environments or construction in a game."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: d429f7f1-3116-4829-bbac-030041971d96
+worldId: '@shared:m'

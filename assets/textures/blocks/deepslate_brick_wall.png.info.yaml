@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810193
+  date: 2026-01-30T21:56:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:56:33.419+00:00
+createdBy: AI-Generator
+enabled: true
+name: deepslate_brick_wall.png
+path: textures/blocks/deepslate_brick_wall.png
+publicData:
+  author: DALL-E
+  description: "The image displays a repeating pattern of dark reddish-brown rectangular\
+    \ blocks, arranged in a staggered brick-like formation with subtle shadows defining\
+    \ the individual units, representing a wall texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Deepslate Brick Wall block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 867
+storageId: 9a131d54-5f00-4737-8512-d63a26c3f31e
+worldId: '@shared:m'

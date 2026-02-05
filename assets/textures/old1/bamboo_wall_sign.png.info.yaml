@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802755
+  date: 2026-01-30T19:52:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:35.196+00:00
+createdBy: editor
+enabled: true
+name: bamboo_wall_sign.png
+path: textures/old1/bamboo_wall_sign.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a rustic, rectangular wall sign made of woven bamboo,\
+    \ featuring warm golden-brown hues and a subtle grid-like texture, intended for\
+    \ in-game decoration or information display."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bamboo Wall Sign texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 920
+storageId: 70145a60-0086-4b89-a839-59c51e40f114
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.274+00:00
+createdBy: editor
+enabled: true
+name: iron_ore1.png
+path: textures/block/schematic/iron_ore1.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a brownish-gray rock texture with\
+    \ embedded irregular, reddish-brown patches, representing a block of iron ore\
+    \ ready for mining."
+  extension: .png
+  mimeType: image/png
+size: 340
+storageId: 2898e390-c8de-42c5-9d32-8955a2e7788e
+worldId: '@shared:m'

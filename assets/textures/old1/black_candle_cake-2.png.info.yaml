@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802827
+  date: 2026-01-30T19:53:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:47.995+00:00
+createdBy: editor
+enabled: true
+name: black_candle_cake-2.png
+path: textures/old1/black_candle_cake-2.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset features a stylized black candle with a\
+    \ faint orange-red glow at its core, surrounded by concentric rings of dark to\
+    \ light grey, evoking a magical or special item like a candle on a cake."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Black Candle Cake texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 888
+storageId: 72a163a2-be3e-4bf7-b9f9-2d330e1ae780
+worldId: '@shared:m'

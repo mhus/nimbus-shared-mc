@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819955
+  date: 2026-01-31T00:39:15.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:39:15.488+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_exposed_copper_lantern.png
+path: textures/blocks/waxed_exposed_copper_lantern.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurry, grid-like pattern of coppery-brown tones,\
+    \ representing a waxed exposed copper lantern."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Exposed Copper Lantern block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 943
+storageId: 028bac55-46ac-45d5-9064-862e97849860
+worldId: '@shared:m'

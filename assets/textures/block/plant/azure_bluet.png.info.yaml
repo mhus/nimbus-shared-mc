@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029112
+  date: 2026-01-21T20:58:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:58:32.955+00:00
+createdBy: editor
+enabled: true
+name: azure_bluet.png
+path: textures/block/plant/azure_bluet.png
+publicData:
+  category: textures
+  color: "#bbc8d3"
+  description: "The image shows a small, pixelated cluster of blue flowers with yellow\
+    \ centers and green leaves, likely representing a texture asset. The flowers have\
+    \ a somewhat blurred or low-resolution appearance due to the pixelated style."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 306
+storageId: a418f676-37b7-4e9b-b138-67f84c147633
+worldId: '@shared:m'

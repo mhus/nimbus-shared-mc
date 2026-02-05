@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.713+00:00
+createdBy: editor
+enabled: true
+name: smoker_side.png
+path: textures/block/schematic/smoker_side.png
+publicData:
+  category: textures
+  description: "This blurry, pixelated game asset depicts the side view of a smoker,\
+    \ featuring a warm brown and gray color palette with subtle rectangular shapes\
+    \ that suggest panels or vents on its metallic or brick-like surface."
+  extension: .png
+  mimeType: image/png
+size: 338
+storageId: 5c15efb9-2ec3-4755-a434-b3de2e88a3a2
+worldId: '@shared:m'

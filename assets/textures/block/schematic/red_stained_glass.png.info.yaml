@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.251+00:00
+createdBy: editor
+enabled: true
+name: red_stained_glass.png
+path: textures/block/schematic/red_stained_glass.png
+publicData:
+  category: textures
+  description: "This pixel art game asset displays a central, blurred red shape with\
+    \ a scalloped, gear-like edge, evoking a glowing piece of red stained glass, set\
+    \ on a dark gray tile with four smaller red glowing points in the corners."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: e1747425-dc4e-4c07-a603-bb112856b157
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802864
+  date: 2026-01-30T19:54:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:24.459+00:00
+createdBy: editor
+enabled: true
+name: brown_bed.png
+path: textures/old1/brown_bed.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a brown bed, featuring a reddish-brown\
+    \ mattress area flanked by lighter, beige-toned headboard and footboard sections,\
+    \ designed as a resting place."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brown Bed texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 917
+storageId: 084a2bdf-7947-46c8-821b-653498ad5f85
+worldId: '@shared:m'

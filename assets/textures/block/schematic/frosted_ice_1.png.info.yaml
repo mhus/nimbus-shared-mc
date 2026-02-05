@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.359+00:00
+createdBy: editor
+enabled: true
+name: frosted_ice_1.png
+path: textures/block/schematic/frosted_ice_1.png
+publicData:
+  category: textures
+  description: "A light blue, blurry texture features subtle darker blue-grey diagonal\
+    \ patterns, resembling a frosted ice surface or a cold, slick game environment\
+    \ tile."
+  extension: .png
+  mimeType: image/png
+size: 296
+storageId: 9c106bab-42ea-4f03-b9d2-fb51deaac466
+worldId: '@shared:m'

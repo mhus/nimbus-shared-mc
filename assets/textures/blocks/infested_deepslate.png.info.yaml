@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812378
+  date: 2026-01-30T22:32:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:32:58.387+00:00
+createdBy: AI-Generator
+enabled: true
+name: infested_deepslate.png
+path: textures/blocks/infested_deepslate.png
+publicData:
+  author: DALL-E
+  description: "A blurry, reddish-brown square texture with a faint grid pattern represents\
+    \ an infested deepslate block, suggesting a dense, subterranean stone subtly altered\
+    \ by an unseen presence."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Infested Deepslate block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 739
+storageId: 4723c4fe-6671-4916-99a3-4775553745ba
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821466
+  date: 2026-01-31T01:04:26.000+00:00
+_schema: 1.0.0
+blockId: frosted_ice
+createdAt: 2026-01-31T01:04:26.503+00:00
+enabled: true
+publicData:
+  _id: frosted_ice
+  description: Minecraft Frosted Ice
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/frosted_ice.png
+            transparent: false
+  title: Frosted Ice
+  type: GROUND
+updatedAt: 2026-01-31T01:04:26.503+00:00
+worldId: '@shared:m'

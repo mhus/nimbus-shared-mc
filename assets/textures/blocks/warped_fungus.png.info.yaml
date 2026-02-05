@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819558
+  date: 2026-01-31T00:32:38.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:32:38.223+00:00
+createdBy: AI-Generator
+enabled: true
+name: warped_fungus.png
+path: textures/blocks/warped_fungus.png
+publicData:
+  author: DALL-E
+  description: "This extremely low-resolution, pixelated game asset features a grid-like\
+    \ pattern of blurry squares in soft pink, red, and yellow hues, with faint, star-like\
+    \ blurs arranged in rows"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Warped Fungus block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 925
+storageId: b97c17dc-ad15-4dd4-a52d-0f7b0d4d3566
+worldId: '@shared:m'

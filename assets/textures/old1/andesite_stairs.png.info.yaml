@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802731
+  date: 2026-01-30T19:52:11.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:11.102+00:00
+createdBy: editor
+enabled: true
+name: andesite_stairs.png
+path: textures/old1/andesite_stairs.png
+publicData:
+  author: DALL-E
+  description: "This asset features a blurry, repeating pattern of mottled light and\
+    \ dark gray and beige tones, creating a rough, granular stone texture suitable\
+    \ for crafting in-game stairs or other structural elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Andesite Stairs texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 872
+storageId: 5bfbaae5-9a05-47b7-b630-0806b0cfa1ab
+worldId: '@shared:m'

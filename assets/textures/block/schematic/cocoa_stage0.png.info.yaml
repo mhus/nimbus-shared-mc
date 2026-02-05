@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.880+00:00
+createdBy: editor
+enabled: true
+name: cocoa_stage0.png
+path: textures/block/schematic/cocoa_stage0.png
+publicData:
+  category: textures
+  description: "This blurry game asset displays two dark green, rectangular objects\
+    \ with subtle lighter centers, possibly representing cocoa pods or containers,\
+    \ with a reddish-brown hand interacting with the object on the right, all set\
+    \ against a solid dark green backdrop."
+  extension: .png
+  mimeType: image/png
+size: 261
+storageId: 6f75c7cd-e0de-4276-aa73-ec4485e99379
+worldId: '@shared:m'

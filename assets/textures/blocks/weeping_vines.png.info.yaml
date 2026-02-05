@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820596
+  date: 2026-01-31T00:49:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:49:56.618+00:00
+createdBy: AI-Generator
+enabled: true
+name: weeping_vines.png
+path: textures/blocks/weeping_vines.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset displays a repeating texture of muted olive-green\
+    \ and reddish-brown streaks, abstractly representing weeping vines or tangled\
+    \ foliage, likely for an environmental background or decorative element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weeping Vines block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 913
+storageId: 7c233ef4-ff70-4100-b28d-9167ddce528e
+worldId: '@shared:m'

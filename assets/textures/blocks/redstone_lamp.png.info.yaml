@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816813
+  date: 2026-01-30T23:46:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:46:53.596+00:00
+createdBy: AI-Generator
+enabled: true
+name: redstone_lamp.png
+path: textures/blocks/redstone_lamp.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a dark reddish-brown, block-like\
+    \ texture with a subtle grid pattern and lighter highlights, representing the\
+    \ unlit state of a Redstone Lamp from Minecraft."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Redstone Lamp block (TOP_OFF side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 906
+storageId: bcddc821-5e5f-447f-97c2-1386a2e59716
+worldId: '@shared:m'

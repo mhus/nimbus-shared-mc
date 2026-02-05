@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.682+00:00
+createdBy: editor
+enabled: true
+name: quartz_pillar.png
+path: textures/block/schematic/quartz_pillar.png
+publicData:
+  category: textures
+  description: "This game asset depicts a vertically oriented quartz pillar, featuring\
+    \ subtle light brown and beige stripes that suggest a crystalline or stone texture."
+  extension: .png
+  mimeType: image/png
+size: 284
+storageId: aa959fd3-d827-4210-b25d-6c0713d3ae70
+worldId: '@shared:m'

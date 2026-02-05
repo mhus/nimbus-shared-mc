@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.835+00:00
+createdBy: editor
+enabled: true
+name: empty_armor_slot_shield.png
+path: textures/block/schematic/empty_armor_slot_shield.png
+publicData:
+  category: textures
+  description: "The image displays a solid white, featureless square, intended to\
+    \ represent an empty shield equipment slot within a game's user interface."
+  extension: .png
+  mimeType: image/png
+size: 229
+storageId: e1807120-d66d-44ce-87c3-0705d17ecf1d
+worldId: '@shared:m'

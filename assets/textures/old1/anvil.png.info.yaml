@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802747
+  date: 2026-01-30T19:52:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:27.773+00:00
+createdBy: editor
+enabled: true
+name: anvil.png
+path: textures/old1/anvil.png
+publicData:
+  author: DALL-E
+  description: "A low-resolution, pixelated game asset depicts a dark gray, metallic\
+    \ anvil with a blocky, symmetrical silhouette and subtle highlights, hinting at\
+    \ a sturdy crafting station."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Anvil texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 855
+storageId: fc8512a6-2546-41c9-9685-8a10f320e8a8
+worldId: '@shared:m'

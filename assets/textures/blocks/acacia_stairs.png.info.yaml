@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804447
+  date: 2026-01-30T20:20:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:20:47.041+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_stairs.png
+path: textures/blocks/acacia_stairs.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a blurry, mottled texture in light brown\
+    \ and beige hues, intended to represent acacia wood stairs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 857
+storageId: 484adbc5-85ea-42e3-9f8d-8c0890339afb
+worldId: '@shared:m'

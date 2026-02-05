@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.564+00:00
+createdBy: editor
+enabled: true
+name: netherrack.png
+path: textures/block/schematic/netherrack.png
+publicData:
+  category: textures
+  description: "This asset displays a rough, dark reddish-brown textured surface with\
+    \ glowing red highlights, suggesting a block of fiery, porous stone like Netherrack."
+  extension: .png
+  mimeType: image/png
+size: 270
+storageId: f0afa68c-ef99-44ee-b2e6-81c09995a959
+worldId: '@shared:m'

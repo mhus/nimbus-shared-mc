@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821742
+  date: 2026-01-31T01:09:02.000+00:00
+_schema: 1.0.0
+blockId: spore_blossom
+createdAt: 2026-01-31T01:09:02.623+00:00
+enabled: true
+publicData:
+  _id: spore_blossom
+  description: Minecraft Spore Blossom
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/spore_blossom.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/spore_blossom.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/spore_blossom.png
+            transparent: false
+  title: Spore Blossom
+  type: PLANT
+updatedAt: 2026-01-31T01:09:02.623+00:00
+worldId: '@shared:m'

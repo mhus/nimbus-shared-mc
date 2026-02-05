@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.653+00:00
+createdBy: editor
+enabled: true
+name: orange_tulip.png
+path: textures/block/schematic/orange_tulip.png
+publicData:
+  category: textures
+  description: "A vibrant orange, pixelated tulip bloom sits atop a slender green\
+    \ stem with small leaves, presented as a decorative or collectible floral game\
+    \ asset against a dark green backdrop."
+  extension: .png
+  mimeType: image/png
+size: 262
+storageId: e2d00f78-0461-4af5-bc7e-b1cc49caec6a
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.441+00:00
+createdBy: editor
+enabled: true
+name: spruce_door_bottom.png
+path: textures/block/schematic/spruce_door_bottom.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the bottom half of a spruce wooden door,\
+    \ featuring vertical brown planks and a dark, horizontally placed metal strap\
+    \ with decorative ends."
+  extension: .png
+  mimeType: image/png
+size: 318
+storageId: c68c5d7c-7a7a-4756-acdb-814b8e409a8b
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769821237
+  date: 2026-01-31T01:00:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T01:00:37.655+00:00
+createdBy: AI-Generator
+enabled: true
+name: zombie_head.png
+path: textures/blocks/zombie_head.png
+publicData:
+  author: DALL-E
+  description: "A highly pixelated and blurred game asset presents a grid of warm\
+    \ brown, yellow, and beige squares, likely serving as a placeholder for a zombie\
+    \ head."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Zombie Head block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 899
+storageId: 09bfbb65-7408-4db4-a3c2-42052e659632
+worldId: '@shared:m'

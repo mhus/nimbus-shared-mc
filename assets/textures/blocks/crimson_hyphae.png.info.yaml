@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808835
+  date: 2026-01-30T21:33:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:33:55.394+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_hyphae.png
+path: textures/blocks/crimson_hyphae.png
+publicData:
+  author: DALL-E
+  description: "A blurry, dark crimson texture displays an irregular grid of lighter\
+    \ pink to white glowing spots, suggesting a dense, organic network, perhaps representing\
+    \ fungal hyphae or a pulsating biological surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Hyphae block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 909
+storageId: 5f4281a4-4d4b-4a17-920d-a5ddf2811a51
+worldId: '@shared:m'

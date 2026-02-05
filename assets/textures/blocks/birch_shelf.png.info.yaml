@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805534
+  date: 2026-01-30T20:38:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:38:54.343+00:00
+createdBy: AI-Generator
+enabled: true
+name: birch_shelf.png
+path: textures/blocks/birch_shelf.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating, light orange-brown grid pattern,\
+    \ a blurred texture likely representing birch wood for a shelf or furniture in\
+    \ a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Birch Shelf block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 776
+storageId: 030efee4-bcda-41ba-9b84-4f48ddb0ea7f
+worldId: '@shared:m'

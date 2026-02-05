@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806229
+  date: 2026-01-30T20:50:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:50:29.518+00:00
+createdBy: AI-Generator
+enabled: true
+name: blue_stained_glass.png
+path: textures/blocks/blue_stained_glass.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a shimmering, abstract blue stained glass texture,\
+    \ composed of various shades of blue and white with darker accents, creating a\
+    \ luminous, slightly pixelated appearance."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Blue Stained Glass block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 956
+storageId: 194e9b8a-add3-414a-bf35-f92a4ef6b546
+worldId: '@shared:m'

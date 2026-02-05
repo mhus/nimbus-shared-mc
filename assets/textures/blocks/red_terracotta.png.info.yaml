@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816741
+  date: 2026-01-30T23:45:41.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:45:41.668+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_terracotta.png
+path: textures/blocks/red_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a horizontally ribbed texture in shades of warm\
+    \ orange-red, resembling a stylized terracotta surface, suitable for building\
+    \ materials like roof tiles or walls in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 644
+storageId: e4787d6b-e99d-493a-aa90-309800b456bf
+worldId: '@shared:m'

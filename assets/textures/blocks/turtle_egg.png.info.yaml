@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819330
+  date: 2026-01-31T00:28:50.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:28:50.368+00:00
+createdBy: AI-Generator
+enabled: true
+name: turtle_egg.png
+path: textures/blocks/turtle_egg.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating horizontal striped pattern featuring\
+    \ wide, light green-teal bands with subtle light variations, interspersed with\
+    \ thin brown lines, likely intended as a tileable texture for a game element such\
+    \ as a turtle egg's surface or its environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Turtle Egg block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 734
+storageId: 10e7d20b-68c8-4802-996a-11686a190b03
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802748
+  date: 2026-01-30T19:52:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:28.111+00:00
+createdBy: editor
+enabled: true
+name: bamboo_fence.png
+path: textures/old1/bamboo_fence.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset depicts a bamboo fence texture, featuring vertical\
+    \ segments of muted brown and tan bamboo poles held together by subtle horizontal\
+    \ bindings, suitable for environmental barriers in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bamboo Fence texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 888
+storageId: 4f81f21c-1c0f-4e04-a6b1-d62c2640e613
+worldId: '@shared:m'

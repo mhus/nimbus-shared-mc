@@ -1,0 +1,23 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029017
+  date: 2026-01-21T20:56:57.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:56:57.941+00:00
+createdBy: editor
+enabled: true
+name: red_mushroom.png
+path: textures/block/plant/red_mushroom.png
+publicData:
+  category: textures
+  color: "#664540"
+  description: "The image shows a small, pixelated red mushroom with a tan stem, likely\
+    \ intended as a game asset. Its style is reminiscent of 8-bit graphics."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 293
+storageId: 34e98778-1cb7-43d3-b55c-31b852742bac
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815220
+  date: 2026-01-30T23:20:20.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:20:20.213+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_blackstone_brick_wall.png
+path: textures/blocks/polished_blackstone_brick_wall.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a seamless, dark gray and black polished brick\
+    \ wall texture, featuring rectangular blocks arranged in a traditional staggered\
+    \ pattern with subtle highlights, intended for in-game construction."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Blackstone Brick Wall block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 810
+storageId: fc5cb245-68a4-4e94-b64d-3465b98decb9
+worldId: '@shared:m'

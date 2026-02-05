@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.204+00:00
+createdBy: editor
+enabled: true
+name: ancient_debris_top.png
+path: textures/block/schematic/ancient_debris_top.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts the top surface of an ancient debris\
+    \ block, featuring a dark crimson red background with irregular, roughly rectangular\
+    \ black and dark gray chunks embedded in the center, suggesting a valuable, ore-like\
+    \ material."
+  extension: .png
+  mimeType: image/png
+size: 324
+storageId: 10f961cf-aba7-408c-9373-12ff796817cd
+worldId: '@shared:m'

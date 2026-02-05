@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.087+00:00
+createdBy: editor
+enabled: true
+name: nether_brick_fence_side.png
+path: textures/block/schematic/nether_brick_fence_side.png
+publicData:
+  category: textures
+  description: "This blurry asset depicts a dark reddish-brown nether brick fence\
+    \ side, featuring a central vertical post and horizontal crossbars, typical for\
+    \ a structural fence connection in a game."
+  extension: .png
+  mimeType: image/png
+size: 247
+storageId: e981438c-4cff-4bd8-9a98-27f994f9ab45
+worldId: '@shared:m'

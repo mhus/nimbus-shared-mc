@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.394+00:00
+createdBy: editor
+enabled: true
+name: polished_basalt_top.png
+path: textures/block/schematic/polished_basalt_top.png
+publicData:
+  category: textures
+  description: "This pixelated dark grey and brown game asset depicts a repeating\
+    \ top surface texture for polished basalt, featuring a central light-highlighted\
+    \ octagon surrounded by darker tessellating shapes, ideal for a block or floor\
+    \ tile."
+  extension: .png
+  mimeType: image/png
+size: 276
+storageId: ff246f98-7d8a-447d-8c6e-55e5adc026b9
+worldId: '@shared:m'

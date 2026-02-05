@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812665
+  date: 2026-01-30T22:37:45.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:37:45.422+00:00
+createdBy: AI-Generator
+enabled: true
+name: lightning_rod.png
+path: textures/blocks/lightning_rod.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry and pixelated image displays vertical bands\
+    \ of reddish-brown and beige, abstractly representing a lightning rod game asset\
+    \ despite the lack of clear detail."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Lightning Rod block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 953
+storageId: 4dbca551-6801-4a52-9f2c-e9578ea47877
+worldId: '@shared:m'

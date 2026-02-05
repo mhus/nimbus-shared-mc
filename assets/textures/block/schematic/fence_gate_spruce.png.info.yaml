@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.093+00:00
+createdBy: editor
+enabled: true
+name: fence_gate_spruce.png
+path: textures/block/schematic/fence_gate_spruce.png
+publicData:
+  category: textures
+  description: "A pixel-art spruce wood fence gate, depicted with two dark reddish-brown\
+    \ vertical panels, each featuring horizontal crossbars, designed as an access\
+    \ point within a fence."
+  extension: .png
+  mimeType: image/png
+size: 340
+storageId: 106ea34b-9495-409b-9c6e-64d0a6d3a12d
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.652+00:00
+createdBy: editor
+enabled: true
+name: grass.png
+path: textures/block/schematic/grass.png
+publicData:
+  category: textures
+  description: "This pixel art game asset depicts a small clump of light brown, elongated\
+    \ grass stalks with slight shading against a dark green background, likely for\
+    \ environmental decoration."
+  extension: .png
+  mimeType: image/png
+size: 295
+storageId: e11e9bad-7bbd-4b07-a52b-c007252be358
+worldId: '@shared:m'

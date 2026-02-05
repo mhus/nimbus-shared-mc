@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812320
+  date: 2026-01-30T22:32:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:32:00.636+00:00
+createdBy: AI-Generator
+enabled: true
+name: infested_chiseled_stone_bricks.png
+path: textures/blocks/infested_chiseled_stone_bricks.png
+publicData:
+  author: DALL-E
+  description: "A blurry, light brown texture displays a repeating grid pattern, indicating\
+    \ chiseled stone bricks that the filename specifies are infested for use in a\
+    \ game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Infested Chiseled Stone Bricks block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 743
+storageId: 8164515d-3d23-4feb-b7a0-02ee9f23233d
+worldId: '@shared:m'

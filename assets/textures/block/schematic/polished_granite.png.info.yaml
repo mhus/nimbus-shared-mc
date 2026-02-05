@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762187
+  date: 2026-01-30T08:36:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:27.588+00:00
+createdBy: editor
+enabled: true
+name: polished_granite.png
+path: textures/block/schematic/polished_granite.png
+publicData:
+  category: textures
+  description: "This asset depicts a tiled surface composed of reddish-brown and olive-grey\
+    \ mottled stone blocks, likely representing polished granite flooring or a wall\
+    \ texture with visible grout lines."
+  extension: .png
+  mimeType: image/png
+size: 311
+storageId: 09bf319e-8cb5-451f-82fd-9722effdece7
+worldId: '@shared:m'

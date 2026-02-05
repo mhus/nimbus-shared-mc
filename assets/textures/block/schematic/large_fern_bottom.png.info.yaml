@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.172+00:00
+createdBy: editor
+enabled: true
+name: large_fern_bottom.png
+path: textures/block/schematic/large_fern_bottom.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts the bottom section of a large fern,\
+    \ featuring a dark brown central stem with several pairs of muted brown and tan\
+    \ fronds extending outwards, set against a solid dark green background, serving\
+    \ as an environmental detail or prop."
+  extension: .png
+  mimeType: image/png
+size: 305
+storageId: 85d66c56-d000-4834-bbdf-aa5abbdb49db
+worldId: '@shared:m'

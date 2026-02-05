@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.874+00:00
+createdBy: editor
+enabled: true
+name: enchanting_table_top.png
+path: textures/block/schematic/enchanting_table_top.png
+publicData:
+  category: textures
+  description: "This pixelated asset depicts the top of an enchanting table, featuring\
+    \ a prominent dark red cross symbol with a subtle, darker reddish swirl in its\
+    \ center, set against a tiled, light brown background."
+  extension: .png
+  mimeType: image/png
+size: 277
+storageId: 16fd66ad-6ab9-4998-a87f-5cea6377e502
+worldId: '@shared:m'

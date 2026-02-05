@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821551
+  date: 2026-01-31T01:05:51.000+00:00
+_schema: 1.0.0
+blockId: magenta_shulker_box
+createdAt: 2026-01-31T01:05:51.769+00:00
+enabled: true
+publicData:
+  _id: magenta_shulker_box
+  description: Minecraft Magenta Shulker Box
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/block/shulker_box_side_magenta.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/block/shulker_box_top_magenta.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/block/shulker_box_bottom.png
+            transparent: false
+  title: Magenta Shulker Box
+  type: UTILITY
+updatedAt: 2026-01-31T01:05:51.769+00:00
+worldId: '@shared:m'

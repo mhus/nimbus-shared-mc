@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820855
+  date: 2026-01-31T00:54:15.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:54:15.055+00:00
+createdBy: AI-Generator
+enabled: true
+name: white_terracotta.png
+path: textures/blocks/white_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a light beige, almost off-white, textured\
+    \ block or tile with a subtle, repeating grid pattern, intended to represent a\
+    \ white terracotta building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a White Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 732
+storageId: aaccee17-cfb1-4949-a20e-b6b196a4daed
+worldId: '@shared:m'

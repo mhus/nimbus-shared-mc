@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.109+00:00
+createdBy: editor
+enabled: true
+name: fence_jungle.png
+path: textures/block/schematic/fence_jungle.png
+publicData:
+  category: textures
+  description: "This pixelated, vertical brown rectangular asset depicts a segment\
+    \ of a jungle fence post, featuring subtle light and dark brown gradients that\
+    \ suggest wood texture and form a narrow barrier."
+  extension: .png
+  mimeType: image/png
+size: 323
+storageId: 15418600-d8b1-47f7-8add-659965d84848
+worldId: '@shared:m'

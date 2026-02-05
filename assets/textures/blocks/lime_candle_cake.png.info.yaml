@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812772
+  date: 2026-01-30T22:39:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:39:32.249+00:00
+createdBy: AI-Generator
+enabled: true
+name: lime_candle_cake.png
+path: textures/blocks/lime_candle_cake.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry game asset displays a repeating pattern\
+    \ of light green and pale yellow horizontal stripes, abstractly representing a\
+    \ lime-flavored cake possibly adorned with candles."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Lime Candle Cake block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 886
+storageId: f92bdd7b-8d3c-4163-a695-f117bab7155f
+worldId: '@shared:m'

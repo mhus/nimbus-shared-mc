@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.506+00:00
+createdBy: editor
+enabled: true
+name: dark_oak_sapling.png
+path: textures/block/schematic/dark_oak_sapling.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a dark oak sapling with a sturdy\
+    \ dark brown trunk and dense, slightly blurred teal-green foliage, representing\
+    \ a young tree ready for growth."
+  extension: .png
+  mimeType: image/png
+size: 304
+storageId: 7b1b2bb7-d7e7-4246-8d59-7190a55b73c9
+worldId: '@shared:m'

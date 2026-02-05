@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815792
+  date: 2026-01-30T23:29:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:29:52.530+00:00
+createdBy: AI-Generator
+enabled: true
+name: potted_mangrove_propagule.png
+path: textures/blocks/potted_mangrove_propagule.png
+publicData:
+  author: DALL-E
+  description: "The asset displays a highly pixelated and blurred grid of warm orange,\
+    \ brown, and subtle green tones, abstractly representing a potted mangrove propagule."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Potted Mangrove Propagule block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 957
+storageId: 8491a32b-bfd3-4768-bc22-e42dbd4a6c3b
+worldId: '@shared:m'

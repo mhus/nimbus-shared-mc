@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812735
+  date: 2026-01-30T22:38:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:38:55.958+00:00
+createdBy: AI-Generator
+enabled: true
+name: lime_bed.png
+path: textures/blocks/lime_bed.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a soft, tiled bed featuring a repeating pattern\
+    \ of blurred lime green and creamy yellow squares, creating a gentle, grid-like\
+    \ texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Lime Bed block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 868
+storageId: caf5438d-ad79-42c8-8231-e5d084a9302a
+worldId: '@shared:m'

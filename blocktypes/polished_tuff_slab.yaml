@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821651
+  date: 2026-01-31T01:07:31.000+00:00
+_schema: 1.0.0
+blockId: polished_tuff_slab
+createdAt: 2026-01-31T01:07:31.586+00:00
+enabled: true
+publicData:
+  _id: polished_tuff_slab
+  description: Minecraft Polished Tuff Slab
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/polished_tuff_slab.png
+            transparent: false
+  title: Polished Tuff Slab
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:07:31.586+00:00
+worldId: '@shared:m'

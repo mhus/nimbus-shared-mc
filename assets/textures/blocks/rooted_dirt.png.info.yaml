@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817100
+  date: 2026-01-30T23:51:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:51:40.399+00:00
+createdBy: AI-Generator
+enabled: true
+name: rooted_dirt.png
+path: textures/blocks/rooted_dirt.png
+publicData:
+  author: DALL-E
+  description: "This low-resolution game asset features a grid of blurry, light yellowish-green\
+    \ square-like elements against a reddish-brown background, suggesting a stylized\
+    \ rooted dirt block or textured ground tile."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Rooted Dirt block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 949
+storageId: 53d6ac5c-8a7b-44e2-9202-688b4e6659f2
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.157+00:00
+createdBy: editor
+enabled: true
+name: iron_bars.png
+path: textures/block/schematic/iron_bars.png
+publicData:
+  category: textures
+  description: "This pixel-art asset depicts dark grey vertical bars interconnected\
+    \ by thinner horizontal segments against a dark green background, forming a simple\
+    \ iron fence or grate."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: d6edbe3e-3a61-487c-bee3-27c3cc51172f
+worldId: '@shared:m'

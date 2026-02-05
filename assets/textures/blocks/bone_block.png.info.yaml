@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806328
+  date: 2026-01-30T20:52:08.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:52:08.474+00:00
+createdBy: AI-Generator
+enabled: true
+name: bone_block.png
+path: textures/blocks/bone_block.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a square block texture, primarily\
+    \ in shades of beige and light brown, suggesting a solid bone material block used\
+    \ for construction or decoration within a game world."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bone Block block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 933
+storageId: da884253-4d9e-4c64-a8ef-d53edc897234
+worldId: '@shared:m'

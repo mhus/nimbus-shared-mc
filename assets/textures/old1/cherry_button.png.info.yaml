@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802914
+  date: 2026-01-30T19:55:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:14.220+00:00
+createdBy: editor
+enabled: true
+name: cherry_button.png
+path: textures/old1/cherry_button.png
+publicData:
+  author: DALL-E
+  description: "This extremely pixelated and blurry image presents a repeating grid-like\
+    \ pattern of abstract red and green splotches against a light beige background,\
+    \ likely serving as a texture or detail for a game element such as a 'cherry button',\
+    \ though no distinct cherry or button shape is visible."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Button texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 990
+storageId: 0385a5a0-d002-4772-8b2b-00cc7c3dfa7a
+worldId: '@shared:m'

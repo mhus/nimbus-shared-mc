@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.458+00:00
+createdBy: editor
+enabled: true
+name: diamond_ore.png
+path: textures/block/schematic/diamond_ore.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts bright, angular light blue diamond\
+    \ crystals embedded within a textured brown rock, representing a valuable ore\
+    \ resource to be mined."
+  extension: .png
+  mimeType: image/png
+size: 345
+storageId: ca500329-0f55-434b-a228-a14d45cf3db1
+worldId: '@shared:m'

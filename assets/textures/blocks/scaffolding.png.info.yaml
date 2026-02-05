@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817233
+  date: 2026-01-30T23:53:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:53:53.287+00:00
+createdBy: AI-Generator
+enabled: true
+name: scaffolding.png
+path: textures/blocks/scaffolding.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry image displays a grid-like pattern\
+    \ of soft-edged squares in vibrant reds, oranges, and light greens, abstractly\
+    \ representing a glowing or out-of-focus scaffolding structure"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Scaffolding block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 979
+storageId: 536249ab-4f8a-4e52-8aa3-27b5788ed54d
+worldId: '@shared:m'

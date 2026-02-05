@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808735
+  date: 2026-01-30T21:32:15.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:32:15.402+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_door.png
+path: textures/blocks/crimson_door.png
+publicData:
+  author: DALL-E
+  description: "A vivid crimson surface presents a grid of softly illuminated rectangular\
+    \ panels, creating a textured appearance suitable for a large, imposing door."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Door block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 607
+storageId: 63265670-34ac-4dab-a468-73124ee5ae60
+worldId: '@shared:m'

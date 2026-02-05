@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809942
+  date: 2026-01-30T21:52:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:52:22.021+00:00
+createdBy: AI-Generator
+enabled: true
+name: dead_fire_coral_wall_fan.png
+path: textures/blocks/dead_fire_coral_wall_fan.png
+publicData:
+  author: DALL-E
+  description: "The asset portrays a faded, fan-shaped dead fire coral in muted peachy-orange\
+    \ and light cream hues, serving as an environmental detail for an underwater game\
+    \ scene."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dead Fire Coral Wall Fan block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 781
+storageId: 1741dbcd-856a-4c71-a807-234303c46a49
+worldId: '@shared:m'

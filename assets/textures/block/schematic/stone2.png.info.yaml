@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.111+00:00
+createdBy: editor
+enabled: true
+name: stone2.png
+path: textures/block/schematic/stone2.png
+publicData:
+  category: textures
+  description: "This asset displays a repeating pattern of rectangular, slightly blurred,\
+    \ taupe-brown blocks, forming a simple stone wall or ground texture."
+  extension: .png
+  mimeType: image/png
+size: 270
+storageId: 67f2ac9d-eb3d-41a1-bbb2-e4649d0b70a0
+worldId: '@shared:m'

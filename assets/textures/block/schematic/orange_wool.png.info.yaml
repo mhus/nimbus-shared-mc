@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.686+00:00
+createdBy: editor
+enabled: true
+name: orange_wool.png
+path: textures/block/schematic/orange_wool.png
+publicData:
+  category: textures
+  description: "This pixel art asset displays a square block of orange-brown wool,\
+    \ featuring a subtle, repeating woven texture created by variations in dark and\
+    \ light orange hues."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: e5484f49-3e8c-4e4a-b50e-79f4026721ca
+worldId: '@shared:m'

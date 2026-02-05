@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820672
+  date: 2026-01-31T00:51:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:51:12.486+00:00
+createdBy: AI-Generator
+enabled: true
+name: white_bed.png
+path: textures/blocks/white_bed.png
+publicData:
+  author: DALL-E
+  description: "The provided image is completely blurred and indistinct, making it\
+    \ impossible to describe the visual appearance, colors, shapes, or purpose of\
+    \ any game asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a White Bed block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 580
+storageId: 56451f73-e53f-4a2d-9696-cc9f663da2c8
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.131+00:00
+createdBy: editor
+enabled: true
+name: activator_rail_on_e.png
+path: textures/block/schematic/activator_rail_on_e.png
+publicData:
+  category: textures
+  description: "This image displays a glowing red activator rail segment, featuring\
+    \ two central outward-pointing arrow shapes and vertical end bars, indicating\
+    \ its active and powered state as an edge piece of a larger rail system."
+  extension: .png
+  mimeType: image/png
+size: 180
+storageId: a524dc03-5987-4a7b-ac57-ac683c9fc634
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809739
+  date: 2026-01-30T21:48:59.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:48:59.899+00:00
+createdBy: AI-Generator
+enabled: true
+name: dead_brain_coral_fan.png
+path: textures/blocks/dead_brain_coral_fan.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset, intended to represent a dead brain coral fan,\
+    \ displays a soft gradient of pinks and light yellows in an indistinct, repeating\
+    \ square pattern."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dead Brain Coral Fan block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 897
+storageId: df00c19b-a343-4348-8fc7-132f3150d678
+worldId: '@shared:m'

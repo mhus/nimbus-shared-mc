@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805727
+  date: 2026-01-30T20:42:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:42:07.781+00:00
+createdBy: AI-Generator
+enabled: true
+name: black_candle_cake.png
+path: textures/blocks/black_candle_cake.png
+publicData:
+  author: DALL-E
+  description: "This extremely low-resolution, pixelated image displays a repeating\
+    \ pattern of indistinct dark brown or grey diamond-like shapes on a white background,\
+    \ making it impossible to discern specific details of a black candle cake"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Black Candle Cake block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 753
+storageId: 8ddc638b-009d-4421-a257-3ab82be58e7d
+worldId: '@shared:m'

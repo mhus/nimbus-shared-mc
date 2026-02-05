@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.228+00:00
+createdBy: editor
+enabled: true
+name: chiseled_polished_blackstone_bricks.png
+path: textures/block/schematic/chiseled_polished_blackstone_bricks.png
+publicData:
+  category: textures
+  description: "The image displays a dark, pixelated game block textured with polished\
+    \ blackstone bricks, featuring a central chiseled design that resembles two square\
+    \ indentations, suggesting a decorative building material."
+  extension: .png
+  mimeType: image/png
+size: 266
+storageId: 4ff4b641-141a-4350-aafe-56af66715d34
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804466
+  date: 2026-01-30T20:21:06.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:21:06.219+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_trapdoor.png
+path: textures/blocks/acacia_trapdoor.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts an acacia wood trapdoor, featuring\
+    \ a warm gradient from reddish-orange to golden-brown, with a grid pattern of\
+    \ lighter squares representing planks and a darker central area suggesting a handle\
+    \ or hinge."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Trapdoor block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 900
+storageId: 698e8c06-4a61-42b2-a8b9-f40d4d550b00
+worldId: '@shared:m'

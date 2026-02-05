@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.656+00:00
+createdBy: editor
+enabled: true
+name: granite1.png
+path: textures/block/schematic/granite1.png
+publicData:
+  category: textures
+  description: "This tileable game asset features a mottled, rough-textured surface\
+    \ composed of irregular, blocky shapes in shades of reddish-brown, dark grey,\
+    \ and muted beige, designed to represent a natural granite or stone material."
+  extension: .png
+  mimeType: image/png
+size: 325
+storageId: f1f9ff79-faa9-4acf-8256-e46900646df1
+worldId: '@shared:m'

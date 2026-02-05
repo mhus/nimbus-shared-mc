@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.402+00:00
+createdBy: editor
+enabled: true
+name: detector_rail_on_e.png
+path: textures/block/schematic/detector_rail_on_e.png
+publicData:
+  category: textures
+  description: "The image displays a dark, almost black background with several soft,\
+    \ blurry red glows, suggesting the activated state of a detector rail."
+  extension: .png
+  mimeType: image/png
+size: 171
+storageId: 49363382-7b1e-405d-aa6e-30f50c60b36c
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802828
+  date: 2026-01-30T19:53:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:48.156+00:00
+createdBy: editor
+enabled: true
+name: black_carpet-1.png
+path: textures/old1/black_carpet-1.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a dark grey to black textured carpet, featuring\
+    \ a subtle grid pattern of tiny lighter dots, suitable for flooring or decorative\
+    \ elements in a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Black Carpet texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 792
+storageId: 05b1d4f5-1ed5-4860-b48b-f15b1a957677
+worldId: '@shared:m'

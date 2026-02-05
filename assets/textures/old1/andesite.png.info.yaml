@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802747
+  date: 2026-01-30T19:52:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:27.519+00:00
+createdBy: editor
+enabled: true
+name: andesite.png
+path: textures/old1/andesite.png
+publicData:
+  author: DALL-E
+  description: "This small, pixelated game asset displays a mottled texture of varying\
+    \ shades of grey and off-white, suggesting a coarse, natural stone surface like\
+    \ andesite rock, suitable for environmental blocks or building materials."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Andesite texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 899
+storageId: 47c25197-c399-4c29-84d0-8da603af919f
+worldId: '@shared:m'

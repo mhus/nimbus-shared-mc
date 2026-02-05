@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.801+00:00
+createdBy: editor
+enabled: true
+name: gray_wool.png
+path: textures/block/schematic/gray_wool.png
+publicData:
+  category: textures
+  description: "A repeating texture depicts muted dark reddish-gray wool, featuring\
+    \ scattered lighter pinkish-brown specks that create a soft, slightly fuzzy appearance\
+    \ suitable for a game material."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 47716d75-1c57-4ec8-b188-a67ab8492e61
+worldId: '@shared:m'

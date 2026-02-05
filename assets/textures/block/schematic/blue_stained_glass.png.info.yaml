@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.505+00:00
+createdBy: editor
+enabled: true
+name: blue_stained_glass.png
+path: textures/block/schematic/blue_stained_glass.png
+publicData:
+  category: textures
+  description: "A pixelated blue stained glass panel, framed in dark grey, features\
+    \ small luminous corner details, likely used as a decorative window element or\
+    \ building tile in a game."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: 05d0e327-3e19-464f-b745-03efe21a2340
+worldId: '@shared:m'

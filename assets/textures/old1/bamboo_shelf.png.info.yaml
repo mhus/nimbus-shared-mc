@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802754
+  date: 2026-01-30T19:52:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:34.912+00:00
+createdBy: editor
+enabled: true
+name: bamboo_shelf.png
+path: textures/old1/bamboo_shelf.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a simple, rectangular light brown bamboo shelf\
+    \ with multiple horizontal tiers, designed for storing items in a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bamboo Shelf texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 848
+storageId: 3bd38220-e974-4ace-a8ae-e0dbf59a55a7
+worldId: '@shared:m'

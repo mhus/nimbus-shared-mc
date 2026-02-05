@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811551
+  date: 2026-01-30T22:19:11.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:19:11.399+00:00
+createdBy: AI-Generator
+enabled: true
+name: gray_bed.png
+path: textures/blocks/gray_bed.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry image displays a grid pattern of light beige\
+    \ and gray squares, appearing as a highly pixelated or placeholder visual for\
+    \ a game asset, possibly intended to be a gray bed."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gray Bed block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 701
+storageId: 42fff146-df80-41f6-90a9-cd6ff8fc36f4
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818251
+  date: 2026-01-31T00:10:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:10:51.454+00:00
+createdBy: AI-Generator
+enabled: true
+name: spruce_shelf.png
+path: textures/blocks/spruce_shelf.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset features a small, rectangular sprite or\
+    \ texture in various shades of muted green, displaying a subtle, repeating pattern\
+    \ that suggests a rough wood grain or a simple, textured surface, likely representing\
+    \ a spruce wood shelf."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Spruce Shelf block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 848
+storageId: 211e9848-2891-4b4f-8c9f-d24925f1c2b0
+worldId: '@shared:m'

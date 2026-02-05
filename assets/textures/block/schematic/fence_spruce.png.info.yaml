@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.146+00:00
+createdBy: editor
+enabled: true
+name: fence_spruce.png
+path: textures/block/schematic/fence_spruce.png
+publicData:
+  category: textures
+  description: "This game asset depicts a dark brown, textured spruce wood fence segment,\
+    \ featuring a central vertical line and subtle horizontal grain, designed for\
+    \ constructing boundaries."
+  extension: .png
+  mimeType: image/png
+size: 339
+storageId: 36b629bf-92fc-421e-a970-0efe2f2dc215
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:36:22.317+00:00
+createdBy: editor
+enabled: true
+name: item_frame_border.png
+path: textures/block/schematic/item_frame_border.png
+publicData:
+  category: textures
+  description: "A pixelated UI element features a dark brown recessed square slot\
+    \ set against a light brown wooden plank background, encircled by a bright green\
+    \ square border, suggesting an item frame or a selected inventory slot."
+  extension: .png
+  mimeType: image/png
+size: 1907
+storageId: c468247a-1dc0-452e-9c80-44337c2c3e66
+worldId: '@shared:m'

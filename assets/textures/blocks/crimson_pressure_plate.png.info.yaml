@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808892
+  date: 2026-01-30T21:34:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:34:52.276+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_pressure_plate.png
+path: textures/blocks/crimson_pressure_plate.png
+publicData:
+  author: DALL-E
+  description: "A vibrant crimson pressure plate asset is depicted, featuring a repeating\
+    \ pattern of soft, rounded depressions and highlights that give it a padded, textured\
+    \ appearance, suggesting an interactive surface ready for activation."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Pressure Plate block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 785
+storageId: d6048f5b-da47-41a3-a459-d7bdf1805f17
+worldId: '@shared:m'

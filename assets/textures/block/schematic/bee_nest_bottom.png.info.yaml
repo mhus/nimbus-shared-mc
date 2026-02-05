@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:33:52.552+00:00
+createdBy: editor
+enabled: true
+name: bee_nest_bottom.png
+path: textures/block/schematic/bee_nest_bottom.png
+publicData:
+  category: textures
+  description: "A stylized game asset depicting the bottom of a bee nest, it features\
+    \ concentric squares in varying shades of brown and golden-orange that create\
+    \ a sense of recessed depth or a textured wooden surface."
+  extension: .png
+  mimeType: image/png
+size: 1901
+storageId: 7a3ed181-f036-45a2-9173-64e546d0dc64
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.826+00:00
+createdBy: editor
+enabled: true
+name: empty_armor_slot_leggings.png
+path: textures/block/schematic/empty_armor_slot_leggings.png
+publicData:
+  category: textures
+  description: "The asset displays a solid white rectangle with no discernible features,\
+    \ serving as a blank visual representation for an empty armor slot designated\
+    \ for leggings within a game's user interface."
+  extension: .png
+  mimeType: image/png
+size: 214
+storageId: 48a264c0-dfe8-49e7-ae82-26db056880c7
+worldId: '@shared:m'

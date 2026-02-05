@@ -1,0 +1,18 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.959+00:00
+createdBy: editor
+enabled: true
+name: structure_block_data_e.png.mcmeta
+path: textures/block/schematic/structure_block_data_e.png.mcmeta
+publicData:
+  category: textures
+  extension: .mcmeta
+  mimeType: application/octet_stream
+size: 167
+storageId: 8d8fb40e-f351-4c22-a81c-541970b9d89a
+worldId: '@shared:m'

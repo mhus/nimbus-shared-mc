@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.765+00:00
+createdBy: editor
+enabled: true
+name: light_gray_stained_glass.png
+path: textures/block/schematic/light_gray_stained_glass.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a light gray stained glass block,\
+    \ featuring a solid light gray central panel with slightly irregular edges, framed\
+    \ by a darker gray border accented by small, lighter corner details."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: 8c2cb32a-8347-41bc-ac99-6e00ba74d585
+worldId: '@shared:m'

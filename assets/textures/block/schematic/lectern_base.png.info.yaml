@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.305+00:00
+createdBy: editor
+enabled: true
+name: lectern_base.png
+path: textures/block/schematic/lectern_base.png
+publicData:
+  category: textures
+  description: "A blurred game asset shows a brown, wood-textured surface forming\
+    \ the base of a lectern, accented with a distinct, blurred red rectangular element\
+    \ at its bottom, possibly representing a carpet or decorative fabric."
+  extension: .png
+  mimeType: image/png
+size: 289
+storageId: 6aed4691-e268-4b0a-a304-b1ad92c6c728
+worldId: '@shared:m'

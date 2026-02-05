@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.422+00:00
+createdBy: editor
+enabled: true
+name: furnace_front_on.png
+path: textures/block/schematic/furnace_front_on.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a front-on view of a rectangular furnace\
+    \ with a dark grey stone casing, featuring a central opening intensely glowing\
+    \ with vibrant red and orange flames, indicating active operation and heat."
+  extension: .png
+  mimeType: image/png
+size: 375
+storageId: 3162c62a-dc4a-4a80-8e1e-25dccdc5224b
+worldId: '@shared:m'

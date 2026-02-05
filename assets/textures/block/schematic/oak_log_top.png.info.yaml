@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.971+00:00
+createdBy: editor
+enabled: true
+name: oak_log_top.png
+path: textures/block/schematic/oak_log_top.png
+publicData:
+  category: textures
+  description: "This blurry, square game asset depicts the top surface of an oak log,\
+    \ featuring various shades of brown and tan with a faintly visible darker grid\
+    \ pattern, suggesting a stylized wood grain."
+  extension: .png
+  mimeType: image/png
+size: 294
+storageId: 2cc59698-23b0-49e5-8c80-88db5dba2a3d
+worldId: '@shared:m'

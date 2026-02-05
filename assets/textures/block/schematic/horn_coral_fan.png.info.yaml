@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.088+00:00
+createdBy: editor
+enabled: true
+name: horn_coral_fan.png
+path: textures/block/schematic/horn_coral_fan.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a vibrant, yellowish-orange fan-like\
+    \ coral with an irregular, branching texture, set against a dark green background,\
+    \ suitable for an underwater game environment."
+  extension: .png
+  mimeType: image/png
+size: 260
+storageId: 8b4f9063-e0d1-4db7-82c6-c07507fbbda9
+worldId: '@shared:m'

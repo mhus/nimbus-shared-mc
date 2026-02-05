@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807085
+  date: 2026-01-30T21:04:45.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:04:45.774+00:00
+createdBy: AI-Generator
+enabled: true
+name: candle_cake.png
+path: textures/blocks/candle_cake.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a blurred, horizontally striped gradient\
+    \ in soft cream and pinkish-brown hues, abstractly suggesting a warm glow or layered\
+    \ texture suitable for a candle or cake."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Candle Cake block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 773
+storageId: b7a8ddcb-08d7-4eec-b515-4c2968c975f1
+worldId: '@shared:m'

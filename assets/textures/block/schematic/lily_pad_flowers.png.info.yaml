@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.971+00:00
+createdBy: editor
+enabled: true
+name: lily_pad_flowers.png
+path: textures/block/schematic/lily_pad_flowers.png
+publicData:
+  category: textures
+  description: "This pixel art game asset displays a vertical stack featuring a purple\
+    \ flower with a yellow center at the top, followed by a black line, a pink rectangular\
+    \ block, another black line, and"
+  extension: .png
+  mimeType: image/png
+size: 301
+storageId: 7ee1534b-c57e-4bb8-bcc0-616d92b32d88
+worldId: '@shared:m'

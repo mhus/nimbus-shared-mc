@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816478
+  date: 2026-01-30T23:41:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:41:18.876+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_glazed_terracotta.png
+path: textures/blocks/red_glazed_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a repeating geometric pattern of brighter,\
+    \ peach-toned square motifs on a reddish-orange background, representing a glazed\
+    \ terracotta block or tile with a distinct, embossed appearance."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Glazed Terracotta block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 900
+storageId: dfb1bb2d-dc7f-4dcb-9cc8-11ab798db157
+worldId: '@shared:m'

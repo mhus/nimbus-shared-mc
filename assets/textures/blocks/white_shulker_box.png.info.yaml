@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820792
+  date: 2026-01-31T00:53:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:53:12.316+00:00
+createdBy: AI-Generator
+enabled: true
+name: white_shulker_box.png
+path: textures/blocks/white_shulker_box.png
+publicData:
+  author: DALL-E
+  description: "A white shulker box, a block-like storage container from Minecraft,\
+    \ features a segmented, textured surface in shades of white and light gray, designed\
+    \ to open like a clam shell."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a White Shulker Box block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 617
+storageId: e763d12d-d589-48aa-b16e-a36c94d2ec4b
+worldId: '@shared:m'

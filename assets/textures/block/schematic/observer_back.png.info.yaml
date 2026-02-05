@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.186+00:00
+createdBy: editor
+enabled: true
+name: observer_back.png
+path: textures/block/schematic/observer_back.png
+publicData:
+  category: textures
+  description: "This blurry game asset depicts the dark grey back panel of an observer\
+    \ device, featuring three prominent red square buttons or indicators and a single\
+    \ lighter, rectangular switch, set against a textured light grey background."
+  extension: .png
+  mimeType: image/png
+size: 318
+storageId: ea249ee8-6cd2-41c3-adf8-dd1654d0f36e
+worldId: '@shared:m'

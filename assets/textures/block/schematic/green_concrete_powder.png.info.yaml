@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.813+00:00
+createdBy: editor
+enabled: true
+name: green_concrete_powder.png
+path: textures/block/schematic/green_concrete_powder.png
+publicData:
+  category: textures
+  description: "This game asset features a deep, slightly mottled forest green texture\
+    \ with subtle variations in shade, representing green concrete powder."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: 5bdb9321-987b-4ad6-b0b4-c74f20c0b21b
+worldId: '@shared:m'

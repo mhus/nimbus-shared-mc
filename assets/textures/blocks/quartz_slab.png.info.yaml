@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816226
+  date: 2026-01-30T23:37:06.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:37:06.839+00:00
+createdBy: AI-Generator
+enabled: true
+name: quartz_slab.png
+path: textures/blocks/quartz_slab.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a mottled, rough-textured quartz\
+    \ slab, featuring a blend of light pinks, reds, browns, and whites, intended as\
+    \ a building or decorative block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Quartz Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 790
+storageId: 48d0c483-0fb2-4e79-a311-c47896deb80e
+worldId: '@shared:m'

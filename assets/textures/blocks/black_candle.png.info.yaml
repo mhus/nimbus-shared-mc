@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805704
+  date: 2026-01-30T20:41:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:41:44.978+00:00
+createdBy: AI-Generator
+enabled: true
+name: black_candle.png
+path: textures/blocks/black_candle.png
+publicData:
+  author: DALL-E
+  description: "This abstract pixel art asset, representing a black candle, features\
+    \ a repeating grid pattern of dark grey squares separated by glowing white lines."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Black Candle block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 907
+storageId: 877c67a9-b324-4c75-bd64-917f46f263c0
+worldId: '@shared:m'

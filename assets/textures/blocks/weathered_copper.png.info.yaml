@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820312
+  date: 2026-01-31T00:45:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:45:12.659+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_copper.png
+path: textures/blocks/weathered_copper.png
+publicData:
+  author: DALL-E
+  description: "This small, blurry texture features a warm reddish-brown hue with\
+    \ subtle darker specks, representing a weathered copper material suitable for\
+    \ architectural elements or aged metal surfaces in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Copper block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 856
+storageId: 20ebe1f4-c1d2-402b-bce6-41cd72c3d90a
+worldId: '@shared:m'

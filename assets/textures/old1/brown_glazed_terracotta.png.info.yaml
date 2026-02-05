@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802870
+  date: 2026-01-30T19:54:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:30.553+00:00
+createdBy: editor
+enabled: true
+name: brown_glazed_terracotta.png
+path: textures/old1/brown_glazed_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating pattern of warm brown and orange glazed\
+    \ terracotta, appearing as a textured building block or decorative tile for a\
+    \ game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brown Glazed Terracotta texture for high\
+      \ quality game development, designed for an overhead view. The texture must\
+      \ be seamless and tileable, ensuring it can be used as a repeating background\
+      \ in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 894
+storageId: 11925b76-3e72-458e-a602-2485d8d5ded5
+worldId: '@shared:m'

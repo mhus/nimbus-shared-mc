@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802914
+  date: 2026-01-30T19:55:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:14.171+00:00
+createdBy: editor
+enabled: true
+name: chain_command_block.png
+path: textures/old1/chain_command_block.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset displays a mottled pattern of cool\
+    \ blues and greys interspersed with warm pinks and beiges, likely representing\
+    \ the distinct texture for a chain command block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Chain Command Block texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 967
+storageId: ff56ab51-7dbd-45be-8316-1176ae836956
+worldId: '@shared:m'

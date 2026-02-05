@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.231+00:00
+createdBy: editor
+enabled: true
+name: composter_side.png
+path: textures/block/schematic/composter_side.png
+publicData:
+  category: textures
+  description: "This pixel art asset displays a side view of a composter, featuring\
+    \ stacked horizontal brown wooden planks with dark gaps, suggesting a rustic construction."
+  extension: .png
+  mimeType: image/png
+size: 262
+storageId: 5b0b626c-370d-4564-94cb-a5db8bd3420f
+worldId: '@shared:m'

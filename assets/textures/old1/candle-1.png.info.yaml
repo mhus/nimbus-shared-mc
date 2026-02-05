@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802900
+  date: 2026-01-30T19:55:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:00.154+00:00
+createdBy: editor
+enabled: true
+name: candle-1.png
+path: textures/old1/candle-1.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry game asset suggests a lit candle,\
+    \ with a faint, light-colored vertical form topped by a small, warm glow, likely\
+    \ serving as a decorative light source."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Candle texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 960
+storageId: 5228da40-7527-4a10-942f-3a0461f815fa
+worldId: '@shared:m'

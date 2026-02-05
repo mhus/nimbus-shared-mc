@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810275
+  date: 2026-01-30T21:57:55.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:57:55.821+00:00
+createdBy: AI-Generator
+enabled: true
+name: deepslate_diamond_ore.png
+path: textures/blocks/deepslate_diamond_ore.png
+publicData:
+  author: DALL-E
+  description: "This game asset, identified as deepslate diamond ore, appears as a\
+    \ highly pixelated and blurry reddish-brown square with a faint grid pattern and\
+    \ subtle highlights, likely representing the dark, textured"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Deepslate Diamond Ore block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 896
+storageId: 721e0dc2-212f-4e80-aac6-10e4565d58b0
+worldId: '@shared:m'

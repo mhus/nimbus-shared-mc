@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807965
+  date: 2026-01-30T21:19:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:19:25.135+00:00
+createdBy: AI-Generator
+enabled: true
+name: coal_block.png
+path: textures/blocks/coal_block.png
+publicData:
+  author: DALL-E
+  description: "This blurry asset depicts a dark, mottled grey-brown block with a\
+    \ faint grid-like texture, representing a coal block resource in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Coal Block block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 608
+storageId: 15c5a595-6133-4837-b1c0-ce0d3c26c9c0
+worldId: '@shared:m'

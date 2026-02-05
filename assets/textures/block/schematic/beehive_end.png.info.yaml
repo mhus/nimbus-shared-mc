@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:33:52.614+00:00
+createdBy: editor
+enabled: true
+name: beehive_end.png
+path: textures/block/schematic/beehive_end.png
+publicData:
+  category: textures
+  description: "This blurry, medium-brown rectangular asset with subtle horizontal\
+    \ lines likely depicts a wooden end panel for a beehive structure."
+  extension: .png
+  mimeType: image/png
+size: 1847
+storageId: 24e96add-2e93-4763-9a33-7a12367b4c8e
+worldId: '@shared:m'

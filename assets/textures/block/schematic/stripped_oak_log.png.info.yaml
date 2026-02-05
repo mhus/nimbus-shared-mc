@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.785+00:00
+createdBy: editor
+enabled: true
+name: stripped_oak_log.png
+path: textures/block/schematic/stripped_oak_log.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts the light brown, wood-grained surface\
+    \ of a stripped oak log, featuring subtle vertical lines that suggest its natural\
+    \ texture and form."
+  extension: .png
+  mimeType: image/png
+size: 255
+storageId: 54700589-3eea-40b3-a5e2-e4529210f4e7
+worldId: '@shared:m'

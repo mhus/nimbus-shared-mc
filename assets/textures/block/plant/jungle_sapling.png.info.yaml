@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769028912
+  date: 2026-01-21T20:55:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:55:12.799+00:00
+createdBy: editor
+enabled: true
+name: jungle_sapling.png
+path: textures/block/plant/jungle_sapling.png
+publicData:
+  category: textures
+  color: "#616652"
+  description: "The image shows a pixelated jungle sapling, depicted with a brown\
+    \ trunk and a cluster of green leaves at the top. The style is simplistic and\
+    \ reminiscent of 8-bit graphics."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 338
+storageId: aec7dd4b-f451-459b-b6ab-dbf91c1d1248
+worldId: '@shared:m'

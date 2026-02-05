@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814880
+  date: 2026-01-30T23:14:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:14:40.708+00:00
+createdBy: AI-Generator
+enabled: true
+name: pink_terracotta.png
+path: textures/blocks/pink_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a tileable, rough-textured block or surface in\
+    \ a muted pink-salmon color with subtle reddish-brown mottling, designed to represent\
+    \ a building material like pink terracotta in a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pink Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 898
+storageId: c08c0c06-73fb-4084-b356-b7a388c08975
+worldId: '@shared:m'

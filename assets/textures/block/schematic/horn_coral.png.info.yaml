@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.104+00:00
+createdBy: editor
+enabled: true
+name: horn_coral.png
+path: textures/block/schematic/horn_coral.png
+publicData:
+  category: textures
+  description: "A pixelated, bright golden-yellow horn coral asset displays an irregular,\
+    \ branching, antler-like form, set against a solid dark green background, suitable\
+    \ for an underwater game environment."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 9c46109d-0dff-4190-8d6b-9edbcea4ffe5
+worldId: '@shared:m'

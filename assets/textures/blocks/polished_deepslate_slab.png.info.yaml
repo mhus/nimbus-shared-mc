@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815355
+  date: 2026-01-30T23:22:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:22:35.899+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_deepslate_slab.png
+path: textures/blocks/polished_deepslate_slab.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a repeating pattern of dark reddish-brown, textured\
+    \ stone with subtle lighter circular highlights, representing a polished deepslate\
+    \ slab often used as a building material in games."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Deepslate Slab block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 764
+storageId: 0ae10d13-0c3a-4cdd-9453-e3e225f1044d
+worldId: '@shared:m'

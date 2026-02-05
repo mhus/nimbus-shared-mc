@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.355+00:00
+createdBy: editor
+enabled: true
+name: loom_bottom.png
+path: textures/block/schematic/loom_bottom.png
+publicData:
+  category: textures
+  description: "A simple, pixel-art style, brown rectangular base features four horizontal\
+    \ darker brown lines, likely representing the lower section or foot mechanism\
+    \ of a loom."
+  extension: .png
+  mimeType: image/png
+size: 205
+storageId: d275de9e-df2f-4f24-8814-0500e5d2545e
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802813
+  date: 2026-01-30T19:53:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:33.781+00:00
+createdBy: editor
+enabled: true
+name: birch_log-1.png
+path: textures/old1/birch_log-1.png
+publicData:
+  author: DALL-E
+  description: "This pixelated and blurry game asset features a light brown and tan\
+    \ textured pattern with subtle dark horizontal markings, indicative of a birch\
+    \ log's bark, likely intended for a building block or environmental prop."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Birch Log texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 927
+storageId: 65b10361-0030-494f-bce7-a7c0a9a1edd4
+worldId: '@shared:m'

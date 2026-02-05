@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814023
+  date: 2026-01-30T23:00:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:00:23.658+00:00
+createdBy: AI-Generator
+enabled: true
+name: oxidized_copper_trapdoor.png
+path: textures/blocks/oxidized_copper_trapdoor.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating grid pattern of slightly raised, square-like\
+    \ elements in varying shades of warm brown and orange, serving as a texture for\
+    \ an oxidized copper trapdoor."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oxidized Copper Trapdoor block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 809
+storageId: a6681be3-402f-41c6-b984-c5d8f5f482d2
+worldId: '@shared:m'

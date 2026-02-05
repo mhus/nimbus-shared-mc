@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.236+00:00
+createdBy: editor
+enabled: true
+name: destroy_stage_0.png
+path: textures/block/schematic/destroy_stage_0.png
+publicData:
+  category: textures
+  description: "A small, blurry, pixelated white and light gray glowing shape on a\
+    \ black background, likely representing the initial visual stage of a destruction\
+    \ or impact effect."
+  extension: .png
+  mimeType: image/png
+size: 174
+storageId: 950ecb94-ce4d-4cc0-ae87-b13e89006611
+worldId: '@shared:m'

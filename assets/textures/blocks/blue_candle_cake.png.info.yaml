@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806096
+  date: 2026-01-30T20:48:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:48:16.775+00:00
+createdBy: AI-Generator
+enabled: true
+name: blue_candle_cake.png
+path: textures/blocks/blue_candle_cake.png
+publicData:
+  author: DALL-E
+  description: "The provided image is completely blurred, rendering it impossible\
+    \ to identify any specific game asset, its visual appearance, colors, shapes,\
+    \ or purpose."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Blue Candle Cake block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 767
+storageId: 642ce35b-b7ed-4df8-bce2-afedbf5ac13f
+worldId: '@shared:m'

@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029832
+  date: 2026-01-21T21:10:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:10:32.919+00:00
+createdBy: editor
+enabled: true
+name: oak_leaves.png
+path: textures/block/tree/oak_leaves.png
+publicData:
+  category: textures
+  color: "#aba498"
+  description: "The image shows a pixelated texture of what appears to be oak leaves.\
+    \ The leaves are depicted in varying shades of brown and beige, creating a camouflage-like\
+    \ pattern against a white background."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 283
+storageId: b9666823-933a-4549-9000-cf64e976a91b
+worldId: '@shared:m'

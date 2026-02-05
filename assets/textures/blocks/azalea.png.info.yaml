@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804716
+  date: 2026-01-30T20:25:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:25:16.587+00:00
+createdBy: AI-Generator
+enabled: true
+name: azalea.png
+path: textures/blocks/azalea.png
+publicData:
+  author: DALL-E
+  description: "A small, pixelated game asset displays a grid of blurred squares,\
+    \ presenting soft red and pink gradients in its upper half and darker reds, browns,\
+    \ and golden hues in its lower half, suggesting an abstract texture or icon for\
+    \ a floral element like an azalea."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Azalea block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 909
+storageId: 716fa4f0-16a3-4676-8f41-270730ac1481
+worldId: '@shared:m'

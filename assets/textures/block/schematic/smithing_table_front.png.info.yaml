@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.375+00:00
+createdBy: editor
+enabled: true
+name: smithing_table_front.png
+path: textures/block/schematic/smithing_table_front.png
+publicData:
+  category: textures
+  description: "A pixelated, reddish-brown wooden smithing table is shown, adorned\
+    \ with light blue tool-like shapes and a brown handle, indicating a crafting or\
+    \ upgrade station."
+  extension: .png
+  mimeType: image/png
+size: 292
+storageId: e719b0b8-b2b5-406e-9de9-44c1fb68d700
+worldId: '@shared:m'

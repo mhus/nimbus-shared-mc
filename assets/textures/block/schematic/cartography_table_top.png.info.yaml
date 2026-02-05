@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.590+00:00
+createdBy: editor
+enabled: true
+name: cartography_table_top.png
+path: textures/block/schematic/cartography_table_top.png
+publicData:
+  category: textures
+  description: "This pixel-art asset depicts a segment of a wooden cartography table,\
+    \ featuring a light beige, wrinkled map with red 'X' marks, a small compass or\
+    \ marker, and the corner of a larger world map showing blue oceans and green landmasses."
+  extension: .png
+  mimeType: image/png
+size: 495
+storageId: 2cb96599-62f5-4395-9857-bbb9c943b533
+worldId: '@shared:m'

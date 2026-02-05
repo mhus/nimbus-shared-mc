@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.795+00:00
+createdBy: editor
+enabled: true
+name: spruce_sapling.png
+path: textures/block/schematic/spruce_sapling.png
+publicData:
+  category: textures
+  description: "A small, young spruce sapling features a slender brown trunk topped\
+    \ with dark green, somewhat spiky foliage, representing an early growth stage\
+    \ of a coniferous tree."
+  extension: .png
+  mimeType: image/png
+size: 285
+storageId: 93587f27-b041-470f-bc61-e177f2ba32a1
+worldId: '@shared:m'

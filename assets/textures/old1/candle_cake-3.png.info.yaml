@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802900
+  date: 2026-01-30T19:55:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:00.058+00:00
+createdBy: editor
+enabled: true
+name: candle_cake-3.png
+path: textures/old1/candle_cake-3.png
+publicData:
+  author: DALL-E
+  description: "This extremely pixelated game asset, likely representing a candle\
+    \ for a cake, features a symmetrical, vertical shape composed of brown and tan\
+    \ pixels, with a bright orange-yellow glow emanating from its lower center, contrasted\
+    \ against a soft blue background."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Candle Cake texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 913
+storageId: 61d945e9-cff5-4ee9-9199-75a7eb6eefa5
+worldId: '@shared:m'

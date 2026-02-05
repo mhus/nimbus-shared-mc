@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813946
+  date: 2026-01-30T22:59:06.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:59:06.269+00:00
+createdBy: AI-Generator
+enabled: true
+name: oxidized_copper_chest.png
+path: textures/blocks/oxidized_copper_chest.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset displays a repeating pattern of warm orange-brown\
+    \ hues with soft, glowing highlights, likely serving as a low-resolution texture\
+    \ or icon for an oxidized copper chest."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oxidized Copper Chest block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 888
+storageId: 301b7950-2213-4cf2-a4f1-cd34aa9311ec
+worldId: '@shared:m'

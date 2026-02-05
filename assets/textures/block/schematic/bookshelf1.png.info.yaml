@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.685+00:00
+createdBy: editor
+enabled: true
+name: bookshelf1.png
+path: textures/block/schematic/bookshelf1.png
+publicData:
+  category: textures
+  description: "This asset depicts a rustic two-tiered wooden bookshelf filled with\
+    \ an assortment of colorful books in shades of red, blue, orange, green, and grey,\
+    \ serving as a common decorative or interactive environment element."
+  extension: .png
+  mimeType: image/png
+size: 397
+storageId: f0027788-1988-4ffa-81e9-31fd3304791a
+worldId: '@shared:m'

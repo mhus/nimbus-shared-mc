@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811434
+  date: 2026-01-30T22:17:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:17:14.490+00:00
+createdBy: AI-Generator
+enabled: true
+name: granite_slab.png
+path: textures/blocks/granite_slab.png
+publicData:
+  author: DALL-E
+  description: "This blurry, mottled texture features reddish-brown and dark grey\
+    \ tones, representing a rough granite slab surface suitable for environmental\
+    \ tiling."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Granite Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 772
+storageId: 155b26a9-847b-41c4-ac59-cd8574fb4663
+worldId: '@shared:m'

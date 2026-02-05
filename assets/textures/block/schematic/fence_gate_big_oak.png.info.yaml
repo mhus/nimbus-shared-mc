@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.054+00:00
+createdBy: editor
+enabled: true
+name: fence_gate_big_oak.png
+path: textures/block/schematic/fence_gate_big_oak.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a dark brown, wooden fence gate,\
+    \ composed of two rectangular panels each featuring vertical posts and horizontal\
+    \ rails, designed to provide an entryway through a fence."
+  extension: .png
+  mimeType: image/png
+size: 307
+storageId: 0d082ca8-9c72-4555-bdcf-9a594aa3a24f
+worldId: '@shared:m'

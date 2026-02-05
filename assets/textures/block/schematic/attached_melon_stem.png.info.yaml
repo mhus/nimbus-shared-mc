@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.308+00:00
+createdBy: editor
+enabled: true
+name: attached_melon_stem.png
+path: textures/block/schematic/attached_melon_stem.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a short, curved melon stem in a\
+    \ light yellowish-green hue, emerging from a darker green background, suggesting\
+    \ it's designed to attach to a larger fruit."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 347a1908-fe5d-4008-84ab-0b08e3fd918e
+worldId: '@shared:m'

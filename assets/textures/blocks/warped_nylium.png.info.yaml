@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819619
+  date: 2026-01-31T00:33:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:33:39.416+00:00
+createdBy: AI-Generator
+enabled: true
+name: warped_nylium.png
+path: textures/blocks/warped_nylium.png
+publicData:
+  author: DALL-E
+  description: "This blurred game asset displays a repeating grid pattern composed\
+    \ of soft red and pink tones, accented by brighter magenta glow points, representing\
+    \ a textured block or organic surface, consistent with a 'warped n"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Warped Nylium block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 803
+storageId: 012e4f46-adcf-4863-906f-da17a380fecc
+worldId: '@shared:m'

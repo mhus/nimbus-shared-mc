@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807676
+  date: 2026-01-30T21:14:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:14:36.693+00:00
+createdBy: AI-Generator
+enabled: true
+name: chiseled_copper.png
+path: textures/blocks/chiseled_copper.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating pattern of warm, coppery-brown rectangular\
+    \ segments, each with a subtle gradient suggesting a chiseled or embossed surface,\
+    \ representing a decorative chiseled copper block or panel for in-game construction."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chiseled Copper block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 627
+storageId: d2c7ae75-8d6d-4589-b72a-80c9258925d6
+worldId: '@shared:m'

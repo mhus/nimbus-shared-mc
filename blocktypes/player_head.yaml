@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821636
+  date: 2026-01-31T01:07:16.000+00:00
+_schema: 1.0.0
+blockId: player_head
+createdAt: 2026-01-31T01:07:16.438+00:00
+enabled: true
+publicData:
+  _id: player_head
+  description: Minecraft Player Head
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/player_head.png
+            transparent: false
+  title: Player Head
+  type: DECORATION
+updatedAt: 2026-01-31T01:07:16.438+00:00
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.783+00:00
+createdBy: editor
+enabled: true
+name: emerald_ore1.png
+path: textures/block/schematic/emerald_ore1.png
+publicData:
+  category: textures
+  description: "A pixelated game asset depicts a brown-grey block of rock or stone\
+    \ with three vibrant, faceted emerald-green gems embedded, representing emerald\
+    \ ore."
+  extension: .png
+  mimeType: image/png
+size: 334
+storageId: 5faef269-2d56-47b6-bf92-6010ddb079d6
+worldId: '@shared:m'

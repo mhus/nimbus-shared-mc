@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.531+00:00
+createdBy: editor
+enabled: true
+name: light_blue_glazed_terracotta.png
+path: textures/block/schematic/light_blue_glazed_terracotta.png
+publicData:
+  category: textures
+  description: "This pixel art game asset depicts a light blue glazed terracotta block,\
+    \ featuring a geometric pattern of intersecting diagonal lines and angular shapes\
+    \ in varying shades of blue, suitable for decorative building."
+  extension: .png
+  mimeType: image/png
+size: 221
+storageId: 6c1b6006-0424-42e5-b4e9-fd862b5f8ed7
+worldId: '@shared:m'

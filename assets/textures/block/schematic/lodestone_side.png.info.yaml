@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.266+00:00
+createdBy: editor
+enabled: true
+name: lodestone_side.png
+path: textures/block/schematic/lodestone_side.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts the side of a lodestone block, featuring\
+    \ a central dark, diamond-shaped symbol with four radiating arms against a textured\
+    \ gray-brown stone background, suggesting a directional or magnetic function."
+  extension: .png
+  mimeType: image/png
+size: 315
+storageId: b2aa3fd9-28a7-430e-94b6-e5bc76deefbb
+worldId: '@shared:m'

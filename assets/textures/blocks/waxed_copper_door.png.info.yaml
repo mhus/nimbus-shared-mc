@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819640
+  date: 2026-01-31T00:34:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:34:00.104+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_copper_door.png
+path: textures/blocks/waxed_copper_door.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a smooth, reddish-brown waxed copper door texture\
+    \ with subtle horizontal banding, suggesting a polished or panelled surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Copper Door block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 700
+storageId: 6cf2b843-6071-4354-9bcf-6da60c0e4579
+worldId: '@shared:m'

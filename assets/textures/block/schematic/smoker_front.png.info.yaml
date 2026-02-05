@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.678+00:00
+createdBy: editor
+enabled: true
+name: smoker_front.png
+path: textures/block/schematic/smoker_front.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the front of a brown brick smoker, featuring\
+    \ two dark, rectangular openings stacked vertically."
+  extension: .png
+  mimeType: image/png
+size: 330
+storageId: 05bcfca8-3e54-4fa5-a7bf-e88cd29e79fd
+worldId: '@shared:m'

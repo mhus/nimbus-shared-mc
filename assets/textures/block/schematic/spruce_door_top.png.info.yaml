@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.474+00:00
+createdBy: editor
+enabled: true
+name: spruce_door_top.png
+path: textures/block/schematic/spruce_door_top.png
+publicData:
+  category: textures
+  description: "This pixelated asset depicts the top section of a spruce wooden door,\
+    \ featuring warm brown vertical planks and a dark horizontal metal strap with\
+    \ three small fasteners, likely forming part of a hinge mechanism."
+  extension: .png
+  mimeType: image/png
+size: 312
+storageId: fd5614a6-de92-49ae-bf33-b6cf85119b58
+worldId: '@shared:m'

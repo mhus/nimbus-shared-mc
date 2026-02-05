@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806771
+  date: 2026-01-30T20:59:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:59:31.044+00:00
+createdBy: AI-Generator
+enabled: true
+name: brown_terracotta.png
+path: textures/blocks/brown_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This seamless, tileable texture features a repeating grid of softly\
+    \ shaded brown rectangles, alternating between lighter and darker tones to create\
+    \ a subtle raised or recessed pattern, ideal for a terracotta block, chocolate\
+    \ bar, or tiled surface in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brown Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 773
+storageId: 1981a108-df21-4ce3-923f-16e10be47fd8
+worldId: '@shared:m'

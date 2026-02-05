@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817999
+  date: 2026-01-31T00:06:39.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:06:39.267+00:00
+createdBy: AI-Generator
+enabled: true
+name: soul_torch.png
+path: textures/blocks/soul_torch.png
+publicData:
+  author: DALL-E
+  description: "This small, pixelated 16x16 asset displays a repeating pattern of\
+    \ blurred reddish-orange and yellowish-orange gradients, likely serving as a fiery\
+    \ or glowing texture for a game element such as a \"soul torch.\""
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Soul Torch block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 899
+storageId: 10303ab8-58f0-47d8-877c-55209750e6f4
+worldId: '@shared:m'

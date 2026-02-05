@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.331+00:00
+createdBy: editor
+enabled: true
+name: cake_bottom.png
+path: textures/block/schematic/cake_bottom.png
+publicData:
+  category: textures
+  description: "This blurry game asset depicts a warm brown, somewhat textured rectangular\
+    \ shape, likely representing the bottom layer of a cake or a baked good, framed\
+    \ by a dark green border."
+  extension: .png
+  mimeType: image/png
+size: 268
+storageId: 1e853ed0-6207-4179-b164-7c140c54517b
+worldId: '@shared:m'

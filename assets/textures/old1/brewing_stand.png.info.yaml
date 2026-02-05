@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802864
+  date: 2026-01-30T19:54:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:24.216+00:00
+createdBy: editor
+enabled: true
+name: brewing_stand.png
+path: textures/old1/brewing_stand.png
+publicData:
+  author: DALL-E
+  description: "This pixel art asset depicts a blocky brewing stand, featuring a dark\
+    \ grey stone base, a central vertical rod, and three small bottle-holding arms\
+    \ extending from the top, all rendered with pixelated textures in shades of grey,\
+    \ brown, and subtle reddish accents."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brewing Stand texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 872
+storageId: faa3fce5-9da7-4629-944e-c5ac1fc72f94
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821680
+  date: 2026-01-31T01:08:00.000+00:00
+_schema: 1.0.0
+blockId: purple_candle
+createdAt: 2026-01-31T01:08:00.880+00:00
+enabled: true
+publicData:
+  _id: purple_candle
+  description: Minecraft Purple Candle
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/block/candle/purple_candle.png
+            transparent: false
+  title: Purple Candle
+  type: DECORATION
+updatedAt: 2026-01-31T01:08:00.881+00:00
+worldId: '@shared:m'

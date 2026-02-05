@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802849
+  date: 2026-01-30T19:54:09.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:09.790+00:00
+createdBy: editor
+enabled: true
+name: blue_ice.png
+path: textures/old1/blue_ice.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a seamless, glossy blue ice texture featuring a\
+    \ subtle grid-like pattern of lighter blue and white highlights that suggest translucency\
+    \ and reflectivity, ideal for environmental surfaces or obstacles in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Ice texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 967
+storageId: 95b62a46-26a2-4838-8e9a-86d28821e0eb
+worldId: '@shared:m'

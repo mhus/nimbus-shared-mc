@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.293+00:00
+createdBy: editor
+enabled: true
+name: anvil.png
+path: textures/block/schematic/anvil.png
+publicData:
+  category: textures
+  description: "This image is a heavily blurred, dark gray rectangle with a slight\
+    \ radial blur effect, making it impossible to discern any specific object or game\
+    \ asset."
+  extension: .png
+  mimeType: image/png
+size: 257
+storageId: 995f4461-ecfe-4103-9747-30af1300315a
+worldId: '@shared:m'

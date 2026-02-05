@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814671
+  date: 2026-01-30T23:11:11.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:11:11.430+00:00
+createdBy: AI-Generator
+enabled: true
+name: pink_bed.png
+path: textures/blocks/pink_bed.png
+publicData:
+  author: DALL-E
+  description: "The game asset depicts a pink bed, though it appears as an indistinct,\
+    \ heavily blurred field of light and dark pink colors, lacking any clear shapes\
+    \ or details."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pink Bed block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 878
+storageId: bfab770c-5919-4a13-ad4b-fa3d2f5c4a3a
+worldId: '@shared:m'

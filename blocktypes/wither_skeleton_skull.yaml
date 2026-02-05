@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821854
+  date: 2026-01-31T01:10:54.000+00:00
+_schema: 1.0.0
+blockId: wither_skeleton_skull
+createdAt: 2026-01-31T01:10:54.601+00:00
+enabled: true
+publicData:
+  _id: wither_skeleton_skull
+  description: Minecraft Wither Skeleton Skull
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/wither_skeleton_skull.png
+            transparent: false
+  title: Wither Skeleton Skull
+  type: DECORATION
+updatedAt: 2026-01-31T01:10:54.601+00:00
+worldId: '@shared:m'

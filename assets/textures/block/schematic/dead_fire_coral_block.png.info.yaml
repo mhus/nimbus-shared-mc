@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.957+00:00
+createdBy: editor
+enabled: true
+name: dead_fire_coral_block.png
+path: textures/block/schematic/dead_fire_coral_block.png
+publicData:
+  category: textures
+  description: "A pixelated, muted reddish-brown block displays a rough, irregular\
+    \ surface texture, representing a block of dead fire coral."
+  extension: .png
+  mimeType: image/png
+size: 292
+storageId: 3a3fa9ba-5fbf-4fe6-9126-cca4fbcb4863
+worldId: '@shared:m'

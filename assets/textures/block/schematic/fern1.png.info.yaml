@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.186+00:00
+createdBy: editor
+enabled: true
+name: fern1.png
+path: textures/block/schematic/fern1.png
+publicData:
+  category: textures
+  description: "This game asset depicts a blurry, light brown, spiky or feathery plant\
+    \ top, likely a fern, set against a dark green background, serving as environmental\
+    \ foliage."
+  extension: .png
+  mimeType: image/png
+size: 266
+storageId: 57ebd2a8-4173-44e6-ab97-1c802dc17a24
+worldId: '@shared:m'

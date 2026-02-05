@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821511
+  date: 2026-01-31T01:05:11.000+00:00
+_schema: 1.0.0
+blockId: jungle_slab
+createdAt: 2026-01-31T01:05:11.495+00:00
+enabled: true
+publicData:
+  _id: jungle_slab
+  description: Minecraft Jungle Slab
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: textures/block/jungle_planks.png
+            transparent: false
+  title: Jungle Slab
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:05:11.495+00:00
+worldId: '@shared:m'

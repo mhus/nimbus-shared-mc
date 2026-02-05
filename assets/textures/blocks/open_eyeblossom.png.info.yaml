@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813564
+  date: 2026-01-30T22:52:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:52:44.399+00:00
+createdBy: AI-Generator
+enabled: true
+name: open_eyeblossom.png
+path: textures/blocks/open_eyeblossom.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurred, repeating grid of soft, glowing golden-yellow\
+    \ circular lights against a warm, muted background, likely representing an open,\
+    \ bioluminescent 'eyeblossom' plant in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Open Eyeblossom block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 928
+storageId: 66087c22-a5bf-4410-b610-b65136a72290
+worldId: '@shared:m'

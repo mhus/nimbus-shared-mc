@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.812+00:00
+createdBy: editor
+enabled: true
+name: spruce_trapdoor.png
+path: textures/block/schematic/spruce_trapdoor.png
+publicData:
+  category: textures
+  description: "This game asset depicts a dark brown spruce wood trapdoor, featuring\
+    \ vertical planks overlaid with darker horizontal bars, designed as a robust,\
+    \ hinged cover for a floor or ceiling opening."
+  extension: .png
+  mimeType: image/png
+size: 320
+storageId: fc42faec-de97-4815-ad33-ad46bbec41c6
+worldId: '@shared:m'

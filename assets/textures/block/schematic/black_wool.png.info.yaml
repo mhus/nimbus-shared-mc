@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.182+00:00
+createdBy: editor
+enabled: true
+name: black_wool.png
+path: textures/block/schematic/black_wool.png
+publicData:
+  category: textures
+  description: "A dark charcoal gray, subtly textured square depicts a block of black\
+    \ wool, suitable for crafting or building in a game environment."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: ade6e5fa-b093-4271-9a9c-82de4642e5ca
+worldId: '@shared:m'

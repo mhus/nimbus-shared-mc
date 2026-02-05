@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029099
+  date: 2026-01-21T20:58:19.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:58:19.888+00:00
+createdBy: editor
+enabled: true
+name: allium.png
+path: textures/block/plant/allium.png
+publicData:
+  category: textures
+  color: "#babfbb"
+  description: "The image shows a small, pixelated sprite of what appears to be an\
+    \ allium flower, with purple blooms atop a green stem. It has a distinctly low-resolution,\
+    \ retro game style."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 302
+storageId: bba49d27-5e19-478b-9bed-609f139be159
+worldId: '@shared:m'

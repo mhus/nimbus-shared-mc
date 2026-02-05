@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.570+00:00
+createdBy: editor
+enabled: true
+name: white_terracotta.png
+path: textures/block/schematic/white_terracotta.png
+publicData:
+  category: textures
+  description: "This blurry game asset displays a light, muted brownish-pink textured\
+    \ surface composed of indistinct geometric shapes, likely representing a white\
+    \ terracotta building block or tile."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: dfda4abb-2da7-4ed9-abc0-f911cc751cf7
+worldId: '@shared:m'

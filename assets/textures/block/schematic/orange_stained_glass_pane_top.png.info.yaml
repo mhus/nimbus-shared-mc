@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.537+00:00
+createdBy: editor
+enabled: true
+name: orange_stained_glass_pane_top.png
+path: textures/block/schematic/orange_stained_glass_pane_top.png
+publicData:
+  category: textures
+  description: "This image displays a solid black rectangle, which, according to its\
+    \ filename, is intended to represent the top portion of an orange stained glass\
+    \ pane."
+  extension: .png
+  mimeType: image/png
+size: 206
+storageId: 033931af-7c94-4bd0-9b00-ce894f12b339
+worldId: '@shared:m'

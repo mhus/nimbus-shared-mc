@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802755
+  date: 2026-01-30T19:52:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:35.053+00:00
+createdBy: editor
+enabled: true
+name: bamboo_stairs.png
+path: textures/old1/bamboo_stairs.png
+publicData:
+  author: DALL-E
+  description: "This pixelated asset features a light brown, rectangular object with\
+    \ subtle texture, angled diagonally against a dark green background, representing\
+    \ a bamboo stair step for a crafting or building game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bamboo Stairs texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 868
+storageId: be685879-f281-4104-9108-9b31597c9fe9
+worldId: '@shared:m'

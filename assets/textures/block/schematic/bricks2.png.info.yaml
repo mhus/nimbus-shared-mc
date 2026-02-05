@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.023+00:00
+createdBy: editor
+enabled: true
+name: bricks2.png
+path: textures/block/schematic/bricks2.png
+publicData:
+  category: textures
+  description: "This pixel art tile displays a repeating pattern of reddish-brown\
+    \ rectangular bricks, some with slightly lighter tan or brown variations, suitable\
+    \ for constructing walls or ground surfaces in a game environment."
+  extension: .png
+  mimeType: image/png
+size: 306
+storageId: 78413b20-18ee-4d90-8fae-26f8c3142956
+worldId: '@shared:m'

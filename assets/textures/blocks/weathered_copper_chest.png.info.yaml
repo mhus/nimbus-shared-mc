@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820392
+  date: 2026-01-31T00:46:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:46:32.656+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_copper_chest.png
+path: textures/blocks/weathered_copper_chest.png
+publicData:
+  author: DALL-E
+  description: "This highly blurred image, predominantly a warm reddish-brown, suggests\
+    \ a weathered copper chest with faint, indistinct metallic textures and reflections."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Copper Chest block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 732
+storageId: 84a5f4c4-b534-4504-90fa-f785fc385afe
+worldId: '@shared:m'

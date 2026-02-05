@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821311
+  date: 2026-01-31T01:01:51.000+00:00
+_schema: 1.0.0
+blockId: black_glazed_terracotta
+createdAt: 2026-01-31T01:01:51.137+00:00
+enabled: true
+publicData:
+  _id: black_glazed_terracotta
+  description: Minecraft Black Glazed Terracotta
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/black_glazed_terracotta.png
+            transparent: false
+  title: Black Glazed Terracotta
+  type: DECORATION
+updatedAt: 2026-01-31T01:01:51.137+00:00
+worldId: '@shared:m'

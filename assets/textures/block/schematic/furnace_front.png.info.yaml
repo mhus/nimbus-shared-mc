@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.444+00:00
+createdBy: editor
+enabled: true
+name: furnace_front.png
+path: textures/block/schematic/furnace_front.png
+publicData:
+  category: textures
+  description: "A pixelated front view of a furnace, it features a dark, rectangular\
+    \ central opening, likely a firebox, framed by lighter brown and gray blocky textures\
+    \ suggesting a robust stone or metal construction."
+  extension: .png
+  mimeType: image/png
+size: 334
+storageId: d2e1adea-fe24-4f84-9b01-210254475acc
+worldId: '@shared:m'

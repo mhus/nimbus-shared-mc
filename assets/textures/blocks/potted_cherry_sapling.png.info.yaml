@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815650
+  date: 2026-01-30T23:27:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:27:30.597+00:00
+createdBy: AI-Generator
+enabled: true
+name: potted_cherry_sapling.png
+path: textures/blocks/potted_cherry_sapling.png
+publicData:
+  author: DALL-E
+  description: "This game asset, identified as a potted cherry sapling, features horizontal\
+    \ blurry bands of reddish-pink and light green, abstractly suggesting a young\
+    \ tree with developing foliage or blossoms in a container."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Potted Cherry Sapling block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 917
+storageId: 7c54e284-c829-424e-a561-a31e238a211b
+worldId: '@shared:m'

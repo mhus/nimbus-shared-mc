@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817783
+  date: 2026-01-31T00:03:03.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:03:03.506+00:00
+createdBy: AI-Generator
+enabled: true
+name: smooth_sandstone_stairs.png
+path: textures/blocks/smooth_sandstone_stairs.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a seamless, smooth light brown sandstone texture\
+    \ with subtle gradients and a faint grid pattern, intended as a building material\
+    \ for stairs in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Smooth Sandstone Stairs block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 651
+storageId: 9e47c16c-d9ad-4080-9f53-2fef8d97047f
+worldId: '@shared:m'

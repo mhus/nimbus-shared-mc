@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802730
+  date: 2026-01-30T19:52:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:10.071+00:00
+createdBy: editor
+enabled: true
+name: acacia_log-1.png
+path: textures/old1/acacia_log-1.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a reddish-brown acacia log, featuring\
+    \ a cylindrical body with a lighter, square-cut end, suggesting a resource for\
+    \ crafting or building."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Acacia Log texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 783
+storageId: 8eda5379-2f4b-4bd1-bf6b-b3d7b70b0720
+worldId: '@shared:m'

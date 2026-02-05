@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.584+00:00
+createdBy: editor
+enabled: true
+name: gold_block.png
+path: textures/block/schematic/gold_block.png
+publicData:
+  category: textures
+  description: "This golden-yellow rectangular block displays horizontal darker brown\
+    \ lines, visually representing a solid gold brick or valuable in-game material."
+  extension: .png
+  mimeType: image/png
+size: 276
+storageId: 50ae1147-7433-40dc-82bd-a43a449228fe
+worldId: '@shared:m'

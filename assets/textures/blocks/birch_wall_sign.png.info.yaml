@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805646
+  date: 2026-01-30T20:40:46.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:40:46.065+00:00
+createdBy: AI-Generator
+enabled: true
+name: birch_wall_sign.png
+path: textures/blocks/birch_wall_sign.png
+publicData:
+  author: DALL-E
+  description: "This heavily pixelated and blurred asset, likely representing a birch\
+    \ wall sign, appears as a light beige grid of indistinct rectangular forms, lacking\
+    \ any clear details of wood grain or sign features."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Birch Wall Sign block (FRONT side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 800
+storageId: 06ae8c57-787d-45dc-afad-f7cd1ef77792
+worldId: '@shared:m'

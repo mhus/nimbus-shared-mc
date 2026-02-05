@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806579
+  date: 2026-01-30T20:56:19.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:56:19.949+00:00
+createdBy: AI-Generator
+enabled: true
+name: brown_candle.png
+path: textures/blocks/brown_candle.png
+publicData:
+  author: DALL-E
+  description: "This blurred asset features horizontal bands of warm brown and creamy\
+    \ beige gradients, suggesting a cylindrical form with highlights and shadows,\
+    \ likely intended as a texture or detail for a brown candle."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brown Candle block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 676
+storageId: 82363e27-7a4d-4fb1-a822-556dcf9f28d6
+worldId: '@shared:m'

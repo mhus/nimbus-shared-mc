@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821436
+  date: 2026-01-31T01:03:56.000+00:00
+_schema: 1.0.0
+blockId: detector_rail
+createdAt: 2026-01-31T01:03:56.131+00:00
+enabled: true
+publicData:
+  _id: detector_rail
+  description: Minecraft Detector Rail
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/detector_rail.png
+            transparent: false
+  title: Detector Rail
+  type: UTILITY
+updatedAt: 2026-01-31T01:03:56.131+00:00
+worldId: '@shared:m'

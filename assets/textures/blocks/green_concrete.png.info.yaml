@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811900
+  date: 2026-01-30T22:25:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:25:00.913+00:00
+createdBy: AI-Generator
+enabled: true
+name: green_concrete.png
+path: textures/blocks/green_concrete.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a flat, uniform light green color with subtle\
+    \ horizontal banding, likely serving as a tileable texture for a stylized concrete\
+    \ surface or a simple background element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Green Concrete block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 406
+storageId: 7a7aefa6-5d6f-46a4-bbc1-5c033368c5ae
+worldId: '@shared:m'

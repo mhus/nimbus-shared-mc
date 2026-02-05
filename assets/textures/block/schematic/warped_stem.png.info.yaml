@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.104+00:00
+createdBy: editor
+enabled: true
+name: warped_stem.png
+path: textures/block/schematic/warped_stem.png
+publicData:
+  category: textures
+  description: "This extremely blurry asset features a dominant dark plum color with\
+    \ very subtle, indistinct lighter variations, likely intended to represent a warped\
+    \ or twisted stem within a game environment."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 0144da48-effb-4f8b-b017-60d936ec72c4
+worldId: '@shared:m'

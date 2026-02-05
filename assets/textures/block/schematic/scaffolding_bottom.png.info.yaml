@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762190
+  date: 2026-01-30T08:36:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:30.844+00:00
+createdBy: editor
+enabled: true
+name: scaffolding_bottom.png
+path: textures/block/schematic/scaffolding_bottom.png
+publicData:
+  category: textures
+  description: "A solid, dark green square is centered on a blurred, light brown background\
+    \ with subtle rectangular divisions, likely serving as a placeholder or a functional\
+    \ tile for the bottom section of scaffolding."
+  extension: .png
+  mimeType: image/png
+size: 270
+storageId: 1f151347-8a78-4d57-bb6c-cc860d475c9a
+worldId: '@shared:m'

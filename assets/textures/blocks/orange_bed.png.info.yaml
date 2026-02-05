@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813604
+  date: 2026-01-30T22:53:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:53:24.524+00:00
+createdBy: AI-Generator
+enabled: true
+name: orange_bed.png
+path: textures/blocks/orange_bed.png
+publicData:
+  author: DALL-E
+  description: "This extremely pixelated and blurred image displays a grid pattern\
+    \ of warm orange and reddish-orange squares with bright, light-colored highlights,\
+    \ forming a repeating texture likely intended as a stylized orange bed asset for\
+    \ a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Orange Bed block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 923
+storageId: a7c857c5-c091-4d49-b346-b11c514826b2
+worldId: '@shared:m'

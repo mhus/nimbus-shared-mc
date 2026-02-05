@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.238+00:00
+createdBy: editor
+enabled: true
+name: sunflower_bottom.png
+path: textures/block/schematic/sunflower_bottom.png
+publicData:
+  category: textures
+  description: "This pixel art asset displays the bottom section of a sunflower plant,\
+    \ featuring a dark green, sturdy stem with several lighter green, simple leaves\
+    \ branching outwards, intended to be combined with other parts to form a complete\
+    \ flora element."
+  extension: .png
+  mimeType: image/png
+size: 344
+storageId: 5836ce58-dd2e-4f24-a5a0-690c5ea794a0
+worldId: '@shared:m'

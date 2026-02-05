@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805552
+  date: 2026-01-30T20:39:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:39:12.381+00:00
+createdBy: AI-Generator
+enabled: true
+name: birch_sign.png
+path: textures/blocks/birch_sign.png
+publicData:
+  author: DALL-E
+  description: "A highly pixelated, pale yellowish-beige rectangular asset appears\
+    \ to be a birch wood sign, likely used for displaying information within a game\
+    \ environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Birch Sign block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 779
+storageId: e6a1833f-a589-47e6-8fdb-8415fe60b2e6
+worldId: '@shared:m'

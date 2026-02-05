@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813545
+  date: 2026-01-30T22:52:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:52:25.211+00:00
+createdBy: AI-Generator
+enabled: true
+name: ochre_froglight.png
+path: textures/blocks/ochre_froglight.png
+publicData:
+  author: DALL-E
+  description: "This asset is a repeating ochre and warm brown texture with a bumpy,\
+    \ porous surface, representing a natural, light-emitting block called an 'Ochre\
+    \ Froglight'."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Ochre Froglight block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 721
+storageId: e5289c2e-753e-48d1-ac83-7fcaa0b2d4b2
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.910+00:00
+createdBy: editor
+enabled: true
+name: oak_leaves.png
+path: textures/block/schematic/oak_leaves.png
+publicData:
+  category: textures
+  description: "This pixelated game asset displays a repeating pattern of irregular,\
+    \ blocky shapes in dark green and muted brown-green, designed as a texture for\
+    \ oak leaves or general tree canopy."
+  extension: .png
+  mimeType: image/png
+size: 283
+storageId: 9f7ec5e5-27ce-4975-8341-383777f1d92a
+worldId: '@shared:m'

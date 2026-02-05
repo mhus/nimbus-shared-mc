@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.778+00:00
+createdBy: editor
+enabled: true
+name: cobble_mossy_wall_side.png
+path: textures/block/schematic/cobble_mossy_wall_side.png
+publicData:
+  category: textures
+  description: "This game asset depicts a side view of a mossy cobblestone wall, featuring\
+    \ rough, irregularly shaped grey and brown stones with vibrant green moss spreading\
+    \ across its surface, suitable for environmental textures."
+  extension: .png
+  mimeType: image/png
+size: 347
+storageId: 641d0dd3-de7e-4183-80cc-029de33448a3
+worldId: '@shared:m'

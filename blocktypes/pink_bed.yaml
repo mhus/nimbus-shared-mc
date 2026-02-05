@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821626
+  date: 2026-01-31T01:07:06.000+00:00
+_schema: 1.0.0
+blockId: pink_bed
+createdAt: 2026-01-31T01:07:06.519+00:00
+enabled: true
+publicData:
+  _id: pink_bed
+  description: Minecraft Pink Bed
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/pink_bed.png
+            transparent: false
+  title: Pink Bed
+  type: UTILITY
+updatedAt: 2026-01-31T01:07:06.519+00:00
+worldId: '@shared:m'

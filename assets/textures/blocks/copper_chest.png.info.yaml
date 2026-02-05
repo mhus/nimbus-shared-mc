@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808345
+  date: 2026-01-30T21:25:45.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:25:45.541+00:00
+createdBy: AI-Generator
+enabled: true
+name: copper_chest.png
+path: textures/blocks/copper_chest.png
+publicData:
+  author: DALL-E
+  description: "This blurry asset displays a pattern of soft, blurred squares in warm\
+    \ copper, orange, and brown tones, intended to represent a copper chest."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Copper Chest block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 898
+storageId: 6acc80b2-8de6-42b7-aab0-79c1ecf51d3b
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.370+00:00
+createdBy: editor
+enabled: true
+name: tall_seagrass_top.png
+path: textures/block/schematic/tall_seagrass_top.png
+publicData:
+  category: textures
+  description: "This pixel art sprite sheet presents various animated frames of the\
+    \ top portion of tall seagrass, characterized by slender, wavy blades in shades\
+    \ of vibrant green, designed to depict underwater plant movement."
+  extension: .png
+  mimeType: image/png
+size: 568
+storageId: 9d2a22a4-382f-4ace-9072-6cc9a3d1e614
+worldId: '@shared:m'

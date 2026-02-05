@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813071
+  date: 2026-01-30T22:44:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:44:31.044+00:00
+createdBy: AI-Generator
+enabled: true
+name: mangrove_pressure_plate.png
+path: textures/blocks/mangrove_pressure_plate.png
+publicData:
+  author: DALL-E
+  description: "A small, blurry, pixelated square texture features warm orange and\
+    \ light brown tones in a subtle grid pattern, representing a mangrove wooden pressure\
+    \ plate."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Mangrove Pressure Plate block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 910
+storageId: 2899640e-2c6d-42db-9a9c-12d4dbc87759
+worldId: '@shared:m'

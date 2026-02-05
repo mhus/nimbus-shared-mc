@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802935
+  date: 2026-01-30T19:55:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:35.934+00:00
+createdBy: editor
+enabled: true
+name: cherry_shelf.png
+path: textures/old1/cherry_shelf.png
+publicData:
+  author: DALL-E
+  description: "This pixel art asset presents a multi-tiered shelving unit, likely\
+    \ wooden and dark-toned, displaying numerous small, round, bright red objects\
+    \ resembling cherries arranged in neat rows, set against a muted background, functioning\
+    \ as a shop display or decorative food item."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Shelf texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 937
+storageId: 2a5dbea8-2b95-4200-8b6b-20ff0d30d5d2
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762129
+  date: 2026-01-30T08:35:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:29.680+00:00
+createdBy: editor
+enabled: true
+name: birch_bark_top.png
+path: textures/block/schematic/birch_bark_top.png
+publicData:
+  category: textures
+  description: "This game asset presents a light cream-colored, mottled birch bark\
+    \ texture with scattered dark grey and brown irregular spots, designed for the\
+    \ top surface of a tree trunk or log."
+  extension: .png
+  mimeType: image/png
+size: 321
+storageId: 635b6740-b61d-40f3-bbbc-8bf76c580799
+worldId: '@shared:m'

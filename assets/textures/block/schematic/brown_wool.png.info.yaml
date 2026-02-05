@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.220+00:00
+createdBy: editor
+enabled: true
+name: brown_wool.png
+path: textures/block/schematic/brown_wool.png
+publicData:
+  category: textures
+  description: "This asset displays a uniform, soft brown texture with subtle darker\
+    \ variations, likely representing a block of brown wool in a game."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 5decd0bb-147b-4e07-9e05-f72f1482a02a
+worldId: '@shared:m'

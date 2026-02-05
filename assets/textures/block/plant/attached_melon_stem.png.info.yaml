@@ -1,0 +1,23 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029105
+  date: 2026-01-21T20:58:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:58:25.838+00:00
+createdBy: editor
+enabled: true
+name: attached_melon_stem.png
+path: textures/block/plant/attached_melon_stem.png
+publicData:
+  category: textures
+  color: "#d2ddd3"
+  description: "The image shows a pixelated, green melon stem with a curved shape\
+    \ and some brown details. It appears to be a low-resolution game asset."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 246
+storageId: 2791dec7-14f0-4d8a-b783-cda690d6ece1
+worldId: '@shared:m'

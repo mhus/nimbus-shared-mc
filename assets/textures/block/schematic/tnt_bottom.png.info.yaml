@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.441+00:00
+createdBy: editor
+enabled: true
+name: tnt_bottom.png
+path: textures/block/schematic/tnt_bottom.png
+publicData:
+  category: textures
+  description: "This image displays a repeating pattern of 16 blurry, reddish-brown\
+    \ squares, each with a softer red glow in its center, likely serving as the bottom\
+    \ texture for a TNT block in a game."
+  extension: .png
+  mimeType: image/png
+size: 241
+storageId: b3f9c430-9040-45d8-b990-ecd3695f02e9
+worldId: '@shared:m'

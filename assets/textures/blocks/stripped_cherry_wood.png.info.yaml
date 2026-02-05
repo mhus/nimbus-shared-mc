@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818728
+  date: 2026-01-31T00:18:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:18:48.859+00:00
+createdBy: AI-Generator
+enabled: true
+name: stripped_cherry_wood.png
+path: textures/blocks/stripped_cherry_wood.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating pattern of horizontal stripes, alternating\
+    \ between a warm reddish-brown and a lighter, glossy cream, resembling stylized\
+    \ cherry wood planks or paneling."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stripped Cherry Wood block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 703
+storageId: 08cc69f2-f96c-4844-aa6c-385432c23313
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805841
+  date: 2026-01-30T20:44:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:44:01.347+00:00
+createdBy: AI-Generator
+enabled: true
+name: black_stained_glass.png
+path: textures/blocks/black_stained_glass.png
+publicData:
+  author: DALL-E
+  description: "This dark grey to black texture features a subtle, repeating grid\
+    \ pattern of lighter highlights, intended to represent a block of black stained\
+    \ glass within a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Black Stained Glass block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 557
+storageId: 80643b64-ad79-4c5b-b19b-f8189e3af6ec
+worldId: '@shared:m'

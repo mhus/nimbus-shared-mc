@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818859
+  date: 2026-01-31T00:20:59.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:20:59.727+00:00
+createdBy: AI-Generator
+enabled: true
+name: stripped_mangrove_log.png
+path: textures/blocks/stripped_mangrove_log.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated game asset presents a repeating pattern of horizontal\
+    \ reddish-brown and orange stripes, visually representing the raw, stripped wood\
+    \ texture of a mangrove log."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stripped Mangrove Log block (END side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 865
+storageId: 8584ba17-52db-484b-9ff5-42c9f0ae2a45
+worldId: '@shared:m'

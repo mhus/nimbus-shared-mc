@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821431
+  date: 2026-01-31T01:03:51.000+00:00
+_schema: 1.0.0
+blockId: deepslate_gold_ore
+createdAt: 2026-01-31T01:03:51.952+00:00
+enabled: true
+publicData:
+  _id: deepslate_gold_ore
+  description: Minecraft Deepslate Gold Ore
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/deepslate_gold_ore.png
+            transparent: false
+  title: Deepslate Gold Ore
+  type: GROUND
+updatedAt: 2026-01-31T01:03:51.952+00:00
+worldId: '@shared:m'

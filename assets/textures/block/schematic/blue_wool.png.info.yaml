@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.555+00:00
+createdBy: editor
+enabled: true
+name: blue_wool.png
+path: textures/block/schematic/blue_wool.png
+publicData:
+  category: textures
+  description: "This asset displays a dark blue, subtly textured surface with lighter\
+    \ blue highlights, resembling a block or material of blue wool for a game."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 3d2804b9-6ac5-4be0-9aec-55271603ec10
+worldId: '@shared:m'

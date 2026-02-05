@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.311+00:00
+createdBy: editor
+enabled: true
+name: blast_furnace_side.png
+path: textures/block/schematic/blast_furnace_side.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a dark grey and light brown side\
+    \ section of an industrial structure, likely representing the lower body and an\
+    \ upper, possibly vented or decorative, portion of a blast furnace."
+  extension: .png
+  mimeType: image/png
+size: 298
+storageId: 0d6cc3c0-38c8-4da4-82b6-1a8b84775835
+worldId: '@shared:m'

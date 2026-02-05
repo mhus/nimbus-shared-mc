@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802914
+  date: 2026-01-30T19:55:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:14.006+00:00
+createdBy: editor
+enabled: true
+name: cave_vines.png
+path: textures/old1/cave_vines.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset presents a dense cluster of dark green leaves\
+    \ and tangled reddish-brown vines, designed as an environmental detail for a cave\
+    \ setting."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cave Vines texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 906
+storageId: a6c11e2a-5eba-4c4e-a5f7-a3fac06e69ab
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811285
+  date: 2026-01-30T22:14:45.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:14:45.982+00:00
+createdBy: AI-Generator
+enabled: true
+name: glass.png
+path: textures/blocks/glass.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a repeating pattern of muted brown\
+    \ and dark gray rectangles with subtle light reflections, suggesting a textured\
+    \ or partially transparent glass block or window pane."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Glass block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 927
+storageId: f1f02537-a889-40ce-8397-78d03957ae5f
+worldId: '@shared:m'

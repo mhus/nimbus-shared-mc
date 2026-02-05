@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802729
+  date: 2026-01-30T19:52:09.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:09.926+00:00
+createdBy: editor
+enabled: true
+name: acacia_door.png
+path: textures/old1/acacia_door.png
+publicData:
+  author: DALL-E
+  description: "This blurry, orange-brown rectangular game asset features dark horizontal\
+    \ segments, representing an acacia wood door likely for a top-down game view."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Acacia Door texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 936
+storageId: 817db016-5aeb-492c-87cc-70849651467c
+worldId: '@shared:m'

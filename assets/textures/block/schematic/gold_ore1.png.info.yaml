@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.622+00:00
+createdBy: editor
+enabled: true
+name: gold_ore1.png
+path: textures/block/schematic/gold_ore1.png
+publicData:
+  category: textures
+  description: "This game asset depicts several shiny, golden, irregular nuggets embedded\
+    \ in a textured, rough greyish-brown rock, representing a valuable gold ore resource."
+  extension: .png
+  mimeType: image/png
+size: 345
+storageId: a76dc1e2-fb0a-4b1f-b857-a20b3b710663
+worldId: '@shared:m'

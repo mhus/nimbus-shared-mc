@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802841
+  date: 2026-01-30T19:54:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:01.631+00:00
+createdBy: editor
+enabled: true
+name: blue_candle_cake-3.png
+path: textures/old1/blue_candle_cake-3.png
+publicData:
+  author: DALL-E
+  description: "A stylized, pixelated game asset features a vibrant blue cake topped\
+    \ with a slender blue candle, resting on a light-colored base against a dark background."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Candle Cake texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 748
+storageId: a6e5fe04-4a9d-4054-b21d-52a755edcf36
+worldId: '@shared:m'

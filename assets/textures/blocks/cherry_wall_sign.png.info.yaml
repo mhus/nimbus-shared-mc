@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807578
+  date: 2026-01-30T21:12:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:12:58.152+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_wall_sign.png
+path: textures/blocks/cherry_wall_sign.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated reddish-pink rectangle, featuring subtle horizontal\
+    \ striations, likely represents a stylized wood texture or background element\
+    \ for a cherry-themed wall sign."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Wall Sign block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 877
+storageId: 0df2856b-2acf-4227-9901-9eb6be4b1617
+worldId: '@shared:m'

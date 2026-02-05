@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815412
+  date: 2026-01-30T23:23:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:23:32.092+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_diorite.png
+path: textures/blocks/polished_diorite.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a polished diorite block, featuring\
+    \ a speckled grey texture with subtle variations in light and dark tones, suggesting\
+    \ a refined stone surface for building or decoration."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Diorite block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 857
+storageId: b73b6b55-c418-4478-a64d-d63063632c5f
+worldId: '@shared:m'

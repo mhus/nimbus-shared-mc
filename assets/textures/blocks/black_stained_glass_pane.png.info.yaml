@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805860
+  date: 2026-01-30T20:44:20.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:44:20.625+00:00
+createdBy: AI-Generator
+enabled: true
+name: black_stained_glass_pane.png
+path: textures/blocks/black_stained_glass_pane.png
+publicData:
+  author: DALL-E
+  description: "This grayscale game asset displays two vertical, tessellated patterns\
+    \ of repeating dark-centered hexagonal shapes with lighter edges, forming a blurred,\
+    \ textured surface intended for a decorative black stained glass pane."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Black Stained Glass Pane block (PANE side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 772
+storageId: 91e0256d-6dcd-4d95-b527-4809f6ce534e
+worldId: '@shared:m'

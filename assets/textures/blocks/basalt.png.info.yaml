@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805176
+  date: 2026-01-30T20:32:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:32:56.030+00:00
+createdBy: AI-Generator
+enabled: true
+name: basalt.png
+path: textures/blocks/basalt.png
+publicData:
+  author: DALL-E
+  description: "This blurred asset depicts a repeating pattern of dark reddish-brown\
+    \ and gray, suggestive of a rough, stony basalt texture, suitable for a game environment's\
+    \ ground or wall."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Basalt block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 737
+storageId: 38afdb37-109a-4d63-a032-f1c3ee08c7ee
+worldId: '@shared:m'

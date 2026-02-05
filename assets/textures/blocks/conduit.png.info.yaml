@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808254
+  date: 2026-01-30T21:24:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:24:14.117+00:00
+createdBy: AI-Generator
+enabled: true
+name: conduit.png
+path: textures/blocks/conduit.png
+publicData:
+  author: DALL-E
+  description: "A blurry, reddish-brown textured game asset features a faint grid\
+    \ pattern of lighter squares, suitable for an industrial surface like a conduit\
+    \ cover or metal grate."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Conduit block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 725
+storageId: d11970dd-a73c-404f-be23-61021f24b4a2
+worldId: '@shared:m'

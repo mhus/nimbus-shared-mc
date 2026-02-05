@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.958+00:00
+createdBy: editor
+enabled: true
+name: red_mushroom.png
+path: textures/block/schematic/red_mushroom.png
+publicData:
+  category: textures
+  description: "This pixelated and slightly blurry game asset depicts a cluster of\
+    \ small red-capped mushrooms with light tan stems, appearing against a dark green\
+    \ background, likely intended as an environmental detail or collectible item."
+  extension: .png
+  mimeType: image/png
+size: 293
+storageId: e0b14a97-cd47-4cdc-9e52-bd0c89fad820
+worldId: '@shared:m'

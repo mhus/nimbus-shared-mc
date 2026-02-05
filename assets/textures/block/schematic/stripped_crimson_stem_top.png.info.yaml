@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.654+00:00
+createdBy: editor
+enabled: true
+name: stripped_crimson_stem_top.png
+path: textures/block/schematic/stripped_crimson_stem_top.png
+publicData:
+  category: textures
+  description: "This blurry, pixelated game asset displays a textured square surface\
+    \ in shades of crimson, orange, and reddish-brown, representing the exposed top\
+    \ of a stripped crimson stem block."
+  extension: .png
+  mimeType: image/png
+size: 295
+storageId: e9395f5a-3350-44c9-9559-c5dcd49e208b
+worldId: '@shared:m'

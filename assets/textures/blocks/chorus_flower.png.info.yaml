@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807884
+  date: 2026-01-30T21:18:04.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:18:04.851+00:00
+createdBy: AI-Generator
+enabled: true
+name: chorus_flower.png
+path: textures/blocks/chorus_flower.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a texture block featuring horizontal\
+    \ reddish-brown bands interspersed with lighter yellow-cream stripes that contain\
+    \ small, bright yellow diamond patterns, resembling a Chorus Flower from a block-based\
+    \ game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chorus Flower block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 863
+storageId: d7a4dee7-06a7-4380-96b7-1096e52a4cf5
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806676
+  date: 2026-01-30T20:57:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:57:56.431+00:00
+createdBy: AI-Generator
+enabled: true
+name: brown_glazed_terracotta.png
+path: textures/blocks/brown_glazed_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a repeating grid of squares in various shades\
+    \ of brown and golden-brown, featuring subtle gradients that give it the appearance\
+    \ of a textured, glazed terracotta block or tile."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brown Glazed Terracotta block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 775
+storageId: b77fdfe5-d80f-475d-8ba2-ae90184a4443
+worldId: '@shared:m'

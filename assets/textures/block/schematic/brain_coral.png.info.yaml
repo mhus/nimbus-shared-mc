@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.796+00:00
+createdBy: editor
+enabled: true
+name: brain_coral.png
+path: textures/block/schematic/brain_coral.png
+publicData:
+  category: textures
+  description: "A pixelated, bright pink mass with a rounded, convoluted, brain-like\
+    \ shape represents a piece of brain coral for a game environment."
+  extension: .png
+  mimeType: image/png
+size: 271
+storageId: c7a0d163-bdd5-452d-8633-46db62cdffd2
+worldId: '@shared:m'

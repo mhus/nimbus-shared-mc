@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.332+00:00
+createdBy: editor
+enabled: true
+name: chiseled_quartz_block.png
+path: textures/block/schematic/chiseled_quartz_block.png
+publicData:
+  category: textures
+  description: "A light, off-white square block, likely made of quartz, features subtle\
+    \ chiseled patterns across its surface, suggesting a refined decorative building\
+    \ material."
+  extension: .png
+  mimeType: image/png
+size: 308
+storageId: 536e9abb-145d-46c8-9c7e-535b412a43fe
+worldId: '@shared:m'

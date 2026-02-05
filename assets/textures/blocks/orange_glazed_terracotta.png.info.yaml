@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813718
+  date: 2026-01-30T22:55:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:55:18.809+00:00
+createdBy: AI-Generator
+enabled: true
+name: orange_glazed_terracotta.png
+path: textures/blocks/orange_glazed_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This asset features a seamless, blurred checkered pattern composed\
+    \ of alternating squares in warm, varying shades of orange, resembling a glazed\
+    \ terracotta block or decorative tile for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Orange Glazed Terracotta block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 595
+storageId: f1b42ad7-bbcd-48c6-a5ca-58d90f85d049
+worldId: '@shared:m'

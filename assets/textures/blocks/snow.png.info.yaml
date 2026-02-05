@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817861
+  date: 2026-01-31T00:04:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:04:21.582+00:00
+createdBy: AI-Generator
+enabled: true
+name: snow.png
+path: textures/blocks/snow.png
+publicData:
+  author: DALL-E
+  description: "This heavily blurred, light pink and peach texture features a faint,\
+    \ diffuse grid-like pattern, likely serving as a stylized or abstract background\
+    \ element representing snow."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Snow block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 698
+storageId: da62ca3b-fcdc-458f-a288-1b6c31824708
+worldId: '@shared:m'

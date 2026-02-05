@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813736
+  date: 2026-01-30T22:55:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:55:36.552+00:00
+createdBy: AI-Generator
+enabled: true
+name: orange_shulker_box.png
+path: textures/blocks/orange_shulker_box.png
+publicData:
+  author: DALL-E
+  description: "A blurry, orange grid texture features square-like segments with subtle\
+    \ shading, likely representing a pixelated surface of an orange shulker box from\
+    \ a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Orange Shulker Box block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 685
+storageId: 6318b150-4775-4276-a909-0353483544b4
+worldId: '@shared:m'

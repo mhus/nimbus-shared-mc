@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807292
+  date: 2026-01-30T21:08:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:08:12.604+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_fence.png
+path: textures/blocks/cherry_fence.png
+publicData:
+  author: DALL-E
+  description: "A blurry, repeating pattern features soft pink horizontal bands interspersed\
+    \ with rows of lighter, rounded, raised elements, suggesting a decorative, possibly\
+    \ cherry-themed fence texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Fence block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 739
+storageId: 823b5899-0ffc-4f66-9fce-737d98b9581f
+worldId: '@shared:m'

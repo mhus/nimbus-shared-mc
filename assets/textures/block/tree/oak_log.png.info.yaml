@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029424
+  date: 2026-01-21T21:03:44.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:03:44.217+00:00
+createdBy: editor
+enabled: true
+name: oak_log.png
+path: textures/block/tree/oak_log.png
+publicData:
+  category: textures
+  color: "#5f4b3f"
+  description: "The image shows a blurred texture of stacked oak logs, featuring varying\
+    \ shades of brown to represent the wood grain and textures. The texture is designed\
+    \ to be tileable, creating a continuous pattern of wooden logs."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 285
+storageId: 671b6377-396c-495d-b173-b5dd319a5b89
+worldId: '@shared:m'

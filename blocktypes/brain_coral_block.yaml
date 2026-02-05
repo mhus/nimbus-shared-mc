@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821327
+  date: 2026-01-31T01:02:07.000+00:00
+_schema: 1.0.0
+blockId: brain_coral_block
+createdAt: 2026-01-31T01:02:07.370+00:00
+enabled: true
+publicData:
+  _id: brain_coral_block
+  description: Minecraft Brain Coral Block
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/brain_coral_block.png
+            transparent: false
+  title: Brain Coral Block
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:02:07.370+00:00
+worldId: '@shared:m'

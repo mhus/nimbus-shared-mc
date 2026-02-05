@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808236
+  date: 2026-01-30T21:23:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:23:56.316+00:00
+createdBy: AI-Generator
+enabled: true
+name: comparator.png
+path: textures/blocks/comparator.png
+publicData:
+  author: DALL-E
+  description: "This blurred game asset features alternating horizontal bands of muted\
+    \ green and reddish-pink, abstractly suggesting a pixelated component like a comparator\
+    \ indicating different states or inputs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Comparator block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 794
+storageId: 4fc7496f-0cdb-4d01-8d57-75ea876e29fb
+worldId: '@shared:m'

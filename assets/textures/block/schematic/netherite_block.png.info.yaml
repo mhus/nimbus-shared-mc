@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.527+00:00
+createdBy: editor
+enabled: true
+name: netherite_block.png
+path: textures/block/schematic/netherite_block.png
+publicData:
+  category: textures
+  description: "This pixel-art icon displays a dark, textured, clumpy mass, representing\
+    \ Netherite material, centered on a light brown background framed by four glowing\
+    \ yellow-orange corner dots."
+  extension: .png
+  mimeType: image/png
+size: 293
+storageId: aa9cf76d-009d-47ac-8a41-1cbc004bb791
+worldId: '@shared:m'

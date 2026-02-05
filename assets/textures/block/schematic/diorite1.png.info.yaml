@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.499+00:00
+createdBy: editor
+enabled: true
+name: diorite1.png
+path: textures/block/schematic/diorite1.png
+publicData:
+  category: textures
+  description: "This asset depicts a seamless, tileable texture composed of light\
+    \ beige to tan rectangular blocks with subtle shading, resembling a uniform stone\
+    \ wall or floor surface."
+  extension: .png
+  mimeType: image/png
+size: 295
+storageId: 9e5a3c0b-3098-4f57-a949-359e1e206416
+worldId: '@shared:m'

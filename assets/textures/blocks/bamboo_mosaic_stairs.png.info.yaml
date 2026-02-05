@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804927
+  date: 2026-01-30T20:28:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:28:47.844+00:00
+createdBy: AI-Generator
+enabled: true
+name: bamboo_mosaic_stairs.png
+path: textures/blocks/bamboo_mosaic_stairs.png
+publicData:
+  author: DALL-E
+  description: "This seamless game asset depicts a repeating diagonal pattern of light\
+    \ brown and beige rectangular blocks with soft gradients, forming a textured mosaic\
+    \ resembling bamboo stairs or a stepped surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bamboo Mosaic Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 852
+storageId: ee792966-94b5-4660-a92b-7c83df53daac
+worldId: '@shared:m'

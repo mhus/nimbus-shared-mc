@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813625
+  date: 2026-01-30T22:53:45.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:53:45.024+00:00
+createdBy: AI-Generator
+enabled: true
+name: orange_candle.png
+path: textures/blocks/orange_candle.png
+publicData:
+  author: DALL-E
+  description: "This heavily blurred game asset features a repeating grid of soft,\
+    \ glowing orange-brown rectangles bordered by white, abstractly representing an\
+    \ orange candle or a warm light source."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Orange Candle block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 885
+storageId: d8b69aca-454d-4019-a9b1-4a9a62251320
+worldId: '@shared:m'

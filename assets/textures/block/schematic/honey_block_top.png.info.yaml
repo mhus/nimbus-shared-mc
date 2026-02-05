@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:36:22.011+00:00
+createdBy: editor
+enabled: true
+name: honey_block_top.png
+path: textures/block/schematic/honey_block_top.png
+publicData:
+  category: textures
+  description: "This asset displays a blurry, textured top surface of a honey block,\
+    \ featuring a viscous, amber-orange appearance with subtle lighter yellow highlights,\
+    \ suggesting a sticky, flowing substance."
+  extension: .png
+  mimeType: image/png
+size: 2021
+storageId: 6feeb7dc-613c-4436-a099-040fbb77f54d
+worldId: '@shared:m'

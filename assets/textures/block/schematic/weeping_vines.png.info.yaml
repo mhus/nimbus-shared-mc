@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.293+00:00
+createdBy: editor
+enabled: true
+name: weeping_vines.png
+path: textures/block/schematic/weeping_vines.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts several glowing, reddish-orange\
+    \ tendrils or drips, highlighted with bright yellow-orange, descending from above,\
+    \ representing stylized 'weeping vines' that might emit light or liquid in a game\
+    \ environment."
+  extension: .png
+  mimeType: image/png
+size: 230
+storageId: 783cb39c-4352-4d32-a806-645ade394741
+worldId: '@shared:m'

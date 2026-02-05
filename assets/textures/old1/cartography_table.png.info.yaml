@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802906
+  date: 2026-01-30T19:55:06.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:06.932+00:00
+createdBy: editor
+enabled: true
+name: cartography_table.png
+path: textures/old1/cartography_table.png
+publicData:
+  author: DALL-E
+  description: "This pixelated, diamond-shaped icon depicts a stylized map with blue\
+    \ water, green land, and tan terrain, likely representing a map or a cartography-related\
+    \ item in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cartography Table texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 930
+storageId: a8d2c5cd-98bb-4b0f-9a61-7bf70d96a427
+worldId: '@shared:m'

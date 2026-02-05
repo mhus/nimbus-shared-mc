@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812078
+  date: 2026-01-30T22:27:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:27:58.064+00:00
+createdBy: AI-Generator
+enabled: true
+name: grindstone.png
+path: textures/blocks/grindstone.png
+publicData:
+  author: DALL-E
+  description: "A low-resolution, repeating brown texture features blurry white star-like\
+    \ highlights in a grid pattern, suggesting a rough stone surface or a grindstone."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Grindstone block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 934
+storageId: 506b865e-aa4a-47ec-8ddc-b6cce4bb2217
+worldId: '@shared:m'

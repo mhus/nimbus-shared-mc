@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808060
+  date: 2026-01-30T21:21:00.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:21:00.590+00:00
+createdBy: AI-Generator
+enabled: true
+name: cobbled_deepslate_stairs.png
+path: textures/blocks/cobbled_deepslate_stairs.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated image presents a repeating texture composed\
+    \ of dark grey and brownish-beige cobblestone-like elements with subtle highlights,\
+    \ intended for game assets such as cobbled deepslate stairs."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cobbled Deepslate Stairs block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 806
+storageId: d50adcc7-1081-40c2-aa22-f939ed3beb53
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802813
+  date: 2026-01-30T19:53:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:33.892+00:00
+createdBy: editor
+enabled: true
+name: birch_sapling.png
+path: textures/old1/birch_sapling.png
+publicData:
+  author: DALL-E
+  description: "This pixelated, low-resolution game asset features a symmetrical pattern\
+    \ of dark and light green shapes against a pale background, likely representing\
+    \ a birch sapling."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Birch Sapling texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 937
+storageId: d1a1be36-f236-4f64-bd50-71940597c28c
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.393+00:00
+createdBy: editor
+enabled: true
+name: nether_wart_stage0.png
+path: textures/block/schematic/nether_wart_stage0.png
+publicData:
+  category: textures
+  description: "This blurry, pixelated game asset depicts two small, irregular red-orange\
+    \ bulbous forms emerging from a dark green background, representing the initial\
+    \ growth stage of Nether Wart."
+  extension: .png
+  mimeType: image/png
+size: 242
+storageId: cdd26295-3032-4487-858f-eba22f36550f
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815504
+  date: 2026-01-30T23:25:04.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:25:04.774+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_granite_stairs.png
+path: textures/blocks/polished_granite_stairs.png
+publicData:
+  author: DALL-E
+  description: "This game asset features a set of polished granite stairs, presenting\
+    \ a smooth, dark gray surface with subtle flecks and a reflective sheen, intended\
+    \ for players to ascend or descend in a virtual setting."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Granite Stairs block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 728
+storageId: 48e15a96-ee3a-4306-8c0f-8009351bb119
+worldId: '@shared:m'

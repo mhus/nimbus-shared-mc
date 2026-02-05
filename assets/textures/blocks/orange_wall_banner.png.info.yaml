@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813808
+  date: 2026-01-30T22:56:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:56:48.623+00:00
+createdBy: AI-Generator
+enabled: true
+name: orange_wall_banner.png
+path: textures/blocks/orange_wall_banner.png
+publicData:
+  author: DALL-E
+  description: "This asset presents a blurry, warm orange and yellow gradient texture\
+    \ featuring horizontal bands of alternating brightness, likely intended as a background\
+    \ element or a simple wall/banner texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Orange Wall Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 850
+storageId: 339f4630-8a33-4e54-851f-8eaa373d89e3
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816933
+  date: 2026-01-30T23:48:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:48:53.045+00:00
+createdBy: AI-Generator
+enabled: true
+name: repeater.png
+path: textures/blocks/repeater.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating grid pattern of soft, glowing reddish-orange\
+    \ squares with bright white centers, suggesting a dynamic background, energy field,\
+    \ or UI element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Repeater block (TOP_OFF side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 887
+storageId: b6927a46-d48d-4d18-8f33-021424986742
+worldId: '@shared:m'

@@ -1,0 +1,23 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769028987
+  date: 2026-01-21T20:56:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:56:27.685+00:00
+createdBy: editor
+enabled: true
+name: pink_tulip.png
+path: textures/block/plant/pink_tulip.png
+publicData:
+  category: textures
+  color: "#dcdedb"
+  description: "The image shows a pixelated pink tulip with a green stem and leaves.\
+    \ It has a low-resolution, retro, or 8-bit aesthetic."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 284
+storageId: 000040fe-cc54-4b55-83f5-ac4704a19798
+worldId: '@shared:m'

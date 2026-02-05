@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769028893
+  date: 2026-01-21T20:54:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:54:53.683+00:00
+createdBy: editor
+enabled: true
+name: grass.png
+path: textures/block/plant/grass.png
+publicData:
+  category: textures
+  color: "#c5bfb7"
+  description: The image shows a pixelated asset that resembles a clump of tan-colored
+    grass or wheat. Its low resolution and blocky style suggest it's intended for
+    use in a retro-style video game or digital art.
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 295
+storageId: b0834084-2e43-4666-a92b-eadc3a019545
+worldId: '@shared:m'

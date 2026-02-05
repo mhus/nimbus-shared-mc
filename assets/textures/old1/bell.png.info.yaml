@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802806
+  date: 2026-01-30T19:53:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:26.435+00:00
+createdBy: editor
+enabled: true
+name: bell.png
+path: textures/old1/bell.png
+publicData:
+  author: DALL-E
+  description: "The image displays an extremely blurry and pixelated grid of indistinct\
+    \ squares in muted shades of dark blue, gray, brown, and cream, with faint, glowing\
+    \ outlines, making it impossible to identify any"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bell texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 960
+storageId: df3c1e8e-7179-4c38-ad23-e544b1b5420e
+worldId: '@shared:m'

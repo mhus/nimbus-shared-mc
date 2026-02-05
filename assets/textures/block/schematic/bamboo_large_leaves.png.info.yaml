@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.349+00:00
+createdBy: editor
+enabled: true
+name: bamboo_large_leaves.png
+path: textures/block/schematic/bamboo_large_leaves.png
+publicData:
+  category: textures
+  description: "This pixel-art game asset depicts a cluster of large, elongated bamboo\
+    \ leaves rendered in various shades of vibrant and dark green, suggesting dense\
+    \ foliage suitable for environmental decoration."
+  extension: .png
+  mimeType: image/png
+size: 271
+storageId: bce4ef12-b1d1-44e2-80f5-48114c80cebb
+worldId: '@shared:m'

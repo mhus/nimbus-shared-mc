@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821519
+  date: 2026-01-31T01:05:19.000+00:00
+_schema: 1.0.0
+blockId: lava_cauldron
+createdAt: 2026-01-31T01:05:19.350+00:00
+enabled: true
+publicData:
+  _id: lava_cauldron
+  description: Minecraft Lava Cauldron
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/lava_still.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/cauldron_top.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/cauldron_bottom.png
+            transparent: false
+  title: Lava Cauldron
+  type: UTILITY
+updatedAt: 2026-01-31T01:05:19.350+00:00
+worldId: '@shared:m'

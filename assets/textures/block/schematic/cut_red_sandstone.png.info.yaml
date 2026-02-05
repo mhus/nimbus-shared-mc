@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.867+00:00
+createdBy: editor
+enabled: true
+name: cut_red_sandstone.png
+path: textures/block/schematic/cut_red_sandstone.png
+publicData:
+  category: textures
+  description: "This game asset depicts a reddish-orange, cut sandstone block texture,\
+    \ featuring rectangular segments with subtle shading that suggests a building\
+    \ material or wall component."
+  extension: .png
+  mimeType: image/png
+size: 309
+storageId: 9bdf8d56-0a6e-484e-b2a3-e8674c524378
+worldId: '@shared:m'

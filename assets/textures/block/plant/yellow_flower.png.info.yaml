@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029084
+  date: 2026-01-21T20:58:04.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:58:04.269+00:00
+createdBy: editor
+enabled: true
+name: yellow_flower.png
+path: textures/block/plant/yellow_flower.png
+publicData:
+  category: textures
+  color: "#e5e5db"
+  description: "The image shows a pixelated yellow flower with a green stem and leaves,\
+    \ against a white background.  It has a simple, retro-style aesthetic often used\
+    \ in games."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 313
+storageId: b7345fc8-bc59-4c33-a805-6e55fdebee7d
+worldId: '@shared:m'

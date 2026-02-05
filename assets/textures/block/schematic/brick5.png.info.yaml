@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.915+00:00
+createdBy: editor
+enabled: true
+name: brick5.png
+path: textures/block/schematic/brick5.png
+publicData:
+  category: textures
+  description: "This pixel art game asset depicts a reddish-brown brick wall texture,\
+    \ featuring rectangular bricks with subtle variations in color, suggesting a sturdy\
+    \ building material or background element."
+  extension: .png
+  mimeType: image/png
+size: 353
+storageId: 8e0d5fa0-274a-46d0-89ff-d8472fb19fe4
+worldId: '@shared:m'

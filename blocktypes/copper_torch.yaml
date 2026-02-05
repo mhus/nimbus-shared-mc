@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821383
+  date: 2026-01-31T01:03:03.000+00:00
+_schema: 1.0.0
+blockId: copper_torch
+createdAt: 2026-01-31T01:03:03.826+00:00
+enabled: true
+publicData:
+  _id: copper_torch
+  description: Minecraft Copper Torch
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/copper_torch.png
+            transparent: false
+  title: Copper Torch
+  type: DECORATION
+updatedAt: 2026-01-31T01:03:03.827+00:00
+worldId: '@shared:m'

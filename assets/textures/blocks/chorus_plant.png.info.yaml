@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807904
+  date: 2026-01-30T21:18:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:18:24.852+00:00
+createdBy: AI-Generator
+enabled: true
+name: chorus_plant.png
+path: textures/blocks/chorus_plant.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated and blurry game asset displays a repeating grid\
+    \ of faint light green and pale brown rectangular shapes, suggesting a very low-resolution\
+    \ texture for a chorus plant."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chorus Plant block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 933
+storageId: 2b90f9c6-c6ae-47dd-84a7-47861d9f524f
+worldId: '@shared:m'

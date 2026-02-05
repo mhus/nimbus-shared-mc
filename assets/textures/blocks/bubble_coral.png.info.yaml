@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806848
+  date: 2026-01-30T21:00:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:00:48.220+00:00
+createdBy: AI-Generator
+enabled: true
+name: bubble_coral.png
+path: textures/blocks/bubble_coral.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a blurry, muted reddish-brown coloration,\
+    \ serving as a representation for bubble coral."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bubble Coral block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 829
+storageId: d78a57e5-7040-4fd0-a9d7-c7b113c5ec28
+worldId: '@shared:m'

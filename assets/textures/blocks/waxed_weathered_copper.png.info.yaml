@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820012
+  date: 2026-01-31T00:40:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:40:12.301+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_weathered_copper.png
+path: textures/blocks/waxed_weathered_copper.png
+publicData:
+  author: DALL-E
+  description: "A blurry, mottled reddish-brown texture tile, suggesting the aged\
+    \ and slightly dulled appearance of waxed, weathered copper, suitable for a game\
+    \ environment surface material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Weathered Copper block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 704
+storageId: 1c49af30-4862-465f-9f54-d1982bfe2d96
+worldId: '@shared:m'

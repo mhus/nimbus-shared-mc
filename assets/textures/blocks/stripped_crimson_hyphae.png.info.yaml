@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818747
+  date: 2026-01-31T00:19:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:19:07.402+00:00
+createdBy: AI-Generator
+enabled: true
+name: stripped_crimson_hyphae.png
+path: textures/blocks/stripped_crimson_hyphae.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a repeating pattern of soft, vertical crimson\
+    \ and pale pink stripes, creating a textured, organic surface that evokes stripped\
+    \ fungal hyphae."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stripped Crimson Hyphae block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 899
+storageId: 6f25cc5a-9e2b-4158-b732-74ac721983cf
+worldId: '@shared:m'

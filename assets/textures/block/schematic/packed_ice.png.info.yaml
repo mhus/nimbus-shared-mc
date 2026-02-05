@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.732+00:00
+createdBy: editor
+enabled: true
+name: packed_ice.png
+path: textures/block/schematic/packed_ice.png
+publicData:
+  category: textures
+  description: "A light blue, somewhat blurry texture with irregular, darker blue\
+    \ patches, likely representing packed ice or a frosty surface for a game environment."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: b802428c-196a-4f22-affc-8dd517f5ea8d
+worldId: '@shared:m'

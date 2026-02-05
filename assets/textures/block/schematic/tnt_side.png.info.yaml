@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.458+00:00
+createdBy: editor
+enabled: true
+name: tnt_side.png
+path: textures/block/schematic/tnt_side.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the side of a TNT block or dynamite bundle,\
+    \ featuring a central light beige band with a dark pixelated 'X' symbol, flanked\
+    \ by textured red sections suggesting explosive material."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: 95a6c306-2b2a-4123-938f-ba177f64b0f2
+worldId: '@shared:m'

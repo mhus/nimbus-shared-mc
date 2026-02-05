@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.936+00:00
+createdBy: editor
+enabled: true
+name: end_rod.png
+path: textures/block/schematic/end_rod.png
+publicData:
+  category: textures
+  description: "This asset depicts a glowing, slender, vertical rod, predominantly\
+    \ light yellow with a distinct purple glowing tip, representing an End Rod light\
+    \ source."
+  extension: .png
+  mimeType: image/png
+size: 259
+storageId: 842fdea4-4804-4c0b-b1fb-b6ac683029a7
+worldId: '@shared:m'

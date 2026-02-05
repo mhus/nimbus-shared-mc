@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818392
+  date: 2026-01-31T00:13:12.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:13:12.956+00:00
+createdBy: AI-Generator
+enabled: true
+name: spruce_wood.png
+path: textures/blocks/spruce_wood.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurry, repeating pattern of soft light brown\
+    \ and beige rectangular shapes, likely representing a low-resolution or out-of-focus\
+    \ spruce wood texture for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Spruce Wood block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 861
+storageId: 9df152fb-8769-4048-aee0-61db839a628c
+worldId: '@shared:m'

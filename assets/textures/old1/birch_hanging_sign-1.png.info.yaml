@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802813
+  date: 2026-01-30T19:53:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:33.606+00:00
+createdBy: editor
+enabled: true
+name: birch_hanging_sign-1.png
+path: textures/old1/birch_hanging_sign-1.png
+publicData:
+  author: DALL-E
+  description: "A very blurry, pixelated image displays a rectangular shape with light\
+    \ blue-grey and dark blue-green tones, bisected by a horizontal orange-brown band,\
+    \ likely representing a stylized birch hanging sign asset for a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Birch Hanging Sign texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 924
+storageId: 24b7f904-9952-4e90-89a4-561c15c2c69a
+worldId: '@shared:m'

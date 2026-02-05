@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.386+00:00
+createdBy: editor
+enabled: true
+name: loom_bottom1.png
+path: textures/block/schematic/loom_bottom1.png
+publicData:
+  category: textures
+  description: "This blurry, square, brown game asset features a darker brown border\
+    \ and faint symmetrical lines within, likely representing the bottom section or\
+    \ a base tile of a loom or crafting station."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 11c64aa6-fd99-43f2-8e16-87af9a5fc194
+worldId: '@shared:m'

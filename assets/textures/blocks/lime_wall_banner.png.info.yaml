@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812941
+  date: 2026-01-30T22:42:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:42:21.133+00:00
+createdBy: AI-Generator
+enabled: true
+name: lime_wall_banner.png
+path: textures/blocks/lime_wall_banner.png
+publicData:
+  author: DALL-E
+  description: "This game asset is a blurred lime-colored wall banner, featuring a\
+    \ gradient of light green and pale yellow hues, with an indistinct patterned texture,\
+    \ likely intended for in-game decoration."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Lime Wall Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 641
+storageId: e182a6d9-ea5a-4eab-bf25-a209c6dc4ac0
+worldId: '@shared:m'

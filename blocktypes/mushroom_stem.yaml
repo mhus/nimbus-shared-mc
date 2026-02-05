@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821575
+  date: 2026-01-31T01:06:15.000+00:00
+_schema: 1.0.0
+blockId: mushroom_stem
+createdAt: 2026-01-31T01:06:15.811+00:00
+enabled: true
+publicData:
+  _id: mushroom_stem
+  description: Minecraft Mushroom Stem
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/block/mushroom_stem.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/block/mushroom_stem_top.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/block/mushroom_stem_top.png
+            transparent: false
+  title: Mushroom Stem
+  type: PLANT
+updatedAt: 2026-01-31T01:06:15.811+00:00
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.001+00:00
+createdBy: editor
+enabled: true
+name: oak_log.png
+path: textures/block/schematic/oak_log.png
+publicData:
+  category: textures
+  description: "A highly pixelated and blurry texture shows a repeating pattern of\
+    \ dark and medium brown rectangular shapes, representing the rough surface of\
+    \ an oak log asset."
+  extension: .png
+  mimeType: image/png
+size: 285
+storageId: 02632a68-2dd0-4eeb-9318-700d72e007cc
+worldId: '@shared:m'

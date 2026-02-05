@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.010+00:00
+createdBy: editor
+enabled: true
+name: mushroom_block_inside.png
+path: textures/block/schematic/mushroom_block_inside.png
+publicData:
+  category: textures
+  description: "This blurred image displays a mottled texture of light tan and darker\
+    \ reddish-brown hues, suggestive of an organic, somewhat earthy material, likely\
+    \ intended as the internal surface texture for a mushroom block."
+  extension: .png
+  mimeType: image/png
+size: 255
+storageId: 5fbebe9b-b99a-4a4d-9fca-653a44c2ee93
+worldId: '@shared:m'

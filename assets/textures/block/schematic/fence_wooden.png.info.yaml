@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.158+00:00
+createdBy: editor
+enabled: true
+name: fence_wooden.png
+path: textures/block/schematic/fence_wooden.png
+publicData:
+  category: textures
+  description: "This asset displays a simple, blurry, medium brown wooden fence segment,\
+    \ characterized by its vertical structure and horizontal plank-like elements,\
+    \ intended for defining boundaries or adding rustic detail within a game."
+  extension: .png
+  mimeType: image/png
+size: 344
+storageId: b335750d-e01f-4115-9e7a-69501e26746c
+worldId: '@shared:m'

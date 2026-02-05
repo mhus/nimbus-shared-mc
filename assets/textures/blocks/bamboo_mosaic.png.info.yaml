@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804891
+  date: 2026-01-30T20:28:11.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:28:11.074+00:00
+createdBy: AI-Generator
+enabled: true
+name: bamboo_mosaic.png
+path: textures/blocks/bamboo_mosaic.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a seamless, repeating pattern of lustrous\
+    \ golden rectangles, each with a subtle gradient suggesting rounded bamboo segments,\
+    \ forming a tiled mosaic texture ideal for decorative backgrounds or UI elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Bamboo Mosaic block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 868
+storageId: 167e642a-7ed3-4447-a43f-4f7105426cf7
+worldId: '@shared:m'

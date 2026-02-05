@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821692
+  date: 2026-01-31T01:08:12.000+00:00
+_schema: 1.0.0
+blockId: raw_gold_block
+createdAt: 2026-01-31T01:08:12.896+00:00
+enabled: true
+publicData:
+  _id: raw_gold_block
+  description: Minecraft Raw Gold Block
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/raw_gold_block.png
+            transparent: false
+  title: Raw Gold Block
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:08:12.896+00:00
+worldId: '@shared:m'

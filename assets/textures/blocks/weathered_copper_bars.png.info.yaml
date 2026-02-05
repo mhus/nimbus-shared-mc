@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820331
+  date: 2026-01-31T00:45:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:45:31.103+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_copper_bars.png
+path: textures/blocks/weathered_copper_bars.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating pattern of horizontal, reddish-brown\
+    \ and dull orange bars, depicting a weathered copper texture suitable for barriers,\
+    \ fences, or decorative architectural elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Copper Bars block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 946
+storageId: 71a7449a-a8e9-44db-b726-31230d14e9be
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.658+00:00
+createdBy: editor
+enabled: true
+name: dried_kelp_side_mirror.png
+path: textures/block/schematic/dried_kelp_side_mirror.png
+publicData:
+  category: textures
+  description: "This asset displays a dark brown, rectangular section with subtle\
+    \ horizontal banding and a lighter, warmer brown top edge, suggesting the side\
+    \ of a wooden barrel or container, possibly used to store dried kel"
+  extension: .png
+  mimeType: image/png
+size: 316
+storageId: 5bafc1d5-dfc4-44bd-aeb2-dd2786136d8c
+worldId: '@shared:m'

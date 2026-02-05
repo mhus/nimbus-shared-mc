@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.199+00:00
+createdBy: editor
+enabled: true
+name: iron_door_bottom.png
+path: textures/block/schematic/iron_door_bottom.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the bottom section of a sturdy wooden\
+    \ door, featuring warm brown planks held together by two dark grey horizontal\
+    \ iron bands with small black square rivets, suggesting a fortified entrance."
+  extension: .png
+  mimeType: image/png
+size: 323
+storageId: 6a9265f6-4acd-4b3a-9cea-ad2973359e7f
+worldId: '@shared:m'

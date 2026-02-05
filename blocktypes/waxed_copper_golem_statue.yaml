@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821808
+  date: 2026-01-31T01:10:08.000+00:00
+_schema: 1.0.0
+blockId: waxed_copper_golem_statue
+createdAt: 2026-01-31T01:10:08.038+00:00
+enabled: true
+publicData:
+  _id: waxed_copper_golem_statue
+  description: Minecraft Waxed Copper Golem Statue
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/waxed_copper_golem_statue.png
+            transparent: false
+  title: Waxed Copper Golem Statue
+  type: DECORATION
+updatedAt: 2026-01-31T01:10:08.038+00:00
+worldId: '@shared:m'

@@ -1,0 +1,32 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821527
+  date: 2026-01-31T01:05:27.000+00:00
+_schema: 1.0.0
+blockId: light_blue_stained_glass_pane
+createdAt: 2026-01-31T01:05:27.186+00:00
+enabled: true
+publicData:
+  _id: light_blue_stained_glass_pane
+  description: Minecraft Light Blue Stained Glass Pane
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:textures/block/light_blue_stained_glass_pane.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: GENERATE:textures/block/light_blue_stained_glass_pane_top.png
+            transparent: false
+  title: Light Blue Stained Glass Pane
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:05:27.186+00:00
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807249
+  date: 2026-01-30T21:07:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:07:29.636+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_button.png
+path: textures/blocks/cherry_button.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating grid pattern of soft, glowing squares\
+    \ in muted shades of red and white, creating a textured background or a subtle\
+    \ design element for a game button."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Button block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 755
+storageId: d2270854-9a3e-43fe-8cfd-96af56b51789
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.264+00:00
+createdBy: editor
+enabled: true
+name: soul_torch_e.png
+path: textures/block/schematic/soul_torch_e.png
+publicData:
+  category: textures
+  description: "A small, blurry, rectangular cyan-blue glow on a black background,\
+    \ likely representing an ethereal light source or magical effect for a soul torch."
+  extension: .png
+  mimeType: image/png
+size: 165
+storageId: cef83fe2-d7af-42e5-a56f-743e9d5f9389
+worldId: '@shared:m'

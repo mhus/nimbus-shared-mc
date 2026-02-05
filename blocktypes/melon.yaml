@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821565
+  date: 2026-01-31T01:06:05.000+00:00
+_schema: 1.0.0
+blockId: melon
+createdAt: 2026-01-31T01:06:05.869+00:00
+enabled: true
+publicData:
+  _id: melon
+  description: Minecraft Melon
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/melon.png
+            transparent: false
+  title: Melon
+  type: PLANT
+updatedAt: 2026-01-31T01:06:05.869+00:00
+worldId: '@shared:m'

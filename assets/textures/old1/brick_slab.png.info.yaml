@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802864
+  date: 2026-01-30T19:54:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:24.294+00:00
+createdBy: editor
+enabled: true
+name: brick_slab.png
+path: textures/old1/brick_slab.png
+publicData:
+  author: DALL-E
+  description: "A small, pixelated, rhombus-shaped game asset depicts a textured surface\
+    \ with a grid pattern, rendered in reddish-browns, grays, and white highlights,\
+    \ suggestive of a brick slab or stone tile."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brick Slab texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 790
+storageId: 7c4a8487-d94d-4843-85ad-183ef7567afe
+worldId: '@shared:m'

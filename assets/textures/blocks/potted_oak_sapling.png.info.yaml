@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815813
+  date: 2026-01-30T23:30:13.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:30:13.830+00:00
+createdBy: AI-Generator
+enabled: true
+name: potted_oak_sapling.png
+path: textures/blocks/potted_oak_sapling.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated game asset uses a grid of square pixels to abstractly\
+    \ represent a potted oak sapling, with muted green pixels forming the upper foliage\
+    \ and brown-orange pixels defining the lower pot and trunk, accented by lighter\
+    \ highlight pixels."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Potted Oak Sapling block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 936
+storageId: 9e8197a2-9172-4d53-b1a9-2f006ed45d27
+worldId: '@shared:m'

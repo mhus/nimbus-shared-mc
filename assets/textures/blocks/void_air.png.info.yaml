@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819441
+  date: 2026-01-31T00:30:41.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:30:41.670+00:00
+createdBy: AI-Generator
+enabled: true
+name: void_air.png
+path: textures/blocks/void_air.png
+publicData:
+  author: DALL-E
+  description: "This pixelated texture features a grid-like pattern of vibrant pink\
+    \ squares against a lighter cream and subtle blue background, likely representing\
+    \ an ethereal void or a magical air effect."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Void Air block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 882
+storageId: c8bb4031-8bd5-4467-a000-68c08032cf87
+worldId: '@shared:m'

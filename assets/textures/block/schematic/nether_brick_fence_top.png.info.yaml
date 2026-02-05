@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.126+00:00
+createdBy: editor
+enabled: true
+name: nether_brick_fence_top.png
+path: textures/block/schematic/nether_brick_fence_top.png
+publicData:
+  category: textures
+  description: "This blurry, dark reddish-brown and black pixel art texture depicts\
+    \ the top connection point of a nether brick fence, featuring a central square\
+    \ with four faint, cross-shaped beams extending outwards."
+  extension: .png
+  mimeType: image/png
+size: 211
+storageId: 3aa86283-694c-4fe4-828e-20a11c418e3e
+worldId: '@shared:m'

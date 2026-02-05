@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805997
+  date: 2026-01-30T20:46:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:46:37.491+00:00
+createdBy: AI-Generator
+enabled: true
+name: blackstone_wall.png
+path: textures/blocks/blackstone_wall.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a tileable, dark reddish-brown (maroon/sepia)\
+    \ texture featuring a repeating grid of faint, blurry lighter square or diamond\
+    \ shapes, designed to represent a robust stone or brick wall."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Blackstone Wall block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 848
+storageId: e4a5e087-fef0-4edd-b5d4-908e0fad5605
+worldId: '@shared:m'

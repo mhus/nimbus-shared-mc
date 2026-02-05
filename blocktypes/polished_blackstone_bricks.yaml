@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821642
+  date: 2026-01-31T01:07:22.000+00:00
+_schema: 1.0.0
+blockId: polished_blackstone_bricks
+createdAt: 2026-01-31T01:07:22.705+00:00
+enabled: true
+publicData:
+  _id: polished_blackstone_bricks
+  description: Minecraft Polished Blackstone Bricks
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/polished_blackstone_bricks.png
+            transparent: false
+  title: Polished Blackstone Bricks
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:07:22.705+00:00
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816553
+  date: 2026-01-30T23:42:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:42:33.228+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_nether_brick_wall.png
+path: textures/blocks/red_nether_brick_wall.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a repeating pattern of reddish-orange bricks with\
+    \ subtle variations in shade, forming a rough, textured surface characteristic\
+    \ of a Red Nether Brick Wall."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Nether Brick Wall block (TOP side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 954
+storageId: 9c2b3345-3afa-4828-b6a4-2b9f6c88696d
+worldId: '@shared:m'

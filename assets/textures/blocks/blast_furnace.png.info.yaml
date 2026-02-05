@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806017
+  date: 2026-01-30T20:46:57.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:46:57.663+00:00
+createdBy: AI-Generator
+enabled: true
+name: blast_furnace.png
+path: textures/blocks/blast_furnace.png
+publicData:
+  author: DALL-E
+  description: "This pixelated texture features a grid of squares in warm orange and\
+    \ light brown tones, with brighter highlights suggesting intense heat, likely\
+    \ representing the glowing interior or heated surface of a blast furnace."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Blast Furnace block (FRONT side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 950
+storageId: 31cbd9ec-9953-4d6e-8b34-ca6cd3e8ed3c
+worldId: '@shared:m'

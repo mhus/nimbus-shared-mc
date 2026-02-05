@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814282
+  date: 2026-01-30T23:04:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:04:42.836+00:00
+createdBy: AI-Generator
+enabled: true
+name: pale_oak_fence_gate.png
+path: textures/blocks/pale_oak_fence_gate.png
+publicData:
+  author: DALL-E
+  description: "This pixel-art asset depicts a pale oak fence gate, featuring alternating\
+    \ horizontal light brown and off-white stripes with a subtle grid pattern, giving\
+    \ it a textured, wood-like appearance suitable for a rustic barrier in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pale Oak Fence Gate block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 691
+storageId: 0addcacb-6956-4734-b974-4ba68c147f6c
+worldId: '@shared:m'

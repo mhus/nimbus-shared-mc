@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818098
+  date: 2026-01-31T00:08:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:08:18.232+00:00
+createdBy: AI-Generator
+enabled: true
+name: spruce_button.png
+path: textures/blocks/spruce_button.png
+publicData:
+  author: DALL-E
+  description: "A small, blurry light green and pale yellow texture features faint,\
+    \ repeating rounded highlights, likely intended as a visual element for a spruce-themed\
+    \ game button."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Spruce Button block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 827
+storageId: 957c87fb-9558-4770-b5cd-a729d0359a40
+worldId: '@shared:m'

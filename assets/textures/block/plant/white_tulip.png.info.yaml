@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029076
+  date: 2026-01-21T20:57:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:57:56.199+00:00
+createdBy: editor
+enabled: true
+name: white_tulip.png
+path: textures/block/plant/white_tulip.png
+publicData:
+  category: textures
+  color: "#858a83"
+  description: "The image shows a pixelated, low-resolution depiction of a white tulip\
+    \ with a green stem and leaves, likely intended as a game asset. It is surrounded\
+    \ by white and black pixels, which may represent transparency or a border."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 296
+storageId: f6b204c5-7662-4cba-90f4-6ccb7a37a0a0
+worldId: '@shared:m'

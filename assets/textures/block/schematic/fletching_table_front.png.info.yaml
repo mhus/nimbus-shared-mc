@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.282+00:00
+createdBy: editor
+enabled: true
+name: fletching_table_front.png
+path: textures/block/schematic/fletching_table_front.png
+publicData:
+  category: textures
+  description: "This pixel art asset portrays a rustic wooden fletching table, featuring\
+    \ two light-colored shafts, a pink fletching component, and a small grey tool\
+    \ arranged on and around a central brown work surface against a dark wooden background."
+  extension: .png
+  mimeType: image/png
+size: 533
+storageId: 2079c1c8-c6b7-4a0e-8950-2f1f0bbe8683
+worldId: '@shared:m'

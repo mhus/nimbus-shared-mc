@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.007+00:00
+createdBy: editor
+enabled: true
+name: fence_acacia.png
+path: textures/block/schematic/fence_acacia.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a reddish-brown acacia wood fence\
+    \ segment, characterized by simple vertical posts and horizontal rails, intended\
+    \ for building boundaries or enclosures."
+  extension: .png
+  mimeType: image/png
+size: 312
+storageId: 4f8813a4-c7c8-4b35-9a61-00345d4f9b02
+worldId: '@shared:m'

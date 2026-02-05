@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805905
+  date: 2026-01-30T20:45:05.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:45:05.032+00:00
+createdBy: AI-Generator
+enabled: true
+name: black_wall_banner.png
+path: textures/blocks/black_wall_banner.png
+publicData:
+  author: DALL-E
+  description: "The asset is an extremely blurred, dark gray image featuring a grid-like\
+    \ pattern of indistinct squares, making any specific object or game element unidentifiable."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Black Wall Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 453
+storageId: 97baa2a7-b788-472d-9c0f-705435f714d2
+worldId: '@shared:m'

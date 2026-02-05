@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802870
+  date: 2026-01-30T19:54:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:30.797+00:00
+createdBy: editor
+enabled: true
+name: brown_stained_glass_pane.png
+path: textures/old1/brown_stained_glass_pane.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a repeating pattern of dark brown and reddish-orange\
+    \ rectangular segments, forming a pixelated, grid-like stained glass pane with\
+    \ subtle highlights, designed as a decorative, translucent building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brown Stained Glass Pane texture for high\
+      \ quality game development, designed for an overhead view. The texture must\
+      \ be seamless and tileable, ensuring it can be used as a repeating background\
+      \ in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 806
+storageId: 1104bf02-fcfe-48c2-ac53-13e0e80145f8
+worldId: '@shared:m'

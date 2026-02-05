@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029761
+  date: 2026-01-21T21:09:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:09:21.417+00:00
+createdBy: editor
+enabled: true
+name: leaves_yellow.png
+path: textures/block/tree/leaves_yellow.png
+publicData:
+  category: textures
+  color: "#736b2e"
+  description: "The image shows a blurred, abstract pattern of yellow shapes on a\
+    \ black background, resembling a cluster of leaves.  The yellow color varies in\
+    \ intensity, creating a sense of depth and texture."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 6404
+storageId: f237c7af-daf5-4ec3-97d0-260cd87cb4de
+worldId: '@shared:m'

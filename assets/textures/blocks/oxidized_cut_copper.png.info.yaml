@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814042
+  date: 2026-01-30T23:00:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:00:42.122+00:00
+createdBy: AI-Generator
+enabled: true
+name: oxidized_cut_copper.png
+path: textures/blocks/oxidized_cut_copper.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a seamless grid pattern of subtly shaded\
+    \ brown squares, creating the appearance of a textured, cut building material,\
+    \ likely representing oxidized copper in an early or specific brown patina stage."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oxidized Cut Copper block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 840
+storageId: 9f59a6cf-1b37-497a-80d0-d34b40e36bab
+worldId: '@shared:m'

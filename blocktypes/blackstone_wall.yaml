@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821316
+  date: 2026-01-31T01:01:56.000+00:00
+_schema: 1.0.0
+blockId: blackstone_wall
+createdAt: 2026-01-31T01:01:56.385+00:00
+enabled: true
+publicData:
+  _id: blackstone_wall
+  description: Minecraft Blackstone Wall
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/blackstone_wall.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/blackstone_wall.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/blackstone_wall.png
+            transparent: false
+  title: Blackstone Wall
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:01:56.385+00:00
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812793
+  date: 2026-01-30T22:39:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:39:53.138+00:00
+createdBy: AI-Generator
+enabled: true
+name: lime_carpet.png
+path: textures/blocks/lime_carpet.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a vibrant lime green and yellowish-green gradient\
+    \ with subtle vertical stripes, representing a textured carpet for in-game flooring."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Lime Carpet block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 692
+storageId: ae778bd8-db24-459e-a7c7-ef42db89ecc5
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.348+00:00
+createdBy: editor
+enabled: true
+name: blue_concrete_powder.png
+path: textures/block/schematic/blue_concrete_powder.png
+publicData:
+  category: textures
+  description: "This asset displays a dark, desaturated blue, mottled texture with\
+    \ subtle speckling, representing a block of blue concrete powder in a game."
+  extension: .png
+  mimeType: image/png
+size: 277
+storageId: 0d6494e4-7de9-40d6-98f4-2efd5340c04b
+worldId: '@shared:m'

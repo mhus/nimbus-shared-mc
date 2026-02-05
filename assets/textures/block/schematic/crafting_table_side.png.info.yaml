@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.474+00:00
+createdBy: editor
+enabled: true
+name: crafting_table_side.png
+path: textures/block/schematic/crafting_table_side.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts the brown wooden side of a crafting\
+    \ table, featuring a dark top border and a lighter central panel containing blurry\
+    \ grey-white shapes that suggest a hammer and a piece of cloth, indicating tools\
+    \ or materials for crafting."
+  extension: .png
+  mimeType: image/png
+size: 343
+storageId: 6b6ea773-cc6e-4408-8a1b-4123b34beddf
+worldId: '@shared:m'

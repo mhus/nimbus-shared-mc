@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820635
+  date: 2026-01-31T00:50:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:50:35.551+00:00
+createdBy: AI-Generator
+enabled: true
+name: wet_sponge.png
+path: textures/blocks/wet_sponge.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a light brown and beige, porous rectangular object\
+    \ with a damp appearance, representing a wet sponge game item."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Wet Sponge block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 852
+storageId: 18491cbd-7b05-46b1-8e95-631a9de24ff6
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.858+00:00
+createdBy: editor
+enabled: true
+name: cobblestone2.png
+path: textures/block/schematic/cobblestone2.png
+publicData:
+  category: textures
+  description: "This tileable game texture features a dense, repeating pattern of\
+    \ irregular, rounded cobblestones in muted shades of brown and gray, ideal for\
+    \ creating rustic paths or ground surfaces."
+  extension: .png
+  mimeType: image/png
+size: 254
+storageId: b1477adc-23f4-407d-a081-bc168f6ef50c
+worldId: '@shared:m'

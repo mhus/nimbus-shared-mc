@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029672
+  date: 2026-01-21T21:07:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:07:52.174+00:00
+createdBy: editor
+enabled: true
+name: dark_oak_leaves.png
+path: textures/block/tree/dark_oak_leaves.png
+publicData:
+  category: textures
+  color: "#506b54"
+  description: "The image shows a cluster of stylized, dark green oak leaves against\
+    \ a light grey background.  The leaves have a slightly blurry or pixelated appearance,\
+    \ suggesting it's a small texture tile."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 288
+storageId: 8bf23b31-aa72-4060-bf2e-47f680b30f8b
+worldId: '@shared:m'

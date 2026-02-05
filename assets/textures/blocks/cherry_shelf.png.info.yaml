@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807452
+  date: 2026-01-30T21:10:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:10:52.898+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_shelf.png
+path: textures/blocks/cherry_shelf.png
+publicData:
+  author: DALL-E
+  description: "A highly pixelated and blurry game asset depicts a reddish-brown,\
+    \ blocky shelf-like structure with faint, lighter colored forms on top, likely\
+    \ representing a wooden shelf displaying items such as cherries."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Shelf block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 870
+storageId: f40db453-097a-4c70-9c28-8b9ba380381b
+worldId: '@shared:m'

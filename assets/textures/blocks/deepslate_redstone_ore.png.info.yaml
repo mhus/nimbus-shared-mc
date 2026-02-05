@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810375
+  date: 2026-01-30T21:59:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:59:35.942+00:00
+createdBy: AI-Generator
+enabled: true
+name: deepslate_redstone_ore.png
+path: textures/blocks/deepslate_redstone_ore.png
+publicData:
+  author: DALL-E
+  description: "This blurry, mottled dark reddish-brown image represents a deepslate\
+    \ redstone ore block, characterized by its dark stone and glowing red specks,\
+    \ though specific textures are obscured."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Deepslate Redstone Ore block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 657
+storageId: c5046b9f-26b3-4102-8e2c-96d20ff6bbbc
+worldId: '@shared:m'

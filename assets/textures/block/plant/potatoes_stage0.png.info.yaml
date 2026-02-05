@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029000
+  date: 2026-01-21T20:56:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:56:40.501+00:00
+createdBy: editor
+enabled: true
+name: potatoes_stage0.png
+path: textures/block/plant/potatoes_stage0.png
+publicData:
+  category: textures
+  color: "#b0bab1"
+  description: "The image shows a small, pixelated patch of green vegetation against\
+    \ a white background, with a small black bar at the top. Given the filename, it\
+    \ likely represents the initial growth stage of a potato plant."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 225
+storageId: 52bf429b-c615-4004-84a3-060dcb31ebdc
+worldId: '@shared:m'

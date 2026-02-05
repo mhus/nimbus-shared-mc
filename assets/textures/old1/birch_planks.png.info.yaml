@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802813
+  date: 2026-01-30T19:53:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:53:33.686+00:00
+createdBy: editor
+enabled: true
+name: birch_planks.png
+path: textures/old1/birch_planks.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset displays a tiled texture of light beige\
+    \ birch planks with subtle darker brown lines and variations, ideal for crafting\
+    \ or building in a game world."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Birch Planks texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 860
+storageId: 74c06db9-d1ba-4280-a9db-74bd0bdd8fe6
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.725+00:00
+createdBy: editor
+enabled: true
+name: coal_ore1.png
+path: textures/block/schematic/coal_ore1.png
+publicData:
+  category: textures
+  description: "A pixel art icon depicts a small cluster of dark, irregular lumps,\
+    \ rendered in shades of black and deep grey with faint highlights, representing\
+    \ coal ore."
+  extension: .png
+  mimeType: image/png
+size: 332
+storageId: dbecb01b-4162-46b5-b221-f5cca5468b94
+worldId: '@shared:m'

@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802864
+  date: 2026-01-30T19:54:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:24.262+00:00
+createdBy: editor
+enabled: true
+name: brick_wall.png
+path: textures/old1/brick_wall.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset depicts a repeating pattern of reddish-orange\
+    \ rectangular bricks separated by dark gray mortar lines, representing a textured\
+    \ brick wall."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brick Wall texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 857
+storageId: eb401bd8-07b8-4462-a5b0-9ac9bf315d33
+worldId: '@shared:m'

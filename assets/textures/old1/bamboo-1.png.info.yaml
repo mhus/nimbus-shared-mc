@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802755
+  date: 2026-01-30T19:52:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:35.261+00:00
+createdBy: editor
+enabled: true
+name: bamboo-1.png
+path: textures/old1/bamboo-1.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated tileable texture, featuring a dense interplay\
+    \ of greens, browns, and hints of yellow, depicts a natural bamboo forest or foliage\
+    \ for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bamboo texture for high quality game development,\
+      \ designed for an overhead view. The texture must be seamless and tileable,\
+      \ ensuring it can be used as a repeating background in a top-down perspective."
+  source: AI Generated
+  width: 16
+size: 878
+storageId: 84110e9c-ab41-4f4f-a354-cc77614cac0a
+worldId: '@shared:m'

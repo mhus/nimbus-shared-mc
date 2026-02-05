@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.740+00:00
+createdBy: editor
+enabled: true
+name: gray_concrete_powder.png
+path: textures/block/schematic/gray_concrete_powder.png
+publicData:
+  category: textures
+  description: "This asset presents a muted brownish-gray, softly textured surface\
+    \ with subtle, irregular tonal variations, clearly representing gray concrete\
+    \ powder for a game."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: 777b8ff5-a24c-4203-afb3-281ca7194df7
+worldId: '@shared:m'

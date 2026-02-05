@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.468+00:00
+createdBy: editor
+enabled: true
+name: stonecutter_side1.png
+path: textures/block/schematic/stonecutter_side1.png
+publicData:
+  category: textures
+  description: "This pixelated side view of a game block features a green upper section,\
+    \ a light gray horizontal band in the middle, and a brown lower base, depicting\
+    \ a stonecutter's workstation."
+  extension: .png
+  mimeType: image/png
+size: 284
+storageId: ff3ebed6-918f-441d-a2d6-3a7df47d340b
+worldId: '@shared:m'

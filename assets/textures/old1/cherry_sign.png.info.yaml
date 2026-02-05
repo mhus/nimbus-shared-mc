@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802935
+  date: 2026-01-30T19:55:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:35.890+00:00
+createdBy: editor
+enabled: true
+name: cherry_sign.png
+path: textures/old1/cherry_sign.png
+publicData:
+  author: DALL-E
+  description: "This pixel art icon depicts a single, large, vibrant red cherry with\
+    \ a green stem and a small dark leaf, centered on a white background with red\
+    \ striped borders and framed by a light blue outline, likely representing a bonus\
+    \ item or slot machine symbol."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Sign texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 837
+storageId: 54abc2dc-3875-436b-bd9f-d14bb51e7802
+worldId: '@shared:m'

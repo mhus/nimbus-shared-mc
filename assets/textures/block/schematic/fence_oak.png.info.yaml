@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.136+00:00
+createdBy: editor
+enabled: true
+name: fence_oak.png
+path: textures/block/schematic/fence_oak.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a segment of an oak wooden fence,\
+    \ characterized by its warm brown tones, horizontal planks, and a central vertical\
+    \ support, intended for use as a boundary or barrier in a game environment."
+  extension: .png
+  mimeType: image/png
+size: 324
+storageId: 0a431cef-79db-4b48-9b4a-c05e7f345cec
+worldId: '@shared:m'

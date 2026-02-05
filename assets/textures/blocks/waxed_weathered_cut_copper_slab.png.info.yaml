@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820232
+  date: 2026-01-31T00:43:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:43:52.051+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_weathered_cut_copper_slab.png
+path: textures/blocks/waxed_weathered_cut_copper_slab.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a uniform, dull reddish-orange or coppery-brown\
+    \ color with subtle blurry variations, representing the weathered and waxed surface\
+    \ of a cut copper slab."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Weathered Cut Copper Slab block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 740
+storageId: e9a9c52f-aab1-4a94-85d3-8b07d4f99126
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.458+00:00
+createdBy: editor
+enabled: true
+name: wheat_stage7-1.png
+path: textures/block/schematic/wheat_stage7-1.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a cluster of ripe, golden-brown\
+    \ wheat stalks standing against a dark green background, representing a fully\
+    \ grown crop ready for harvest in a farming simulation."
+  extension: .png
+  mimeType: image/png
+size: 307
+storageId: fb43eb48-f126-47a2-876e-41148445a670
+worldId: '@shared:m'

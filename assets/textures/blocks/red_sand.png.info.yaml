@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816590
+  date: 2026-01-30T23:43:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:43:10.517+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_sand.png
+path: textures/blocks/red_sand.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a seamless, textured tile of reddish-brown sand,\
+    \ featuring subtle variations in color and lightness that suggest a granular surface,\
+    \ ideal for representing desert terrain or a Martian landscape."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Sand block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 917
+storageId: 1712d877-c06f-42f9-a1f7-3a4f64f65e98
+worldId: '@shared:m'

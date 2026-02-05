@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029609
+  date: 2026-01-21T21:06:49.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:06:49.436+00:00
+createdBy: editor
+enabled: true
+name: birch_leaves.png
+path: textures/block/tree/birch_leaves.png
+publicData:
+  category: textures
+  color: "#cba482"
+  description: "The image shows a blurred, abstract texture of what appears to be\
+    \ foliage, using predominantly shades of brown and white. The pattern suggests\
+    \ a dense covering, potentially simulating birch leaves."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 252
+storageId: 29a0d811-72ac-4c71-84da-f564b4de355c
+worldId: '@shared:m'

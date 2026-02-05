@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.168+00:00
+createdBy: editor
+enabled: true
+name: fern.png
+path: textures/block/schematic/fern.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a small, light brown, spiky object\
+    \ with multiple pointed segments arranged radially, strongly suggesting a stylized\
+    \ or withered fern against a dark green background."
+  extension: .png
+  mimeType: image/png
+size: 323
+storageId: 98362bd8-b4ae-471f-80de-b1bc34a94033
+worldId: '@shared:m'

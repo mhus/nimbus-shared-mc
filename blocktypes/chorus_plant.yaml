@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821368
+  date: 2026-01-31T01:02:48.000+00:00
+_schema: 1.0.0
+blockId: chorus_plant
+createdAt: 2026-01-31T01:02:48.682+00:00
+enabled: true
+publicData:
+  _id: chorus_plant
+  description: Minecraft Chorus Plant
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/chorus_plant.png
+            transparent: false
+  title: Chorus Plant
+  type: PLANT
+updatedAt: 2026-01-31T01:02:48.682+00:00
+worldId: '@shared:m'

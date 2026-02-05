@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.514+00:00
+createdBy: editor
+enabled: true
+name: basalt_top.png
+path: textures/block/schematic/basalt_top.png
+publicData:
+  category: textures
+  description: "This dark brown and grey textured image depicts the top surface of\
+    \ a basalt block, characterized by a repeating pattern of subtly shaded hexagonal\
+    \ columns."
+  extension: .png
+  mimeType: image/png
+size: 253
+storageId: 25bdae19-f733-4ed6-b0e3-4cc78c180664
+worldId: '@shared:m'

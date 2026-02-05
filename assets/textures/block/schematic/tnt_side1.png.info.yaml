@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.474+00:00
+createdBy: editor
+enabled: true
+name: tnt_side1.png
+path: textures/block/schematic/tnt_side1.png
+publicData:
+  category: textures
+  description: "A pixelated beige skull with dark eye sockets is centered on a dark\
+    \ brown wooden background with two horizontal bands, representing a danger warning\
+    \ on a barrel or crate, likely indicating explosives."
+  extension: .png
+  mimeType: image/png
+size: 297
+storageId: 9dc07208-dad5-4d45-93ea-5d9a521e5256
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821486
+  date: 2026-01-31T01:04:46.000+00:00
+_schema: 1.0.0
+blockId: green_stained_glass
+createdAt: 2026-01-31T01:04:46.942+00:00
+enabled: true
+publicData:
+  _id: green_stained_glass
+  description: Minecraft Green Stained Glass
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/green_stained_glass.png
+            transparent: false
+  title: Green Stained Glass
+  type: DECORATION
+updatedAt: 2026-01-31T01:04:46.942+00:00
+worldId: '@shared:m'

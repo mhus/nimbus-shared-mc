@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812302
+  date: 2026-01-30T22:31:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:31:42.318+00:00
+createdBy: AI-Generator
+enabled: true
+name: ice.png
+path: textures/blocks/ice.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a seamless, repeating texture of blurred light\
+    \ teal and white squares, creating a soft, translucent appearance suitable for\
+    \ an ice or frozen water surface in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Ice block (ALL side). Minecraft-style, 16x16\
+      \ pixels, seamless tileable pattern, simple clean design, no borders, suitable\
+      \ for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 765
+storageId: d66f5906-b4b8-4c70-aed7-cc833ef890f3
+worldId: '@shared:m'

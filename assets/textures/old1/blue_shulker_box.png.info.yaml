@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802849
+  date: 2026-01-30T19:54:09.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:09.996+00:00
+createdBy: editor
+enabled: true
+name: blue_shulker_box.png
+path: textures/old1/blue_shulker_box.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset depicts a blue shulker box, characterized\
+    \ by its varying shades of blue and a faint, grid-like textured surface, indicative\
+    \ of a blocky storage container."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Shulker Box texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 947
+storageId: 21e90664-f4c8-4602-ae9f-feb2d0f0ea8f
+worldId: '@shared:m'

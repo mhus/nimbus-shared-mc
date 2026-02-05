@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820910
+  date: 2026-01-31T00:55:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:55:10.252+00:00
+createdBy: AI-Generator
+enabled: true
+name: wildflowers.png
+path: textures/blocks/wildflowers.png
+publicData:
+  author: DALL-E
+  description: "A blurry, pixelated texture features soft, indistinct blobs of pink,\
+    \ yellow, light blue, and various greens, likely representing a vibrant field\
+    \ of wildflowers or a flowery ground cover for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Wildflowers block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 908
+storageId: eb923595-93a3-4392-a96d-63a39fe4fe5a
+worldId: '@shared:m'

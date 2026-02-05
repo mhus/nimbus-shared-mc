@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.519+00:00
+createdBy: editor
+enabled: true
+name: white_concrete.png
+path: textures/block/schematic/white_concrete.png
+publicData:
+  category: textures
+  description: "This blurry, light beige texture features faint, irregular darker\
+    \ patches, suggesting a subtle, warm-toned concrete or stone surface suitable\
+    \ for a tileable game material."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 3116bc20-56cf-40e4-81a0-35ed8df51d8f
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762192
+  date: 2026-01-30T08:36:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:32.407+00:00
+createdBy: editor
+enabled: true
+name: spruce_bark_top.png
+path: textures/block/schematic/spruce_bark_top.png
+publicData:
+  category: textures
+  description: "This dark brown, pixelated texture features a repeating pattern of\
+    \ slightly lighter, blurry squares, intended as the top surface or end grain for\
+    \ a spruce tree bark block in a game."
+  extension: .png
+  mimeType: image/png
+size: 332
+storageId: 8cdec2ef-be20-492c-a21c-1d4a90c6eba2
+worldId: '@shared:m'

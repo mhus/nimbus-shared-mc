@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820171
+  date: 2026-01-31T00:42:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:42:51.396+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_weathered_copper_lantern.png
+path: textures/blocks/waxed_weathered_copper_lantern.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a weathered copper lantern, its aged, reddish-brown\
+    \ metallic surface given a subtle, protective sheen by a wax finish, designed\
+    \ to serve as an atmospheric light source."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Weathered Copper Lantern block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 789
+storageId: 56559112-0250-438e-9856-ddf7b8ae5342
+worldId: '@shared:m'

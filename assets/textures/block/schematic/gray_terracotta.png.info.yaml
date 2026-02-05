@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762181
+  date: 2026-01-30T08:36:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:21.791+00:00
+createdBy: editor
+enabled: true
+name: gray_terracotta.png
+path: textures/block/schematic/gray_terracotta.png
+publicData:
+  category: textures
+  description: "This asset displays a muted, brownish-gray textured surface with subtle\
+    \ variations, suggesting a rough, tileable material like gray terracotta, suitable\
+    \ for architectural elements or ground cover in a game."
+  extension: .png
+  mimeType: image/png
+size: 293
+storageId: 78fc6415-f5af-4ee4-9f93-eb3e3ac0026b
+worldId: '@shared:m'

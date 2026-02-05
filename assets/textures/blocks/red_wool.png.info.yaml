@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816777
+  date: 2026-01-30T23:46:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:46:17.393+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_wool.png
+path: textures/blocks/red_wool.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a square of textured material, predominantly in\
+    \ shades of red with brighter highlights, representing a block of red wool used\
+    \ for crafting or decoration in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Wool block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 994
+storageId: c929dd5e-f9f7-4ff0-a8d1-9de3392fb669
+worldId: '@shared:m'

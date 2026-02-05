@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812019
+  date: 2026-01-30T22:26:59.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:26:59.198+00:00
+createdBy: AI-Generator
+enabled: true
+name: green_terracotta.png
+path: textures/blocks/green_terracotta.png
+publicData:
+  author: DALL-E
+  description: "This game asset features a light green, repeating grid pattern of\
+    \ soft, subtly raised, rounded squares, creating a textured surface for a green\
+    \ terracotta block or tile suitable for in-game construction."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Green Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 918
+storageId: 9547299b-3ced-45be-a65e-4f3061424d48
+worldId: '@shared:m'

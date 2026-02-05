@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802850
+  date: 2026-01-30T19:54:10.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:10.164+00:00
+createdBy: editor
+enabled: true
+name: blue_wall_banner.png
+path: textures/old1/blue_wall_banner.png
+publicData:
+  author: DALL-E
+  description: "This blurry blue game asset appears to be a symmetrical wall banner\
+    \ or decorative panel, featuring lighter blue, almost white, reflective highlights\
+    \ against a darker blue background, suggesting a metallic or polished surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Blue Wall Banner texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 866
+storageId: aab83b60-b561-4b9f-af08-056ba7228ad2
+worldId: '@shared:m'

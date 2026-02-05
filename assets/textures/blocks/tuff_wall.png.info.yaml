@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819311
+  date: 2026-01-31T00:28:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:28:31.928+00:00
+createdBy: AI-Generator
+enabled: true
+name: tuff_wall.png
+path: textures/blocks/tuff_wall.png
+publicData:
+  author: DALL-E
+  description: "This highly pixelated game asset depicts a 'tuff wall' with a repeating\
+    \ pattern of blurred green and reddish-orange rhombus-like shapes, forming a textured,\
+    \ grid-like barrier."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Tuff Wall block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 946
+storageId: 2e3b50b9-8f11-43d8-9766-df1f77d978f7
+worldId: '@shared:m'

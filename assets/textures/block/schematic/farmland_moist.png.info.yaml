@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762135
+  date: 2026-01-30T08:35:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:35.987+00:00
+createdBy: editor
+enabled: true
+name: farmland_moist.png
+path: textures/block/schematic/farmland_moist.png
+publicData:
+  category: textures
+  description: "This asset depicts a dark brown, indistinctly textured patch of moist\
+    \ farmland soil, appearing as a blurred surface with subtle variations in shade."
+  extension: .png
+  mimeType: image/png
+size: 262
+storageId: 8582b1cb-400a-4770-a655-ec723ca24fc1
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814139
+  date: 2026-01-30T23:02:19.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:02:19.488+00:00
+createdBy: AI-Generator
+enabled: true
+name: packed_mud.png
+path: textures/blocks/packed_mud.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a uniform dark olive-green color with a very\
+    \ subtle, repeating grid pattern of slightly lighter green dots, suggesting a\
+    \ simple, tileable ground or surface texture."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Packed Mud block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 706
+storageId: 35119770-d059-4aab-95b4-8ee270ad8e10
+worldId: '@shared:m'

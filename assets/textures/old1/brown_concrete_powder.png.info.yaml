@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802870
+  date: 2026-01-30T19:54:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:30.636+00:00
+createdBy: editor
+enabled: true
+name: brown_concrete_powder.png
+path: textures/old1/brown_concrete_powder.png
+publicData:
+  author: DALL-E
+  description: "This pixelated, reddish-brown block texture displays a grainy appearance\
+    \ with subtle lighter and darker variations, representing brown concrete powder\
+    \ used in-game for construction or crafting."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Brown Concrete Powder texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 901
+storageId: 309e23bc-3885-4e7a-8d0c-83a8f20f3e16
+worldId: '@shared:m'

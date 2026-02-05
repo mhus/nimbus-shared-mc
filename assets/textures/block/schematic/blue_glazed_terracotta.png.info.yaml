@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.392+00:00
+createdBy: editor
+enabled: true
+name: blue_glazed_terracotta.png
+path: textures/block/schematic/blue_glazed_terracotta.png
+publicData:
+  category: textures
+  description: "This game asset displays a dark blue, pixelated block texture featuring\
+    \ a repeating geometric pattern with a central light blue diamond shape containing\
+    \ four smaller dots, typical of a decorative glazed terracotta building block."
+  extension: .png
+  mimeType: image/png
+size: 225
+storageId: d915c07b-b9e0-4e7a-a668-1fec979540c6
+worldId: '@shared:m'

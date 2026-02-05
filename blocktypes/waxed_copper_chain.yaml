@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821806
+  date: 2026-01-31T01:10:06.000+00:00
+_schema: 1.0.0
+blockId: waxed_copper_chain
+createdAt: 2026-01-31T01:10:06.490+00:00
+enabled: true
+publicData:
+  _id: waxed_copper_chain
+  description: Minecraft Waxed Copper Chain
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: GENERATE:textures/block/chain.png
+            transparent: false
+  title: Waxed Copper Chain
+  type: DECORATION
+updatedAt: 2026-01-31T01:10:06.490+00:00
+worldId: '@shared:m'

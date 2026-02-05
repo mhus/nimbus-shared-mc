@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809368
+  date: 2026-01-30T21:42:48.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:42:48.824+00:00
+createdBy: AI-Generator
+enabled: true
+name: acacia_button-1.png
+path: textures/blocks/acacia_button-1.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a tiled grid pattern of muted green squares, each\
+    \ featuring a subtle lighter yellowish-green glow at its center, likely representing\
+    \ a textured button or UI background element with an acacia wood aesthetic."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Acacia Button block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 714
+storageId: 5be1acbe-50c8-4697-9467-193eb5a825bf
+worldId: '@shared:m'

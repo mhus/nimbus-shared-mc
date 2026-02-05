@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029858
+  date: 2026-01-21T21:10:58.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:10:58.573+00:00
+createdBy: editor
+enabled: true
+name: red_tulip.png
+path: textures/block/plant/red_tulip.png
+publicData:
+  category: textures
+  color: "#797874"
+  description: The image shows a pixelated red tulip with a green stem against a mostly
+    black background that also contains some white pixels. The style suggests it's
+    a low-resolution asset for a retro or pixel-art game.
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 306
+storageId: aec4fad4-a3b2-4575-be7f-972df9a1e1e0
+worldId: '@shared:m'

@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029194
+  date: 2026-01-21T20:59:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:59:54.559+00:00
+createdBy: editor
+enabled: true
+name: acacia_log.png
+path: textures/block/tree/acacia_log.png
+publicData:
+  category: textures
+  color: "#706154"
+  description: "The image shows a blurred, abstract texture in shades of light brown\
+    \ and dark brown, resembling the pattern of wood grain. It appears to be a low-resolution\
+    \ texture intended for use as an asset, specifically depicting an acacia log."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 291
+storageId: a6687700-c490-45c9-b848-88c81cc4b193
+worldId: '@shared:m'

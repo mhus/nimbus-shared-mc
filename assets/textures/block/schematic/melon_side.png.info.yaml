@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762184
+  date: 2026-01-30T08:36:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:24.893+00:00
+createdBy: editor
+enabled: true
+name: melon_side.png
+path: textures/block/schematic/melon_side.png
+publicData:
+  category: textures
+  description: "A dark green, somewhat blurry texture featuring subtle vertical stripes\
+    \ and lighter green highlights, representing the side rind of a melon or a similar\
+    \ fruit."
+  extension: .png
+  mimeType: image/png
+size: 271
+storageId: 0cd65c63-3adb-4eec-a951-92d38b031ca2
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812903
+  date: 2026-01-30T22:41:43.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:41:43.737+00:00
+createdBy: AI-Generator
+enabled: true
+name: lime_stained_glass_pane.png
+path: textures/blocks/lime_stained_glass_pane.png
+publicData:
+  author: DALL-E
+  description: "This pixelated asset depicts a translucent lime-colored stained glass\
+    \ pane, featuring a grid of varying bright green and yellow squares, suitable\
+    \ for in-game windows or decorative elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Lime Stained Glass Pane block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 909
+storageId: 54dbaee0-359d-480b-860d-55af6e3730db
+worldId: '@shared:m'

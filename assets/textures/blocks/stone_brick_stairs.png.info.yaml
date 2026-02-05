@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818468
+  date: 2026-01-31T00:14:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:14:28.166+00:00
+createdBy: AI-Generator
+enabled: true
+name: stone_brick_stairs.png
+path: textures/blocks/stone_brick_stairs.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a heavily blurred, uniformly light beige\
+    \ and tan texture, which, based on its filename, represents stone brick stairs,\
+    \ though no distinct brick patterns or stair forms are visually"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Stone Brick Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 725
+storageId: 7dfd6e39-0cc1-4150-a5f2-d0496fc50c01
+worldId: '@shared:m'

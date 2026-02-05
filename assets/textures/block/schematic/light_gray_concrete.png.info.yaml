@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.682+00:00
+createdBy: editor
+enabled: true
+name: light_gray_concrete.png
+path: textures/block/schematic/light_gray_concrete.png
+publicData:
+  category: textures
+  description: "This blurry, light gray concrete texture features faint, darker rectangular\
+    \ outlines suggesting a block or brick pattern, ideal for game environment surfaces\
+    \ like walls or floors."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: c02d2e24-80de-4632-82ad-2ee81b59bfae
+worldId: '@shared:m'

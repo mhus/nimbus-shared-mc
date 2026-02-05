@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.630+00:00
+createdBy: editor
+enabled: true
+name: bookshelf_top.png
+path: textures/block/schematic/bookshelf_top.png
+publicData:
+  category: textures
+  description: "This blurry, rectangular game asset displays warm brown tones with\
+    \ faint horizontal lines, representing the wooden top or an upper shelf of a bookshelf."
+  extension: .png
+  mimeType: image/png
+size: 287
+storageId: 48ba197f-337f-4651-8cfd-8b3cd84b29b1
+worldId: '@shared:m'

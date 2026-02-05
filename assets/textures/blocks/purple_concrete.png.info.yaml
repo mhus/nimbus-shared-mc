@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815928
+  date: 2026-01-30T23:32:08.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:32:08.009+00:00
+createdBy: AI-Generator
+enabled: true
+name: purple_concrete.png
+path: textures/blocks/purple_concrete.png
+publicData:
+  author: DALL-E
+  description: "This asset is a blurry, repeating texture depicting a solid, uniform\
+    \ purple surface with subtle pinkish-purple highlights and faint horizontal striations,\
+    \ likely representing a purple concrete building block or flooring material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Purple Concrete block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 754
+storageId: d1f34b1e-dc20-41e2-b591-8a6436466395
+worldId: '@shared:m'

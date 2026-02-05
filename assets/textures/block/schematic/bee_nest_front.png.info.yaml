@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:33:52.576+00:00
+createdBy: editor
+enabled: true
+name: bee_nest_front.png
+path: textures/block/schematic/bee_nest_front.png
+publicData:
+  category: textures
+  description: "This pixelated asset displays a golden-yellow, segmented surface with\
+    \ dark, square openings, representing the front of a bee nest or beehive."
+  extension: .png
+  mimeType: image/png
+size: 1935
+storageId: 9593e7b6-59d1-42f0-85ba-85acbd8575a6
+worldId: '@shared:m'

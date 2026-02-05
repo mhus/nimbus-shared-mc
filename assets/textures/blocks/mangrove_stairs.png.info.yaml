@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813184
+  date: 2026-01-30T22:46:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:46:24.472+00:00
+createdBy: AI-Generator
+enabled: true
+name: mangrove_stairs.png
+path: textures/blocks/mangrove_stairs.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset displays a repeating pattern of\
+    \ rectangular blocks in various shades of olive green, suggesting a textured surface\
+    \ suitable for mangrove-themed stairs or architectural elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Mangrove Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 769
+storageId: a61e6255-fc71-42d9-9ec4-cd07f092b9af
+worldId: '@shared:m'

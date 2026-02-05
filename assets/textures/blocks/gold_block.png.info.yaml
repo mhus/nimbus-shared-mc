@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811378
+  date: 2026-01-30T22:16:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:16:18.269+00:00
+createdBy: AI-Generator
+enabled: true
+name: gold_block.png
+path: textures/blocks/gold_block.png
+publicData:
+  author: DALL-E
+  description: "A solid, rectangular game asset block is rendered in a metallic gold\
+    \ gradient, suggesting a valuable resource or collectible item."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Gold Block block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 568
+storageId: d7654674-c0f3-4329-a8bd-30f94f67cb43
+worldId: '@shared:m'

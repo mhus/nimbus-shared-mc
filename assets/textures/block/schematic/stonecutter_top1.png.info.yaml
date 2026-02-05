@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.514+00:00
+createdBy: editor
+enabled: true
+name: stonecutter_top1.png
+path: textures/block/schematic/stonecutter_top1.png
+publicData:
+  category: textures
+  description: "This small, pixelated image displays the top view of a rectangular\
+    \ stonecutter's block, featuring muted gray and brown tones, suggesting a sturdy,\
+    \ functional crafting station for processing stone materials."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: a9f8bd3d-55db-46d2-8095-5daa4a569b9b
+worldId: '@shared:m'

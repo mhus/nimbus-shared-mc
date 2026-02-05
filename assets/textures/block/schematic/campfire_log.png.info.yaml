@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.452+00:00
+createdBy: editor
+enabled: true
+name: campfire_log.png
+path: textures/block/schematic/campfire_log.png
+publicData:
+  category: textures
+  description: "This blurry, low-resolution pixel art asset depicts a campfire log,\
+    \ featuring a muted brown-orange block at the top, a slender green band in the\
+    \ middle, and a darker, textured gray-purple base, likely representing charred\
+    \ wood or ground."
+  extension: .png
+  mimeType: image/png
+size: 337
+storageId: 6c1554a7-cc0b-42ec-8fac-b7c606a79e9c
+worldId: '@shared:m'

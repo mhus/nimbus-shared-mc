@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820834
+  date: 2026-01-31T00:53:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:53:54.714+00:00
+createdBy: AI-Generator
+enabled: true
+name: white_stained_glass_pane.png
+path: textures/blocks/white_stained_glass_pane.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a thin, rectangular white stained glass pane,\
+    \ characterized by its soft, translucent appearance in varying shades of white\
+    \ and light gray, suggesting a delicate, textured architectural element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a White Stained Glass Pane block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 636
+storageId: a0b63bff-cddc-4c85-b41d-be972681f50f
+worldId: '@shared:m'

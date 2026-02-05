@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808593
+  date: 2026-01-30T21:29:53.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:29:53.785+00:00
+createdBy: AI-Generator
+enabled: true
+name: cracked_stone_bricks.png
+path: textures/blocks/cracked_stone_bricks.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a repeating pattern of dark reddish-brown\
+    \ stone bricks, showing signs of cracking and wear, ideal for ancient or damaged\
+    \ architectural textures."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cracked Stone Bricks block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 752
+storageId: f86c38f4-a9ba-45e4-b014-affc72910403
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807108
+  date: 2026-01-30T21:05:08.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:05:08.480+00:00
+createdBy: AI-Generator
+enabled: true
+name: carrots.png
+path: textures/blocks/carrots.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating pattern of soft, blurred reddish-orange\
+    \ and creamy yellow rectangular blocks, creating a textured background that suggests\
+    \ a stylized representation of carrots or a carrot-themed surface for a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Carrots block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 883
+storageId: 903abad1-bf05-42d7-9477-47d5b561981a
+worldId: '@shared:m'

@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762186
+  date: 2026-01-30T08:36:26.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:26.097+00:00
+createdBy: editor
+enabled: true
+name: oak_planks2.png
+path: textures/block/schematic/oak_planks2.png
+publicData:
+  category: textures
+  description: "The image presents a repeating pattern of blurred, warm brown rectangular\
+    \ planks, designed as a tileable texture for oak wood surfaces in a game."
+  extension: .png
+  mimeType: image/png
+size: 285
+storageId: f55614f3-9641-4a1c-8da2-8399b0b16bb2
+worldId: '@shared:m'

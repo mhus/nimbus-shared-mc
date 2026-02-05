@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.672+00:00
+createdBy: editor
+enabled: true
+name: clay.png
+path: textures/block/schematic/clay.png
+publicData:
+  category: textures
+  description: "This asset features a reddish-brown, subtly mottled texture with irregular\
+    \ darker and lighter patches, depicting a natural or processed block of clay."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: df340601-aeb1-45db-b31f-4ce7b12c0bb1
+worldId: '@shared:m'

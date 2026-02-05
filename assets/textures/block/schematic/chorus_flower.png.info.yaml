@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.628+00:00
+createdBy: editor
+enabled: true
+name: chorus_flower.png
+path: textures/block/schematic/chorus_flower.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a stylized chorus flower with light\
+    \ lavender petals radiating from a darker purple center, set against a mottled\
+    \ dark purple background, suggesting a mystical plant or item."
+  extension: .png
+  mimeType: image/png
+size: 299
+storageId: 0a655526-b2b7-445e-b031-e10dd2e2b527
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811821
+  date: 2026-01-30T22:23:41.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:23:41.544+00:00
+createdBy: AI-Generator
+enabled: true
+name: green_bed.png
+path: textures/blocks/green_bed.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a pattern of soft, light green, slightly raised\
+    \ square tiles with subtle gradients, suggesting a textured surface like a quilted\
+    \ bed or blanket."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Green Bed block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 902
+storageId: af727dc3-ac1d-409e-9ad9-b49c44993f9d
+worldId: '@shared:m'

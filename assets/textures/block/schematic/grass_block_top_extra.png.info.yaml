@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.760+00:00
+createdBy: editor
+enabled: true
+name: grass_block_top_extra.png
+path: textures/block/schematic/grass_block_top_extra.png
+publicData:
+  category: textures
+  description: "This pixel art asset features a dark green background adorned with\
+    \ several small, blurry, yellowish-brown squares, likely serving as decorative\
+    \ dirt or dried grass details for the top surface of a game's grass block."
+  extension: .png
+  mimeType: image/png
+size: 207
+storageId: c2ab79f4-2ae9-41f8-acb5-9188d8c124d2
+worldId: '@shared:m'

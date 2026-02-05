@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.358+00:00
+createdBy: editor
+enabled: true
+name: stonecutter_saw.png
+path: textures/block/schematic/stonecutter_saw.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts the upper half of a circular, silver-grey\
+    \ saw blade with numerous sharp teeth, representing a stonecutter's saw."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: 0894299b-c9a8-45e3-acba-68e4615dcfa1
+worldId: '@shared:m'

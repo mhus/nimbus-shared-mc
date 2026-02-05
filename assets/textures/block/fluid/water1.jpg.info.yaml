@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769070435
+  date: 2026-01-22T08:27:15.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-22T08:27:15.311+00:00
+createdBy: editor
+enabled: true
+name: water1.jpg
+path: textures/block/fluid/water1.jpg
+publicData:
+  category: textures
+  description: "This blurred, gradient texture transitions from a deep blue at the\
+    \ bottom and left to a vibrant cyan and teal at the top and right, strongly suggesting\
+    \ a stylized water surface or background element."
+  extension: .jpg
+  mimeType: image/jpeg
+size: 4488
+storageId: f404802d-56f5-44df-9422-23c6dd41e2d9
+worldId: '@shared:m'

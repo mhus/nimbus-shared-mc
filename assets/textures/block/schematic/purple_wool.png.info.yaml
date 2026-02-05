@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.390+00:00
+createdBy: editor
+enabled: true
+name: purple_wool.png
+path: textures/block/schematic/purple_wool.png
+publicData:
+  category: textures
+  description: "This game asset presents a deep purple, softly textured surface with\
+    \ subtle variations, clearly representing purple wool for in-game crafting, building,\
+    \ or decoration."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 5f86adfe-0670-4273-86cb-f47930f5594e
+worldId: '@shared:m'

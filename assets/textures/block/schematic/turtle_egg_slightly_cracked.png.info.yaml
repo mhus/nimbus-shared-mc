@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.812+00:00
+createdBy: editor
+enabled: true
+name: turtle_egg_slightly_cracked.png
+path: textures/block/schematic/turtle_egg_slightly_cracked.png
+publicData:
+  category: textures
+  description: "A pixelated, pale green turtle egg, subtly detailed with faint blue\
+    \ cracks and speckles, rests on a dark green background, suggesting it is slightly\
+    \ cracked and nearing hatch."
+  extension: .png
+  mimeType: image/png
+size: 311
+storageId: 727b2023-c415-4748-97ac-28b250185f2c
+worldId: '@shared:m'

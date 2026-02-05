@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.484+00:00
+createdBy: editor
+enabled: true
+name: chiseled_stone_bricks.png
+path: textures/block/schematic/chiseled_stone_bricks.png
+publicData:
+  category: textures
+  description: "This game asset features a blurry, muted brownish-grey texture with\
+    \ subtle vertical and horizontal shading variations, strongly suggesting a pattern\
+    \ of chiseled stone bricks for in-game construction."
+  extension: .png
+  mimeType: image/png
+size: 266
+storageId: 1e0285ff-3c28-4f7a-8712-a51ae1343619
+worldId: '@shared:m'

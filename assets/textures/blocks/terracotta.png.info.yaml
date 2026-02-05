@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818878
+  date: 2026-01-31T00:21:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:21:18.559+00:00
+createdBy: AI-Generator
+enabled: true
+name: terracotta.png
+path: textures/blocks/terracotta.png
+publicData:
+  author: DALL-E
+  description: "This game asset features a seamless, reddish-brown terracotta-like\
+    \ texture with a subtle grid pattern of lighter, raised square elements, designed\
+    \ for building surfaces or decorative blocks."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Terracotta block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 924
+storageId: 449963a3-9db1-4e4a-b8d3-5a27bdfb1658
+worldId: '@shared:m'

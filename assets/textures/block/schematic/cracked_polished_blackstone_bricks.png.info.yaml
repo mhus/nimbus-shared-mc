@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.375+00:00
+createdBy: editor
+enabled: true
+name: cracked_polished_blackstone_bricks.png
+path: textures/block/schematic/cracked_polished_blackstone_bricks.png
+publicData:
+  category: textures
+  description: "This game asset features a pattern of dark, rectangular polished blackstone\
+    \ bricks with subtle lighter cracks and visible grout lines, ideal for a building\
+    \ or structural material in a game environment."
+  extension: .png
+  mimeType: image/png
+size: 261
+storageId: 28eb3638-81ff-4e6c-b63e-e2106e2ad05c
+worldId: '@shared:m'

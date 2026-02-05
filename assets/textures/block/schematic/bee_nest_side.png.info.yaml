@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-30T08:33:52.588+00:00
+createdBy: editor
+enabled: true
+name: bee_nest_side.png
+path: textures/block/schematic/bee_nest_side.png
+publicData:
+  category: textures
+  description: "This asset depicts a side view of a bee nest, featuring horizontal,\
+    \ subtly textured bands in warm golden and light brown hues, suggesting an organic,\
+    \ layered structure."
+  extension: .png
+  mimeType: image/png
+size: 1782
+storageId: 8a6b663e-67b3-41bd-b1b3-d7b8d4bf4f7b
+worldId: '@shared:m'

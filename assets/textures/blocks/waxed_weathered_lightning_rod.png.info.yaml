@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820272
+  date: 2026-01-31T00:44:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:44:32.635+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_weathered_lightning_rod.png
+path: textures/blocks/waxed_weathered_lightning_rod.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurred, repeating horizontal striped pattern\
+    \ in shades of light yellow and muted brown, likely representing the textured\
+    \ or weathered surface of a waxed lightning rod."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Weathered Lightning Rod block (ALL\
+      \ side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean\
+      \ design, no borders, suitable for repeating background. Top-down view, game\
+      \ asset."
+  source: AI Generated
+  width: 16
+size: 707
+storageId: 4c2f6e84-84b7-4f5a-9a09-5eb16aad8619
+worldId: '@shared:m'

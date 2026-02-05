@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769029290
+  date: 2026-01-21T21:01:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T21:01:30.603+00:00
+createdBy: editor
+enabled: true
+name: cactus_top.png
+path: textures/block/plant/cactus_top.png
+publicData:
+  category: textures
+  color: "#868c6c"
+  description: "The image shows a green, blurred texture with multiple clustered,\
+    \ beige spots scattered across the surface, potentially representing the top of\
+    \ a cactus. It has a soft, somewhat pixelated appearance."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 319
+storageId: e90c7572-e2bc-4382-aac9-81561972a044
+worldId: '@shared:m'

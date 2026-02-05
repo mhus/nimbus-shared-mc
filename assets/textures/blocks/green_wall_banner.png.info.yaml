@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769812038
+  date: 2026-01-30T22:27:18.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:27:18.782+00:00
+createdBy: AI-Generator
+enabled: true
+name: green_wall_banner.png
+path: textures/blocks/green_wall_banner.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a light green, rectangular swatch with subtle\
+    \ variations in shade, suggesting a soft, mottled texture suitable for a simple\
+    \ wall banner or environmental background."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Green Wall Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 861
+storageId: 292af116-ec5d-4cbd-a7d0-31728d39ac5f
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807188
+  date: 2026-01-30T21:06:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:06:28.233+00:00
+createdBy: AI-Generator
+enabled: true
+name: cave_vines.png
+path: textures/blocks/cave_vines.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry game asset shows a grid of indistinct reddish-brown\
+    \ and muted green blotches, strongly suggesting a pixelated texture or sprite\
+    \ for cave vines."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cave Vines block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 842
+storageId: 109319cf-f07e-41e5-b8e4-443f63887153
+worldId: '@shared:m'

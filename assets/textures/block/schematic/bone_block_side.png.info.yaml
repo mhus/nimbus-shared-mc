@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.579+00:00
+createdBy: editor
+enabled: true
+name: bone_block_side.png
+path: textures/block/schematic/bone_block_side.png
+publicData:
+  category: textures
+  description: "This game asset presents a light beige and off-white block side texture,\
+    \ featuring subtle vertical striations and a slightly grainy appearance consistent\
+    \ with a fibrous or weathered bone material."
+  extension: .png
+  mimeType: image/png
+size: 232
+storageId: 720ef5ca-9d3c-465b-963b-38ee907dbdb5
+worldId: '@shared:m'

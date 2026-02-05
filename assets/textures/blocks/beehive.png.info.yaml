@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805262
+  date: 2026-01-30T20:34:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:34:22.572+00:00
+createdBy: AI-Generator
+enabled: true
+name: beehive.png
+path: textures/blocks/beehive.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating, blurred texture of orange and yellow-orange\
+    \ hues, forming a grid of soft, rounded shapes that evoke the cellular structure\
+    \ of a beehive or honeycomb."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Beehive block (BOTTOM side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 891
+storageId: 41f52a13-83ee-4683-b0ba-535c6e98ffd9
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762189
+  date: 2026-01-30T08:36:29.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:29.581+00:00
+createdBy: editor
+enabled: true
+name: redstone_lamp_on.png
+path: textures/block/schematic/redstone_lamp_on.png
+publicData:
+  category: textures
+  description: "A dark gray, blocky game asset features multiple glowing orange-red\
+    \ rectangular and square segments, suggesting an active or illuminated state,\
+    \ resembling a powered redstone lamp."
+  extension: .png
+  mimeType: image/png
+size: 321
+storageId: 55fdbfd7-25f7-47fa-8427-c1c6d5f65eef
+worldId: '@shared:m'

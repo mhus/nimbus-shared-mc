@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810216
+  date: 2026-01-30T21:56:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:56:56.261+00:00
+createdBy: AI-Generator
+enabled: true
+name: deepslate_bricks.png
+path: textures/blocks/deepslate_bricks.png
+publicData:
+  author: DALL-E
+  description: "This heavily blurred game asset features a textured surface primarily\
+    \ in shades of reddish-orange and dark grey, with faint indications of a brick-like\
+    \ pattern, representing deepslate bricks for a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Deepslate Bricks block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 954
+storageId: 6ec6ad8b-7017-4935-b674-a9ab4fbcae23
+worldId: '@shared:m'

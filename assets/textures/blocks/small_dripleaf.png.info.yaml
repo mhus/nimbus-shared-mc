@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817541
+  date: 2026-01-30T23:59:01.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:59:01.318+00:00
+createdBy: AI-Generator
+enabled: true
+name: small_dripleaf.png
+path: textures/blocks/small_dripleaf.png
+publicData:
+  author: DALL-E
+  description: "The image displays a blurry, pixelated texture dominated by earthy\
+    \ orange-brown and muted green hues, likely representing a small, plant-like game\
+    \ asset such as a dripleaf stem or base."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Small Dripleaf block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 982
+storageId: e4945d1b-9fe5-4ff0-9e4d-b5ea0575b27c
+worldId: '@shared:m'

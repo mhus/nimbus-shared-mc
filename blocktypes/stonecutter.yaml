@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821757
+  date: 2026-01-31T01:09:17.000+00:00
+_schema: 1.0.0
+blockId: stonecutter
+createdAt: 2026-01-31T01:09:17.800+00:00
+enabled: true
+publicData:
+  _id: stonecutter
+  description: Minecraft Stonecutter
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/stonecutter.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/stonecutter.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/stonecutter.png
+            transparent: false
+  title: Stonecutter
+  type: UTILITY
+updatedAt: 2026-01-31T01:09:17.800+00:00
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810495
+  date: 2026-01-30T22:01:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:01:35.294+00:00
+createdBy: AI-Generator
+enabled: true
+name: diamond_block.png
+path: textures/blocks/diamond_block.png
+publicData:
+  author: DALL-E
+  description: "This pixelated game asset depicts a repeating pattern of glowing yellow\
+    \ cross-like shapes on a brown and maroon background, suggesting a valuable or\
+    \ decorative block like a diamond block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Diamond Block block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 946
+storageId: 99b3bcdf-f06a-4ea6-8fb1-031ccb6d9c14
+worldId: '@shared:m'

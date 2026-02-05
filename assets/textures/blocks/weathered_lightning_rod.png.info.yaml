@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769820573
+  date: 2026-01-31T00:49:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:49:33.443+00:00
+createdBy: AI-Generator
+enabled: true
+name: weathered_lightning_rod.png
+path: textures/blocks/weathered_lightning_rod.png
+publicData:
+  author: DALL-E
+  description: "The asset displays a repeating pattern of highly blurred, light brown\
+    \ and beige squares with soft gradients, resembling a simple, abstract texture\
+    \ with no distinct features or identifiable objects."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Weathered Lightning Rod block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 871
+storageId: f70bc86f-4612-42df-ad8f-4e09eda368d9
+worldId: '@shared:m'

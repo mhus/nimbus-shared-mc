@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808496
+  date: 2026-01-30T21:28:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:28:16.983+00:00
+createdBy: AI-Generator
+enabled: true
+name: copper_wall_torch.png
+path: textures/blocks/copper_wall_torch.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry and pixelated image, likely a game asset, depicts\
+    \ a copper wall torch with indistinct coppery orange and peach hues, hinting at\
+    \ a metallic base and a bright, flickering flame."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Copper Wall Torch block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 958
+storageId: fa057920-f76a-465a-b319-9e4ae649892c
+worldId: '@shared:m'

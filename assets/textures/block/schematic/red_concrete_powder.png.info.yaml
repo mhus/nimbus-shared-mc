@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.831+00:00
+createdBy: editor
+enabled: true
+name: red_concrete_powder.png
+path: textures/block/schematic/red_concrete_powder.png
+publicData:
+  category: textures
+  description: "This asset displays a block of red concrete powder, characterized\
+    \ by its muted, earthy red color and a subtle, grainy texture that suggests a\
+    \ loose, unsolidified building material."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: b049b1df-def5-4f0d-9bfa-31870a4ade82
+worldId: '@shared:m'

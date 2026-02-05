@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807226
+  date: 2026-01-30T21:07:06.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:07:06.905+00:00
+createdBy: AI-Generator
+enabled: true
+name: chain_command_block.png
+path: textures/blocks/chain_command_block.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry, pixelated game asset depicts a grid of small,\
+    \ square-like cells, each with a radial gradient from a light golden-brown center\
+    \ to darker brown edges, collectively forming a"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Chain Command Block block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 553
+storageId: 8728a893-5eb8-46fd-9fc8-fc55b029499e
+worldId: '@shared:m'

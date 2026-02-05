@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807516
+  date: 2026-01-30T21:11:56.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:11:56.408+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_stairs.png
+path: textures/blocks/cherry_stairs.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a reddish-pink background with several horizontal\
+    \ rows of soft, glowing white rectangular shapes, forming a tileable pattern suitable\
+    \ for stairs or a decorative game element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Stairs block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 828
+storageId: 47be0460-7ce3-4982-bb65-ce3dd94a5edb
+worldId: '@shared:m'

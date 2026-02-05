@@ -1,0 +1,36 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821592
+  date: 2026-01-31T01:06:32.000+00:00
+_schema: 1.0.0
+blockId: oak_wall_sign
+createdAt: 2026-01-31T01:06:32.539+00:00
+enabled: true
+publicData:
+  _id: oak_wall_sign
+  description: Minecraft Oak Wall Sign
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/oak_wall_sign.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/blocks/oak_wall_sign.png
+            transparent: false
+          "2":
+            backFaceCulling: true
+            path: mc:textures/blocks/oak_wall_sign.png
+            transparent: false
+  title: Oak Wall Sign
+  type: UTILITY
+updatedAt: 2026-01-31T01:06:32.539+00:00
+worldId: '@shared:m'

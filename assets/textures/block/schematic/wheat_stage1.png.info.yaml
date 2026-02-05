@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.349+00:00
+createdBy: editor
+enabled: true
+name: wheat_stage1.png
+path: textures/block/schematic/wheat_stage1.png
+publicData:
+  category: textures
+  description: "This game asset depicts several small, light green, thin sprouts emerging\
+    \ from a darker green background, representing the initial growth stage of wheat."
+  extension: .png
+  mimeType: image/png
+size: 309
+storageId: 92559f8a-fca0-4ac9-90b4-58c070e7abf6
+worldId: '@shared:m'

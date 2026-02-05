@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769031021
+  date: 2026-01-21T21:30:21.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-21T21:30:21.171+00:00
+createdBy: editor
+enabled: true
+name: grass-blade-1.png
+path: textures/block/plant/grass-blade-1.png
+publicData:
+  author: rubberduck
+  category: textures
+  color: "null"
+  description: Grass Blade
+  extension: .png
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  source: https://opengameart.org/content/free-plant-pack
+size: 6224
+storageId: 3f5a236f-794b-4b22-84f8-00dfd0836009
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.649+00:00
+createdBy: editor
+enabled: true
+name: jungle_fence_gate.png
+path: textures/block/schematic/jungle_fence_gate.png
+publicData:
+  category: textures
+  description: "This game asset depicts a pixelated, dark brown wooden jungle fence\
+    \ gate, featuring two distinct panels, each with lighter brown vertical posts\
+    \ and horizontal crossbars, signifying an entry point."
+  extension: .png
+  mimeType: image/png
+size: 280
+storageId: 4d82ca54-d41f-4372-ae06-9ac3686fc6cc
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819124
+  date: 2026-01-31T00:25:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:25:24.257+00:00
+createdBy: AI-Generator
+enabled: true
+name: tube_coral_block.png
+path: textures/blocks/tube_coral_block.png
+publicData:
+  author: DALL-E
+  description: "This extremely blurry game asset shows a block-shaped texture in varying\
+    \ shades of red, pink, and light orange, intended to represent a tube coral block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Tube Coral Block block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 894
+storageId: 820bc0c2-8c3e-43cf-bbdc-1f5a3b95e301
+worldId: '@shared:m'

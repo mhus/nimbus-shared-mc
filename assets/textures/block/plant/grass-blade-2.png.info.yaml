@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769031028
+  date: 2026-01-21T21:30:28.000+00:00
+_schema: 1.0.0
+compressed: true
+createdAt: 2026-01-21T21:30:28.390+00:00
+createdBy: editor
+enabled: true
+name: grass-blade-2.png
+path: textures/block/plant/grass-blade-2.png
+publicData:
+  category: textures
+  description: "A pixelated, dark green grass blade with a prominent vertical shaft\
+    \ and a smaller blade branching to the left, featuring lighter green highlights\
+    \ to suggest depth, serves as a natural environmental detail."
+  extension: .png
+  mimeType: image/png
+size: 6671
+storageId: 6e7aa159-4698-461d-97e7-5033ae997b5b
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821794
+  date: 2026-01-31T01:09:54.000+00:00
+_schema: 1.0.0
+blockId: warped_fence_gate
+createdAt: 2026-01-31T01:09:54.463+00:00
+enabled: true
+publicData:
+  _id: warped_fence_gate
+  description: Minecraft Warped Fence Gate
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/warped_fence_gate.png
+            transparent: false
+  title: Warped Fence Gate
+  type: UTILITY
+updatedAt: 2026-01-31T01:09:54.463+00:00
+worldId: '@shared:m'

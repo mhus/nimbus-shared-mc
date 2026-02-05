@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821495
+  date: 2026-01-31T01:04:55.000+00:00
+_schema: 1.0.0
+blockId: ice
+createdAt: 2026-01-31T01:04:55.833+00:00
+enabled: true
+publicData:
+  _id: ice
+  description: Minecraft Ice
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/ice.png
+            transparent: false
+  title: Ice
+  type: BLOCK
+updatedAt: 2026-01-31T01:04:55.833+00:00
+worldId: '@shared:m'

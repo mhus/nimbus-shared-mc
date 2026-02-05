@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.700+00:00
+createdBy: editor
+enabled: true
+name: crimson_planks.png
+path: textures/block/schematic/crimson_planks.png
+publicData:
+  category: textures
+  description: "This asset displays a repeating texture of crimson planks, characterized\
+    \ by horizontal rectangular segments in deep red and reddish-brown tones, suitable\
+    \ for constructing game environment surfaces like walls or floors."
+  extension: .png
+  mimeType: image/png
+size: 278
+storageId: 8ed4f224-f762-4b23-b5d9-a5bbe7e49d30
+worldId: '@shared:m'

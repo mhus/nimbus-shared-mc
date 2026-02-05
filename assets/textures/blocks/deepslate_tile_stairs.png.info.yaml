@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810416
+  date: 2026-01-30T22:00:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:00:16.686+00:00
+createdBy: AI-Generator
+enabled: true
+name: deepslate_tile_stairs.png
+path: textures/blocks/deepslate_tile_stairs.png
+publicData:
+  author: DALL-E
+  description: "This pixelated texture features a pattern of small, dark grey to brownish-grey\
+    \ rectangular tiles, representing a deepslate tile stair block for architectural\
+    \ use in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Deepslate Tile Stairs block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 783
+storageId: 471b6113-4054-4a93-ab90-1239bdd383f1
+worldId: '@shared:m'

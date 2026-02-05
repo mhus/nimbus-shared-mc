@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814225
+  date: 2026-01-30T23:03:45.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:03:45.508+00:00
+createdBy: AI-Generator
+enabled: true
+name: pale_oak_button.png
+path: textures/blocks/pale_oak_button.png
+publicData:
+  author: DALL-E
+  description: "A pale, muted beige texture displays a repeating grid of softly highlighted\
+    \ squares, designed to serve as a background for a UI element like a 'pale oak'\
+    \ themed button."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pale Oak Button block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 367
+storageId: 2038ab42-2e21-4870-bce0-0514430e8675
+worldId: '@shared:m'

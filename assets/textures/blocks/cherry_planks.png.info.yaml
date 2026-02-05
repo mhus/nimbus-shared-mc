@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807391
+  date: 2026-01-30T21:09:51.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:09:51.583+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_planks.png
+path: textures/blocks/cherry_planks.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset depicts a texture of cherry wood planks, featuring\
+    \ horizontal bands of deep red and pale yellow, interspersed with brighter, somewhat\
+    \ rectangular or diamond-shaped highlights suggesting grain or plank divisions."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Planks block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 950
+storageId: 171add39-fb00-4a6f-a080-328921bfaf44
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.939+00:00
+createdBy: editor
+enabled: true
+name: lily_of_the_valley.png
+path: textures/block/schematic/lily_of_the_valley.png
+publicData:
+  category: textures
+  description: "A pixelated, stylized lily of the valley plant asset features a base\
+    \ of dark green leaves topped with two glowing, pale beige, bell-shaped flowers,\
+    \ suitable for environmental decoration or as a collectible item."
+  extension: .png
+  mimeType: image/png
+size: 268
+storageId: 20161c17-fe56-478f-9222-2020629b3e3a
+worldId: '@shared:m'

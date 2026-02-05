@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816130
+  date: 2026-01-30T23:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:35:30.312+00:00
+createdBy: AI-Generator
+enabled: true
+name: purpur_slab.png
+path: textures/blocks/purpur_slab.png
+publicData:
+  author: DALL-E
+  description: "The image displays a pixelated, purplish-pink slab texture featuring\
+    \ subtle variations in shade and a faint grid pattern, representing a building\
+    \ or decorative block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Purpur Slab block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 902
+storageId: acd21e16-8064-477c-8455-4e13ab78b421
+worldId: '@shared:m'

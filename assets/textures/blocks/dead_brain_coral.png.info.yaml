@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769809702
+  date: 2026-01-30T21:48:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:48:22.622+00:00
+createdBy: AI-Generator
+enabled: true
+name: dead_brain_coral.png
+path: textures/blocks/dead_brain_coral.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated image displays a mottled texture in muted reddish-pink\
+    \ and light beige tones, representing a piece of dead brain coral likely intended\
+    \ as an environmental prop for an underwater game scene."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dead Brain Coral block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 933
+storageId: 2d865da5-15cd-4cd0-afd3-0a86b6f6ca96
+worldId: '@shared:m'

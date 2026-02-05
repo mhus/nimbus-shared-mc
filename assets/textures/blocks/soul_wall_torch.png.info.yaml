@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769818019
+  date: 2026-01-31T00:06:59.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:06:59.141+00:00
+createdBy: AI-Generator
+enabled: true
+name: soul_wall_torch.png
+path: textures/blocks/soul_wall_torch.png
+publicData:
+  author: DALL-E
+  description: "This small, pixelated game asset exhibits a blurry gradient of warm\
+    \ orange and peach hues with darker accents, visually suggesting a glowing, flickering\
+    \ light source such as a magical wall torch."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Soul Wall Torch block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 917
+storageId: 65535866-a6ab-4123-9fbd-02211ee3b34a
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.826+00:00
+createdBy: editor
+enabled: true
+name: oak_fence_side2.png
+path: textures/block/schematic/oak_fence_side2.png
+publicData:
+  category: textures
+  description: "A pixelated game asset depicts a segment of an oak fence, featuring\
+    \ a central vertical brown post flanked by two horizontal brown rails on a dark\
+    \ background, rendered with simple rectangular shapes."
+  extension: .png
+  mimeType: image/png
+size: 172
+storageId: 651013ce-ccc4-4f68-a087-ed591ef9118d
+worldId: '@shared:m'

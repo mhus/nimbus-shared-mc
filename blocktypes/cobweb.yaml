@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821376
+  date: 2026-01-31T01:02:56.000+00:00
+_schema: 1.0.0
+blockId: cobweb
+createdAt: 2026-01-31T01:02:56.008+00:00
+enabled: true
+publicData:
+  _id: cobweb
+  description: Minecraft Cobweb
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.0
+        solid: false
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/cobweb.png
+            transparent: false
+  title: Cobweb
+  type: DECORATION
+updatedAt: 2026-01-31T01:02:56.008+00:00
+worldId: '@shared:m'

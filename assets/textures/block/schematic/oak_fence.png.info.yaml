@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762185
+  date: 2026-01-30T08:36:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:25.891+00:00
+createdBy: editor
+enabled: true
+name: oak_fence.png
+path: textures/block/schematic/oak_fence.png
+publicData:
+  category: textures
+  description: "This asset depicts a simple, pixelated segment of an oak fence, featuring\
+    \ a central vertical brown post intersecting with three horizontal brown rails\
+    \ on either side, designed for creating boundaries or decorative elements in a\
+    \ game environment."
+  extension: .png
+  mimeType: image/png
+size: 172
+storageId: 0f7a60e5-fb1a-4825-b380-b0ff9b136e1f
+worldId: '@shared:m'

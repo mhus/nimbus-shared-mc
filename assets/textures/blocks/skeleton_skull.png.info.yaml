@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817463
+  date: 2026-01-30T23:57:43.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:57:43.211+00:00
+createdBy: AI-Generator
+enabled: true
+name: skeleton_skull.png
+path: textures/blocks/skeleton_skull.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a blurry, repeating grid pattern of soft, glowing\
+    \ light brown and beige squares, resembling a generic textured background or a\
+    \ very low-resolution tile."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Skeleton Skull block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 860
+storageId: d8ba6a55-d700-4cae-9ca5-b731aa0fde91
+worldId: '@shared:m'

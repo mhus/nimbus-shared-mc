@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.063+00:00
+createdBy: editor
+enabled: true
+name: birch_trapdoor.png
+path: textures/block/schematic/birch_trapdoor.png
+publicData:
+  category: textures
+  description: "This square icon depicts a light brown birch trapdoor with a central\
+    \ cream-colored panel flanked by four smaller rectangular panels, all set within\
+    \ a darker wooden frame."
+  extension: .png
+  mimeType: image/png
+size: 286
+storageId: fde507bc-9f81-45ec-8b8a-dfccd89a5dfc
+worldId: '@shared:m'

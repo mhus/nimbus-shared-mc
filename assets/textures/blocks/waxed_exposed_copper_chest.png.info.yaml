@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819879
+  date: 2026-01-31T00:37:59.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:37:59.290+00:00
+createdBy: AI-Generator
+enabled: true
+name: waxed_exposed_copper_chest.png
+path: textures/blocks/waxed_exposed_copper_chest.png
+publicData:
+  author: DALL-E
+  description: "This asset is a small, blurry, pixelated reddish-brown texture with\
+    \ faint lighter spots, representing a waxed exposed copper chest in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Waxed Exposed Copper Chest block (TOP side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 748
+storageId: cd38687e-f92c-4856-8ee5-314a0faa5325
+worldId: '@shared:m'

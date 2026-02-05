@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821301
+  date: 2026-01-31T01:01:41.000+00:00
+_schema: 1.0.0
+blockId: birch_planks
+createdAt: 2026-01-31T01:01:41.724+00:00
+enabled: true
+publicData:
+  _id: birch_planks
+  description: Minecraft Birch Planks
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/birch_planks.png
+            transparent: false
+  title: Birch Planks
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:01:41.724+00:00
+worldId: '@shared:m'

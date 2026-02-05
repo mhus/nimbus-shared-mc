@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769807334
+  date: 2026-01-30T21:08:54.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:08:54.437+00:00
+createdBy: AI-Generator
+enabled: true
+name: cherry_hanging_sign.png
+path: textures/blocks/cherry_hanging_sign.png
+publicData:
+  author: DALL-E
+  description: "This game asset depicts a charming, rustic hanging sign, likely made\
+    \ of wood, featuring a vibrant illustration of ripe red cherries with green stems,\
+    \ designed to guide players or mark a specific location within the game world."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cherry Hanging Sign block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 731
+storageId: 632522d0-47f4-42c3-a15e-2b002d084ad9
+worldId: '@shared:m'

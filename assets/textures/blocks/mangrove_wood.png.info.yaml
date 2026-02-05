@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813261
+  date: 2026-01-30T22:47:41.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:47:41.783+00:00
+createdBy: AI-Generator
+enabled: true
+name: mangrove_wood.png
+path: textures/blocks/mangrove_wood.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a repeating texture of warm brown and golden-brown\
+    \ gradients arranged in vertical and horizontal bands, representing stylized mangrove\
+    \ wood suitable for in-game construction or crafting."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Mangrove Wood block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 445
+storageId: f48d117f-d499-4024-95db-18debec582f3
+worldId: '@shared:m'

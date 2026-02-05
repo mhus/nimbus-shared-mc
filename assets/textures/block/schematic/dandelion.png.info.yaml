@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.125+00:00
+createdBy: editor
+enabled: true
+name: dandelion.png
+path: textures/block/schematic/dandelion.png
+publicData:
+  category: textures
+  description: "This pixel art depicts a small cluster of bright yellow dandelions\
+    \ with green stems and leaves, designed as a simple flora detail for game environments."
+  extension: .png
+  mimeType: image/png
+size: 248
+storageId: 1bfa9771-832d-41b2-8032-5a12332aadb5
+worldId: '@shared:m'

@@ -1,0 +1,31 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802938
+  date: 2026-01-30T19:55:38.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:38.414+00:00
+createdBy: editor
+enabled: true
+name: cherry_stairs-2.png
+path: textures/old1/cherry_stairs-2.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset depicts a symmetrical scene with\
+    \ a light pink path or staircase leading upwards, flanked on both sides by two\
+    \ round, vibrant pink-red cherry blossom trees or bushes against a light blue\
+    \ background, suggesting a decorative garden entrance or pathway."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Stairs texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 961
+storageId: 5449487b-2249-49c3-a2d4-06719e479fbf
+worldId: '@shared:m'

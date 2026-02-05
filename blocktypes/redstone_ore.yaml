@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821708
+  date: 2026-01-31T01:08:28.000+00:00
+_schema: 1.0.0
+blockId: redstone_ore
+createdAt: 2026-01-31T01:08:28.575+00:00
+enabled: true
+publicData:
+  _id: redstone_ore
+  description: Minecraft Redstone Ore
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/redstone_ore.png
+            transparent: false
+  title: Redstone Ore
+  type: GROUND
+updatedAt: 2026-01-31T01:08:28.575+00:00
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.425+00:00
+createdBy: editor
+enabled: true
+name: purpur_block.png
+path: textures/block/schematic/purpur_block.png
+publicData:
+  category: textures
+  description: "The blurry image displays a square game asset in a muted purplish-pink\
+    \ color, with faint darker lines suggesting a segmented texture, representing\
+    \ a Purpur Block used for construction."
+  extension: .png
+  mimeType: image/png
+size: 291
+storageId: 3ef22ec3-7a6f-4127-99f6-973a70ec87ec
+worldId: '@shared:m'

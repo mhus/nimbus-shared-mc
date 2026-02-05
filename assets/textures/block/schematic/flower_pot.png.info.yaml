@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.328+00:00
+createdBy: editor
+enabled: true
+name: flower_pot.png
+path: textures/block/schematic/flower_pot.png
+publicData:
+  category: textures
+  description: "A very dark and blurry pixel art asset shows a faint reddish-brown\
+    \ rectangular form with a hollow square cutout at its top, representing a flower\
+    \ pot."
+  extension: .png
+  mimeType: image/png
+size: 216
+storageId: 5d346868-134f-44aa-9bfa-2082bbb47c26
+worldId: '@shared:m'

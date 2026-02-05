@@ -1,0 +1,24 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769028855
+  date: 2026-01-21T20:54:15.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-21T20:54:15.378+00:00
+createdBy: editor
+enabled: true
+name: cornflower.png
+path: textures/block/plant/cornflower.png
+publicData:
+  category: textures
+  color: "#b2bdc7"
+  description: "The image shows a pixelated cornflower, rendered with a blue flower\
+    \ head and green stem/leaves. A blue and red vertical bar is located to the left\
+    \ of the flower."
+  extension: .png
+  height: 16
+  mimeType: image/png
+  width: 16
+size: 292
+storageId: dfd39408-1c8c-42f7-93eb-a1a7fcc2b050
+worldId: '@shared:m'

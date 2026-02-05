@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802747
+  date: 2026-01-30T19:52:27.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:52:27.721+00:00
+createdBy: editor
+enabled: true
+name: attached_pumpkin_stem.png
+path: textures/old1/attached_pumpkin_stem.png
+publicData:
+  author: DALL-E
+  description: "This blurry game asset features multiple small, round, orange forms,\
+    \ resembling pumpkins or gourds, some with visible dark green or brown stems,\
+    \ likely serving as a repeating texture for a harvest-themed environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Attached Pumpkin Stem texture for high quality\
+      \ game development, designed for an overhead view. The texture must be seamless\
+      \ and tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 959
+storageId: b7aab8ec-bd49-4182-aabf-40d80a466c04
+worldId: '@shared:m'

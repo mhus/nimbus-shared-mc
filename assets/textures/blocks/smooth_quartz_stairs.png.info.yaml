@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817667
+  date: 2026-01-31T00:01:07.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:01:07.690+00:00
+createdBy: AI-Generator
+enabled: true
+name: smooth_quartz_stairs.png
+path: textures/blocks/smooth_quartz_stairs.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a series of smooth, light grey-white steps, likely\
+    \ made of quartz, forming a clean, modern-looking staircase element for in-game\
+    \ construction."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Smooth Quartz Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 808
+storageId: deffdd13-9107-4bbc-a8c7-87374e61e71c
+worldId: '@shared:m'

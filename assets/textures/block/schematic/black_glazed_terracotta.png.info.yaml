@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762130
+  date: 2026-01-30T08:35:30.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:30.119+00:00
+createdBy: editor
+enabled: true
+name: black_glazed_terracotta.png
+path: textures/block/schematic/black_glazed_terracotta.png
+publicData:
+  category: textures
+  description: "This game asset depicts a dark, almost black glazed terracotta tile\
+    \ featuring a prominent deep red L-shaped geometric pattern, likely serving as\
+    \ a decorative floor or wall block."
+  extension: .png
+  mimeType: image/png
+size: 277
+storageId: 03b328e3-d1a1-4536-bf11-4c05aacaa209
+worldId: '@shared:m'

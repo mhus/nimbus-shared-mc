@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817197
+  date: 2026-01-30T23:53:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:53:17.229+00:00
+createdBy: AI-Generator
+enabled: true
+name: sandstone_stairs.png
+path: textures/blocks/sandstone_stairs.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a repeating pattern of warm, sandy-beige\
+    \ and light brown tones, featuring a ridged, blocky texture that strongly suggests\
+    \ a sandstone material, likely intended for use as stairs or a similar architectural\
+    \ element."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Sandstone Stairs block (TOP side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 823
+storageId: 20411a14-dd34-406a-b2db-1fc6be366764
+worldId: '@shared:m'

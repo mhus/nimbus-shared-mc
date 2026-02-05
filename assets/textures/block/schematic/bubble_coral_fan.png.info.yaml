@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762131
+  date: 2026-01-30T08:35:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:31.256+00:00
+createdBy: editor
+enabled: true
+name: bubble_coral_fan.png
+path: textures/block/schematic/bubble_coral_fan.png
+publicData:
+  category: textures
+  description: "This asset depicts a blurred, vibrant purple cluster of rounded, bubble-like\
+    \ forms, resembling an underwater coral fan, set against a dark green background,\
+    \ likely serving as environmental decor in a game."
+  extension: .png
+  mimeType: image/png
+size: 263
+storageId: 3e70aac4-b778-45a9-b0ef-d9779d96f4eb
+worldId: '@shared:m'

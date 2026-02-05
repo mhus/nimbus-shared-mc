@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.329+00:00
+createdBy: editor
+enabled: true
+name: dark_oak_log_top.png
+path: textures/block/schematic/dark_oak_log_top.png
+publicData:
+  category: textures
+  description: "A blurry, square game asset displays the dark, earthy brown, roughly\
+    \ textured top surface of what appears to be a dark oak log."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 454f7d69-049d-4dbd-8477-d4fe7e80b5f9
+worldId: '@shared:m'

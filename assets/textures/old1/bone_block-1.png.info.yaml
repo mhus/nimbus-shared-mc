@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802856
+  date: 2026-01-30T19:54:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:54:16.503+00:00
+createdBy: editor
+enabled: true
+name: bone_block-1.png
+path: textures/old1/bone_block-1.png
+publicData:
+  author: DALL-E
+  description: "This pixelated square block asset features a light, off-white and\
+    \ beige color palette with darker brown shading, suggesting a texture of compacted\
+    \ bone fragments, representing a bone block for in-game construction or crafting."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Bone Block texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 749
+storageId: 48448ec9-21ad-43ef-aa5d-1c857f881f26
+worldId: '@shared:m'

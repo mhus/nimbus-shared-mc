@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.674+00:00
+createdBy: editor
+enabled: true
+name: daylight_detector_side.png
+path: textures/block/schematic/daylight_detector_side.png
+publicData:
+  category: textures
+  description: "This blurry, pixelated image depicts the side texture of a block-like\
+    \ game asset, likely a daylight detector, rendered in muted brown and reddish-brown\
+    \ tones with indistinct horizontal lines."
+  extension: .png
+  mimeType: image/png
+size: 303
+storageId: 7fbff529-4256-4174-84f5-b0a60d818b1a
+worldId: '@shared:m'

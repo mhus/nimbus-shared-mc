@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762194
+  date: 2026-01-30T08:36:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:34.597+00:00
+createdBy: editor
+enabled: true
+name: torch.png
+path: textures/block/schematic/torch.png
+publicData:
+  category: textures
+  description: "This pixel art asset depicts a simple torch with a brown handle and\
+    \ a dark grey top, illuminated by a small, vibrant orange flame, serving as a\
+    \ source of light within a game."
+  extension: .png
+  mimeType: image/png
+size: 238
+storageId: b120bab4-de42-453e-b92c-4f9c18de255c
+worldId: '@shared:m'

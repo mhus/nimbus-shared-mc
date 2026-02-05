@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762193
+  date: 2026-01-30T08:36:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:33.622+00:00
+createdBy: editor
+enabled: true
+name: stripped_birch_log.png
+path: textures/block/schematic/stripped_birch_log.png
+publicData:
+  category: textures
+  description: "This asset displays a uniform, light brown and tan surface with subtle\
+    \ vertical striations, representing the smooth, bark-removed wood of a stripped\
+    \ birch log for in-game crafting or construction."
+  extension: .png
+  mimeType: image/png
+size: 289
+storageId: 10d1b508-b177-4383-bb10-7681b44f36fa
+worldId: '@shared:m'

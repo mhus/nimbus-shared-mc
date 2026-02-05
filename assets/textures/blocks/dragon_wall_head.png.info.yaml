@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769810709
+  date: 2026-01-30T22:05:09.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:05:09.277+00:00
+createdBy: AI-Generator
+enabled: true
+name: dragon_wall_head.png
+path: textures/blocks/dragon_wall_head.png
+publicData:
+  author: DALL-E
+  description: "A heavily pixelated and blurred game asset displays a repeating pattern\
+    \ of warm brown and light beige gradients, abstractly representing the textured,\
+    \ weathered surface of a stone dragon wall head."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Dragon Wall Head block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 910
+storageId: edb34de6-83e7-4bb7-9cae-fc94dcf82023
+worldId: '@shared:m'

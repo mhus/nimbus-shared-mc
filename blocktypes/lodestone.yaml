@@ -1,0 +1,32 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821546
+  date: 2026-01-31T01:05:46.000+00:00
+_schema: 1.0.0
+blockId: lodestone
+createdAt: 2026-01-31T01:05:46.545+00:00
+enabled: true
+publicData:
+  _id: lodestone
+  description: Minecraft Lodestone
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/block/lodestone_base.png
+            transparent: false
+          "1":
+            backFaceCulling: true
+            path: mc:textures/block/lodestone_top.png
+            transparent: false
+  title: Lodestone
+  type: UTILITY
+updatedAt: 2026-01-31T01:05:46.545+00:00
+worldId: '@shared:m'

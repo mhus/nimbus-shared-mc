@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811021
+  date: 2026-01-30T22:10:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:10:21.653+00:00
+createdBy: AI-Generator
+enabled: true
+name: end_stone_brick_wall.png
+path: textures/blocks/end_stone_brick_wall.png
+publicData:
+  author: DALL-E
+  description: "This game asset presents a soft, light brown and beige grid pattern\
+    \ with subtle horizontal highlights, creating a blurry or stylized texture reminiscent\
+    \ of an end stone brick wall."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a End Stone Brick Wall block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 759
+storageId: ca73b872-f5e6-411f-ae42-c538ff63596e
+worldId: '@shared:m'

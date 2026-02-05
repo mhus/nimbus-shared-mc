@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769802935
+  date: 2026-01-30T19:55:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T19:55:35.976+00:00
+createdBy: editor
+enabled: true
+name: cherry_slab-2.png
+path: textures/old1/cherry_slab-2.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated game asset features a repetitive pattern of\
+    \ dark reddish-pink, semicircular shapes arranged in columns against a lighter\
+    \ tan background, likely representing a cherry wood slab or decorative block."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "A 2D tilemap game image of a Cherry Slab texture for high quality game\
+      \ development, designed for an overhead view. The texture must be seamless and\
+      \ tileable, ensuring it can be used as a repeating background in a top-down\
+      \ perspective."
+  source: AI Generated
+  width: 16
+size: 929
+storageId: 84f68c29-e9c3-4196-b20f-6f45e10c0f20
+worldId: '@shared:m'

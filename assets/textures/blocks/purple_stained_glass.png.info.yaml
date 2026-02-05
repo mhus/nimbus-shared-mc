@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816001
+  date: 2026-01-30T23:33:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:33:21.240+00:00
+createdBy: AI-Generator
+enabled: true
+name: purple_stained_glass.png
+path: textures/blocks/purple_stained_glass.png
+publicData:
+  author: DALL-E
+  description: "This asset features a repeating, grid-like pattern of shaded purple\
+    \ squares, creating the appearance of textured or stained glass, suitable for\
+    \ decorative windows or background elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Purple Stained Glass block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 967
+storageId: 895ce703-9dd6-4f7f-90a2-111a2a23a0ed
+worldId: '@shared:m'

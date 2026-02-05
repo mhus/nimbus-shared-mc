@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762182
+  date: 2026-01-30T08:36:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:22.120+00:00
+createdBy: editor
+enabled: true
+name: ice.png
+path: textures/block/schematic/ice.png
+publicData:
+  category: textures
+  description: "This game asset presents a blurry, light blue texture with subtle,\
+    \ lighter diagonal streaks, effectively representing a translucent icy surface\
+    \ or a frosty visual effect."
+  extension: .png
+  mimeType: image/png
+size: 249
+storageId: a8066d12-bbd7-4248-b0e3-e3f966573e51
+worldId: '@shared:m'

@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762133
+  date: 2026-01-30T08:35:33.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:33.901+00:00
+createdBy: editor
+enabled: true
+name: cut_sandstone1.png
+path: textures/block/schematic/cut_sandstone1.png
+publicData:
+  category: textures
+  description: "This game asset presents a repeating texture of neatly cut sandstone\
+    \ blocks in warm sandy brown and orange tones, with some blocks featuring subtle\
+    \ internal square patterns, suitable for constructing walls or architectural elements\
+    \ in a game."
+  extension: .png
+  mimeType: image/png
+size: 275
+storageId: 6eecb8d3-20ac-49a3-b4f4-42be2c2503a7
+worldId: '@shared:m'

@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821763
+  date: 2026-01-31T01:09:23.000+00:00
+_schema: 1.0.0
+blockId: stripped_dark_oak_log
+createdAt: 2026-01-31T01:09:23.043+00:00
+enabled: true
+publicData:
+  _id: stripped_dark_oak_log
+  description: Minecraft Stripped Dark Oak Log
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/stripped_dark_oak_log.png
+            transparent: false
+  title: Stripped Dark Oak Log
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:09:23.043+00:00
+worldId: '@shared:m'

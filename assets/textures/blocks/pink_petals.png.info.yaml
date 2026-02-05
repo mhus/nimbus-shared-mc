@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814803
+  date: 2026-01-30T23:13:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:13:23.033+00:00
+createdBy: AI-Generator
+enabled: true
+name: pink_petals.png
+path: textures/blocks/pink_petals.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a soft, blurred pattern of light pink and white\
+    \ glowing rectangles arranged in a grid, likely representing out-of-focus pink\
+    \ petals or a gentle, dreamy background effect."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pink Petals block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 615
+storageId: 125d916e-1123-4b33-90f3-994e5fa5fbc8
+worldId: '@shared:m'

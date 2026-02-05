@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814520
+  date: 2026-01-30T23:08:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:08:40.122+00:00
+createdBy: AI-Generator
+enabled: true
+name: pale_oak_wall_sign.png
+path: textures/blocks/pale_oak_wall_sign.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a seamless, horizontally striped texture\
+    \ featuring alternating bands of pale beige and light brown, each with a subtle\
+    \ highlight, suggesting a wooden plank surface ideal for a wall or sign."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Pale Oak Wall Sign block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 622
+storageId: fa41b659-e70c-406a-b318-808f9ff84d88
+worldId: '@shared:m'

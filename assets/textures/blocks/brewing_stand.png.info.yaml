@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806445
+  date: 2026-01-30T20:54:05.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:54:05.119+00:00
+createdBy: AI-Generator
+enabled: true
+name: brewing_stand.png
+path: textures/blocks/brewing_stand.png
+publicData:
+  author: DALL-E
+  description: "This extremely pixelated and blurred game asset, identified as a brewing\
+    \ stand, features a blocky form with indistinct reddish-brown and grey textures,\
+    \ accented by scattered lighter squares, hinting at a crafting station within\
+    \ a retro-styled game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Brewing Stand block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 970
+storageId: 9d07f4bd-4870-4029-9694-df50c5381ef1
+worldId: '@shared:m'

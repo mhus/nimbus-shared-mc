@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762191
+  date: 2026-01-30T08:36:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:31.250+00:00
+createdBy: editor
+enabled: true
+name: slime_block3.png
+path: textures/block/schematic/slime_block3.png
+publicData:
+  category: textures
+  description: "A pixelated square game asset features a dark, mossy green background\
+    \ with a prominent, lighter yellowish-green spiral design in its center, suggesting\
+    \ a textured slime block or interactive tile."
+  extension: .png
+  mimeType: image/png
+size: 292
+storageId: 6879d647-0931-42a1-aaaa-6a791daec44f
+worldId: '@shared:m'

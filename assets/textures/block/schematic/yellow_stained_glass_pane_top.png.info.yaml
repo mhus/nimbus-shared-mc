@@ -1,0 +1,18 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762195
+  date: 2026-01-30T08:36:35.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:35.650+00:00
+createdBy: editor
+enabled: true
+name: yellow_stained_glass_pane_top.png
+path: textures/block/schematic/yellow_stained_glass_pane_top.png
+publicData:
+  category: textures
+  extension: .png
+  mimeType: image/png
+size: 206
+storageId: f9173402-a36f-4600-95e5-aa95e5879016
+worldId: '@shared:m'

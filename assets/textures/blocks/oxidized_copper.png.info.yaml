@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769813867
+  date: 2026-01-30T22:57:47.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:57:47.715+00:00
+createdBy: AI-Generator
+enabled: true
+name: oxidized_copper.png
+path: textures/blocks/oxidized_copper.png
+publicData:
+  author: DALL-E
+  description: "This asset presents a seamless, reddish-brown texture with a subtle,\
+    \ repeating grid of darker, slightly recessed areas, representing an oxidized\
+    \ copper material or panel."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oxidized Copper block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 724
+storageId: 4ae2f47e-794c-4a2e-98cf-bc008e6b8218
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769804737
+  date: 2026-01-30T20:25:37.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:25:37.957+00:00
+createdBy: AI-Generator
+enabled: true
+name: azalea_leaves.png
+path: textures/blocks/azalea_leaves.png
+publicData:
+  author: DALL-E
+  description: "This blurry, pixelated texture features varying shades of green with\
+    \ scattered soft pinkish-red accents, likely serving as an asset for azalea leaves\
+    \ or foliage in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Azalea Leaves block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 958
+storageId: adc2d37b-57ad-4deb-ab05-435da70c07d8
+worldId: '@shared:m'

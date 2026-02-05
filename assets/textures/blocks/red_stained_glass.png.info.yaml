@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816705
+  date: 2026-01-30T23:45:05.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:45:05.105+00:00
+createdBy: AI-Generator
+enabled: true
+name: red_stained_glass.png
+path: textures/blocks/red_stained_glass.png
+publicData:
+  author: DALL-E
+  description: "A blurry, vibrant red texture features a grid of lighter, glowing\
+    \ square-like sections, resembling an illuminated pane of red stained glass."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Red Stained Glass block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 823
+storageId: 939147d1-8bdf-465a-93d8-b81833fd61ba
+worldId: '@shared:m'

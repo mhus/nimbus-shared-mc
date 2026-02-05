@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.494+00:00
+createdBy: editor
+enabled: true
+name: furnace_top.png
+path: textures/block/schematic/furnace_top.png
+publicData:
+  category: textures
+  description: "This blurry, pixelated, brownish-grey square sprite depicts the top\
+    \ of a furnace, showing a faint internal grid pattern and indistinct darker rectangular\
+    \ sections, possibly vents or openings, with a small light-colored icon in the\
+    \ upper right corner."
+  extension: .png
+  mimeType: image/png
+size: 264
+storageId: 64af3821-ed53-48ea-9545-690fd9e6e492
+worldId: '@shared:m'

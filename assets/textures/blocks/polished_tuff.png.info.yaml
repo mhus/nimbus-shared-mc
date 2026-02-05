@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769815524
+  date: 2026-01-30T23:25:24.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:25:24.549+00:00
+createdBy: AI-Generator
+enabled: true
+name: polished_tuff.png
+path: textures/blocks/polished_tuff.png
+publicData:
+  author: DALL-E
+  description: "This asset depicts a smooth, reddish-brown block with a subtle, repeating\
+    \ pattern of darker squares, representing a polished tuff building material."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Polished Tuff block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 787
+storageId: 7e2acbdd-a746-488f-8f0c-7e87a8632946
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769814082
+  date: 2026-01-30T23:01:22.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:01:22.571+00:00
+createdBy: AI-Generator
+enabled: true
+name: oxidized_cut_copper_stairs.png
+path: textures/blocks/oxidized_cut_copper_stairs.png
+publicData:
+  author: DALL-E
+  description: "This game asset, identified as oxidized cut copper stairs, presents\
+    \ a blurry, vertically banded gradient of light orange-brown to darker brown hues,\
+    \ subtly hinting at the texture and color variations of copper that has"
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Oxidized Cut Copper Stairs block (ALL side).\
+      \ Minecraft-style, 16x16 pixels, seamless tileable pattern, simple clean design,\
+      \ no borders, suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 924
+storageId: caa95f95-4120-46fe-8740-f85c014ab467
+worldId: '@shared:m'

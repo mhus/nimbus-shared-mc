@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769816056
+  date: 2026-01-30T23:34:16.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:34:16.434+00:00
+createdBy: AI-Generator
+enabled: true
+name: purple_wall_banner.png
+path: textures/blocks/purple_wall_banner.png
+publicData:
+  author: DALL-E
+  description: "This asset is a seamless, light purple textured background featuring\
+    \ a repeating pattern of blurred, subtle dark purple star or floral shapes, ideal\
+    \ for a decorative wall covering or UI element in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Purple Wall Banner block (FRONT side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 677
+storageId: ace6fc81-a593-4781-b0b2-85273d9780cb
+worldId: '@shared:m'

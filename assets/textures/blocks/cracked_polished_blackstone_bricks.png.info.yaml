@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808571
+  date: 2026-01-30T21:29:31.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:29:31.610+00:00
+createdBy: AI-Generator
+enabled: true
+name: cracked_polished_blackstone_bricks.png
+path: textures/blocks/cracked_polished_blackstone_bricks.png
+publicData:
+  author: DALL-E
+  description: "The image displays a uniform, solid dark gray rectangle, completely\
+    \ devoid of texture or specific features, which could represent a plain background\
+    \ element or a placeholder asset."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Cracked Polished Blackstone Bricks block\
+      \ (ALL side). Minecraft-style, 16x16 pixels, seamless tileable pattern, simple\
+      \ clean design, no borders, suitable for repeating background. Top-down view,\
+      \ game asset."
+  source: AI Generated
+  width: 16
+size: 355
+storageId: b15d175c-c507-4195-8e42-35e468d98c27
+worldId: '@shared:m'

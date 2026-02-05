@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762132
+  date: 2026-01-30T08:35:32.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:32.845+00:00
+createdBy: editor
+enabled: true
+name: cobblestone1.png
+path: textures/block/schematic/cobblestone1.png
+publicData:
+  category: textures
+  description: "This tileable texture features a repeating pattern of irregular, rounded\
+    \ polygonal shapes in various shades of muted brown and grey, representing a rustic\
+    \ cobblestone path or wall."
+  extension: .png
+  mimeType: image/png
+size: 252
+storageId: 8e3642d7-1b08-4ca2-bc40-db20e0c50451
+worldId: '@shared:m'

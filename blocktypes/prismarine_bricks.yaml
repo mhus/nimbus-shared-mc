@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821676
+  date: 2026-01-31T01:07:56.000+00:00
+_schema: 1.0.0
+blockId: prismarine_bricks
+createdAt: 2026-01-31T01:07:56.697+00:00
+enabled: true
+publicData:
+  _id: prismarine_bricks
+  description: Minecraft Prismarine Bricks
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/block/prismarine_bricks.png
+            transparent: false
+  title: Prismarine Bricks
+  type: STRUCTURE
+updatedAt: 2026-01-31T01:07:56.698+00:00
+worldId: '@shared:m'

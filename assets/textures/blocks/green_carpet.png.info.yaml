@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811882
+  date: 2026-01-30T22:24:42.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:24:42.406+00:00
+createdBy: AI-Generator
+enabled: true
+name: green_carpet.png
+path: textures/blocks/green_carpet.png
+publicData:
+  author: DALL-E
+  description: "This asset is a blurry, muted olive-green rectangular texture, likely\
+    \ intended as a tileable carpet or floor surface for a game environment."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Green Carpet block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 553
+storageId: 6f060103-299a-40e6-a4e4-1055680161c4
+worldId: '@shared:m'

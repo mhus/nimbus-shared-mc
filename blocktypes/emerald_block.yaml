@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821445
+  date: 2026-01-31T01:04:05.000+00:00
+_schema: 1.0.0
+blockId: emerald_block
+createdAt: 2026-01-31T01:04:05.016+00:00
+enabled: true
+publicData:
+  _id: emerald_block
+  description: Minecraft Emerald Block
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/emerald_block.png
+            transparent: false
+  title: Emerald Block
+  type: GROUND
+updatedAt: 2026-01-31T01:04:05.016+00:00
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817743
+  date: 2026-01-31T00:02:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:02:23.807+00:00
+createdBy: AI-Generator
+enabled: true
+name: smooth_sandstone.png
+path: textures/blocks/smooth_sandstone.png
+publicData:
+  author: DALL-E
+  description: "This tileable game asset portrays a smooth, light beige horizontal\
+    \ band centered within a rougher reddish-brown sandstone block texture, ideal\
+    \ for architectural construction or decorative game elements."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Smooth Sandstone block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 849
+storageId: d9f5ace0-41a7-49c9-8121-1ae47e26122f
+worldId: '@shared:m'

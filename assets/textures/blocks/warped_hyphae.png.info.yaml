@@ -1,0 +1,30 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819601
+  date: 2026-01-31T00:33:21.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:33:21.420+00:00
+createdBy: AI-Generator
+enabled: true
+name: warped_hyphae.png
+path: textures/blocks/warped_hyphae.png
+publicData:
+  author: DALL-E
+  description: "This abstract, soft-focus background texture features a dominant palette\
+    \ of light pink and peach hues, subtly interwoven with faint lavender and cream\
+    \ patches, creating a gentle, organic, and slightly warped visual effect, likely\
+    \ for an atmospheric or biological setting."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Warped Hyphae block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 833
+storageId: c135e884-d771-405d-9d07-a59496a91ece
+worldId: '@shared:m'

@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762188
+  date: 2026-01-30T08:36:28.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:28.227+00:00
+createdBy: editor
+enabled: true
+name: purple_concrete.png
+path: textures/block/schematic/purple_concrete.png
+publicData:
+  category: textures
+  description: "This asset depicts a solid, uniformly deep purple concrete texture\
+    \ with a subtle, rough surface, ideal for building blocks or environmental surfaces\
+    \ in a game."
+  extension: .png
+  mimeType: image/png
+size: 246
+storageId: 4340c8d7-309c-4ef0-9a10-610ca80efe2e
+worldId: '@shared:m'

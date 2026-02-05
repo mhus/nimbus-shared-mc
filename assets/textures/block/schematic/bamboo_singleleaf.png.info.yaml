@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.363+00:00
+createdBy: editor
+enabled: true
+name: bamboo_singleleaf.png
+path: textures/block/schematic/bamboo_singleleaf.png
+publicData:
+  category: textures
+  description: "This asset depicts a small, stylized, bright green bamboo leaf with\
+    \ subtle highlights, likely intended for decorative foliage or environmental elements\
+    \ in a game."
+  extension: .png
+  mimeType: image/png
+size: 201
+storageId: 0f6a6221-17b2-4fee-83e7-4eae52f663a5
+worldId: '@shared:m'

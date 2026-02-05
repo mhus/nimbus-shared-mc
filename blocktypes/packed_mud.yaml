@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821611
+  date: 2026-01-31T01:06:51.000+00:00
+_schema: 1.0.0
+blockId: packed_mud
+createdAt: 2026-01-31T01:06:51.868+00:00
+enabled: true
+publicData:
+  _id: packed_mud
+  description: Minecraft Packed Mud
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/packed_mud.png
+            transparent: false
+  title: Packed Mud
+  type: GROUND
+updatedAt: 2026-01-31T01:06:51.868+00:00
+worldId: '@shared:m'

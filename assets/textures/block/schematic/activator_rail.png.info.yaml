@@ -1,0 +1,22 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762032
+  date: 2026-01-30T08:33:52.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:33:52.158+00:00
+createdBy: editor
+enabled: true
+name: activator_rail.png
+path: textures/block/schematic/activator_rail.png
+publicData:
+  category: textures
+  description: "This pixelated game asset depicts a section of dark grey railway track\
+    \ with brown wooden ties, featuring a central dark red activator mechanism with\
+    \ small red details, designed to trigger an action when a minecart passes over\
+    \ it."
+  extension: .png
+  mimeType: image/png
+size: 362
+storageId: 1d199039-e83b-46ec-916b-ccd797d792a3
+worldId: '@shared:m'

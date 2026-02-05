@@ -1,0 +1,20 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762136
+  date: 2026-01-30T08:35:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:36.030+00:00
+createdBy: editor
+enabled: true
+name: fence_birch.png
+path: textures/block/schematic/fence_birch.png
+publicData:
+  category: textures
+  description: "This pixelated, light brown asset features a central darker vertical\
+    \ line, resembling a wooden fence post or a segment of a birch fence."
+  extension: .png
+  mimeType: image/png
+size: 323
+storageId: ca325d98-7800-4939-bda0-fe50f616eee3
+worldId: '@shared:m'

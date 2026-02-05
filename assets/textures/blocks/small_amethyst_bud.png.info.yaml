@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769817520
+  date: 2026-01-30T23:58:40.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T23:58:40.966+00:00
+createdBy: AI-Generator
+enabled: true
+name: small_amethyst_bud.png
+path: textures/blocks/small_amethyst_bud.png
+publicData:
+  author: DALL-E
+  description: "This small, pixelated amethyst bud showcases light to medium purple\
+    \ hues with subtle white highlights, representing an early-stage crystalline resource."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Small Amethyst Bud block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 888
+storageId: a536a689-c72e-47a8-8baf-d46d96d8d750
+worldId: '@shared:m'

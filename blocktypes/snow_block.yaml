@@ -1,0 +1,28 @@
+_class: de.mhus.nimbus.world.shared.world.WBlockType
+_id:
+  timestamp: 1769821737
+  date: 2026-01-31T01:08:57.000+00:00
+_schema: 1.0.0
+blockId: snow_block
+createdAt: 2026-01-31T01:08:57.381+00:00
+enabled: true
+publicData:
+  _id: snow_block
+  description: Minecraft Snow Block
+  initialStatus: 0
+  modifiers:
+    "0":
+      physics:
+        autoJump: 0.5
+        solid: true
+      visibility:
+        shape: 1
+        textures:
+          "0":
+            backFaceCulling: true
+            path: mc:textures/blocks/snow_block.png
+            transparent: false
+  title: Snow Block
+  type: GROUND
+updatedAt: 2026-01-31T01:08:57.381+00:00
+worldId: '@shared:m'

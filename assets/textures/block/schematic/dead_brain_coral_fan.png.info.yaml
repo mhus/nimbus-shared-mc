@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762134
+  date: 2026-01-30T08:35:34.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:35:34.770+00:00
+createdBy: editor
+enabled: true
+name: dead_brain_coral_fan.png
+path: textures/block/schematic/dead_brain_coral_fan.png
+publicData:
+  category: textures
+  description: "This blurry pixel art asset displays a cluster of dull pink and grey\
+    \ dead brain coral, characterized by its lumpy, convoluted, and somewhat fan-like\
+    \ shapes, likely functioning as an underwater environmental detail."
+  extension: .png
+  mimeType: image/png
+size: 252
+storageId: 6cb75023-a3e8-4793-995b-1fd865469b7d
+worldId: '@shared:m'

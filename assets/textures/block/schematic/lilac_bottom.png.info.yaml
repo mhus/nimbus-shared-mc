@@ -1,0 +1,21 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769762183
+  date: 2026-01-30T08:36:23.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T08:36:23.869+00:00
+createdBy: editor
+enabled: true
+name: lilac_bottom.png
+path: textures/block/schematic/lilac_bottom.png
+publicData:
+  category: textures
+  description: "This game asset displays a small, vibrant green plant featuring multiple\
+    \ clusters of delicate lilac-purple flowers, representing a decorative floral\
+    \ element."
+  extension: .png
+  mimeType: image/png
+size: 317
+storageId: 89930271-2283-46b9-b4ea-7df8bdab78d5
+worldId: '@shared:m'

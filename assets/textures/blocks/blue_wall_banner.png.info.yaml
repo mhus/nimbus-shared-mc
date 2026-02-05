@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769806285
+  date: 2026-01-30T20:51:25.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:51:25.819+00:00
+createdBy: AI-Generator
+enabled: true
+name: blue_wall_banner.png
+path: textures/blocks/blue_wall_banner.png
+publicData:
+  author: DALL-E
+  description: "This extremely pixelated and blurry image shows a light blue rectangular\
+    \ shape with barely discernible darker blue horizontal and vertical smudges, likely\
+    \ intended as a plain blue wall banner."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Blue Wall Banner block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 883
+storageId: f06e0b80-3514-4b6f-bff8-52469e62ff42
+worldId: '@shared:m'

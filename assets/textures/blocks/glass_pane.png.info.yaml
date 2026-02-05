@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769811304
+  date: 2026-01-30T22:15:04.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T22:15:04.276+00:00
+createdBy: AI-Generator
+enabled: true
+name: glass_pane.png
+path: textures/blocks/glass_pane.png
+publicData:
+  author: DALL-E
+  description: "This blurry, light beige texture, featuring subtle, mottled variations,\
+    \ visually represents a transparent or frosted glass pane, suitable for windows\
+    \ or barriers in a game."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Glass Pane block (SIDE side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 752
+storageId: 4ee47f71-96d6-4faf-88bf-e6781b7958b5
+worldId: '@shared:m'

@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769808756
+  date: 2026-01-30T21:32:36.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T21:32:36.627+00:00
+createdBy: AI-Generator
+enabled: true
+name: crimson_fence.png
+path: textures/blocks/crimson_fence.png
+publicData:
+  author: DALL-E
+  description: "This asset displays a bright crimson red texture with a repeating\
+    \ grid pattern of soft, glowing white horizontal lines and small circular highlights,\
+    \ suggesting a stylized, possibly magical or electrified, fence or barrier."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Crimson Fence block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 853
+storageId: 15b1ff92-2767-45fe-bdef-4911ab7ee6f6
+worldId: '@shared:m'

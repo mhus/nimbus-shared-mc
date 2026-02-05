@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769819294
+  date: 2026-01-31T00:28:14.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-31T00:28:14.034+00:00
+createdBy: AI-Generator
+enabled: true
+name: tuff_stairs.png
+path: textures/blocks/tuff_stairs.png
+publicData:
+  author: DALL-E
+  description: "This repeating game texture features a pattern of reddish-brown and\
+    \ beige L-shaped blocks arranged diagonally with gradient shading, creating the\
+    \ visual impression of rugged, stone stairs or a stepped block surface."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Tuff Stairs block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 869
+storageId: 59627442-9c3a-4f0f-94df-b910a8a2dc43
+worldId: '@shared:m'

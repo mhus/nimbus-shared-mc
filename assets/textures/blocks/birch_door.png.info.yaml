@@ -1,0 +1,29 @@
+_class: de.mhus.nimbus.world.shared.world.SAsset
+_id:
+  timestamp: 1769805377
+  date: 2026-01-30T20:36:17.000+00:00
+_schema: 1.0.0
+compressed: false
+createdAt: 2026-01-30T20:36:17.109+00:00
+createdBy: AI-Generator
+enabled: true
+name: birch_door.png
+path: textures/blocks/birch_door.png
+publicData:
+  author: DALL-E
+  description: "This game asset displays a heavily blurred, warm light orange and\
+    \ peach texture with a subtle grid pattern of faint vertical lighter sections,\
+    \ likely serving as a placeholder or low-detail visual for a birch door."
+  height: 16
+  license: CC0
+  licenseFixed: true
+  mimeType: image/png
+  properties:
+    prompt: "Pixel art game texture for a Birch Door block (ALL side). Minecraft-style,\
+      \ 16x16 pixels, seamless tileable pattern, simple clean design, no borders,\
+      \ suitable for repeating background. Top-down view, game asset."
+  source: AI Generated
+  width: 16
+size: 597
+storageId: 0bea6bdb-8b00-4469-9075-a5c160abe376
+worldId: '@shared:m'
