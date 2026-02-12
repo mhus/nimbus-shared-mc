@@ -20,15 +20,15 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/stripped_oak_log_side.png
+            path: mc:textures/block/stripped_oak_log_side.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/stripped_oak_log_top.png
+            path: mc:textures/block/stripped_oak_log_top.png
             transparent: false
           "2":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/stripped_oak_log_top.png
+            path: mc:textures/block/stripped_oak_log_top.png
             transparent: false
   title: Stripped Oak Log
   type: DECORATION

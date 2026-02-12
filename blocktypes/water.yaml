@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/water_flow.png
+            path: mc:textures/block/water_flow.png
             transparent: false
   title: Water
   type: WATER

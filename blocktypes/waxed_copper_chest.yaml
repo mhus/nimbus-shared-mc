@@ -20,15 +20,15 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/entity/chest/copper_chest_side.png
+            path: mc:textures/entity/chest/copper_chest_side.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: GENERATE:textures/entity/chest/copper_chest_top.png
+            path: mc:textures/entity/chest/copper_chest_top.png
             transparent: false
           "2":
             backFaceCulling: true
-            path: GENERATE:textures/entity/chest/copper_chest_bottom.png
+            path: mc:textures/entity/chest/copper_chest_bottom.png
             transparent: false
   title: Waxed Copper Chest
   type: UTILITY

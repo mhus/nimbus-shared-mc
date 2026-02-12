@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: "GENERATE: textures/block/waxed_oxidized_copper_grate.png"
+            path: "mc: textures/block/waxed_oxidized_copper_grate.png"
             transparent: false
   title: Waxed Oxidized Copper Grate
   type: DECORATION

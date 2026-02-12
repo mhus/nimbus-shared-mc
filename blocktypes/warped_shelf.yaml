@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/warped_planks.png
+            path: mc:textures/block/warped_planks.png
             transparent: false
   title: Warped Shelf
   type: DECORATION

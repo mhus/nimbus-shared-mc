@@ -20,15 +20,15 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/warped_stem.png
+            path: mc:textures/block/warped_stem.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: GENERATE:textures/block/warped_stem_top.png
+            path: mc:textures/block/warped_stem_top.png
             transparent: false
           "2":
             backFaceCulling: true
-            path: GENERATE:textures/block/warped_stem_top.png
+            path: mc:textures/block/warped_stem_top.png
             transparent: false
   title: Warped Stem
   type: STRUCTURE

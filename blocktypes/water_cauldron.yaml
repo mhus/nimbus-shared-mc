@@ -20,15 +20,15 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/water_still.png
+            path: mc:textures/block/water_still.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: GENERATE:textures/block/cauldron_top.png
+            path: mc:textures/block/cauldron_top.png
             transparent: false
           "2":
             backFaceCulling: true
-            path: GENERATE:textures/block/cauldron_bottom.png
+            path: mc:textures/block/cauldron_bottom.png
             transparent: false
   title: Water Cauldron
   type: UTILITY

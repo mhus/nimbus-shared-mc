@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/exposed_cut_copper.png
+            path: mc:textures/block/exposed_cut_copper.png
             transparent: false
   title: Exposed Cut Copper Slab
   type: STRUCTURE

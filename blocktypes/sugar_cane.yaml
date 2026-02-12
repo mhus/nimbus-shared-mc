@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/sugar_cane.png
+            path: mc:textures/block/sugar_cane.png
             transparent: false
   title: Sugar Cane
   type: PLANT

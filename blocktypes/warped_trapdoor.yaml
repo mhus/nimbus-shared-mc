@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/warped_trapdoor.png
+            path: mc:textures/block/warped_trapdoor.png
             transparent: false
   title: Warped Trapdoor
   type: UTILITY

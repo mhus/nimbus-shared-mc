@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/chain.png
+            path: mc:textures/block/chain.png
             transparent: false
   title: Warped Wall Hanging Sign
   type: UTILITY

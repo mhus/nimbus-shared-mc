@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/sweet_berry_bush_stage3.png
+            path: mc:textures/block/sweet_berry_bush_stage3.png
             transparent: false
   title: Sweet Berry Bush
   type: PLANT

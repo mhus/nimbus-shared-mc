@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: "GENERATE: textures/block/waxed_oxidized_copper_chain.png"
+            path: "mc: textures/block/waxed_oxidized_copper_chain.png"
             transparent: false
   title: Waxed Oxidized Copper Chain
   type: DECORATION

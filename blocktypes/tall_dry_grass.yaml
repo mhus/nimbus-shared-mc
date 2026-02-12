@@ -20,15 +20,15 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/tall_dry_grass_bottom.png
+            path: mc:textures/block/tall_dry_grass_bottom.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/tall_dry_grass_top.png
+            path: mc:textures/block/tall_dry_grass_top.png
             transparent: false
           "2":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/tall_dry_grass_bottom.png
+            path: mc:textures/block/tall_dry_grass_bottom.png
             transparent: false
   title: Tall Dry Grass
   type: PLANT

@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/exposed_copper_lantern.png
+            path: mc:textures/block/exposed_copper_lantern.png
             transparent: false
   title: Exposed Copper Lantern
   type: DECORATION

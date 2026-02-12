@@ -20,11 +20,11 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/light_blue_stained_glass_pane.png
+            path: mc:textures/block/light_blue_stained_glass_pane.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: GENERATE:textures/block/light_blue_stained_glass_pane_top.png
+            path: mc:textures/block/light_blue_stained_glass_pane_top.png
             transparent: false
   title: Light Blue Stained Glass Pane
   type: STRUCTURE

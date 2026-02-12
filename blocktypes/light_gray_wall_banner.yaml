@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/entity/banner/light_gray.png
+            path: mc:textures/entity/banner/light_gray.png
             transparent: false
   title: Light Gray Wall Banner
   type: DECORATION

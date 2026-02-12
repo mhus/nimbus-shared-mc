@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: "GENERATE: textures/entity/chest/waxed_oxidized_copper_chest.png"
+            path: "mc: textures/entity/chest/waxed_oxidized_copper_chest.png"
             transparent: false
   title: Waxed Oxidized Copper Chest
   type: UTILITY

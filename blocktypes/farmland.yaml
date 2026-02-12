@@ -20,15 +20,15 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/farmland_side.png
+            path: mc:textures/block/farmland_side.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: GENERATE:textures/block/farmland_top.png
+            path: mc:textures/block/farmland_top.png
             transparent: false
           "2":
             backFaceCulling: true
-            path: GENERATE:textures/block/dirt.png
+            path: mc:textures/block/dirt.png
             transparent: false
   title: Farmland
   type: GROUND

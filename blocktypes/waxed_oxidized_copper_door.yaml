@@ -20,11 +20,11 @@ publicData:
         textures:
           "1":
             backFaceCulling: true
-            path: "GENERATE: textures/block/waxed_oxidized_copper_door_top.png"
+            path: "mc: textures/block/waxed_oxidized_copper_door_top.png"
             transparent: false
           "2":
             backFaceCulling: true
-            path: "GENERATE: textures/block/waxed_oxidized_copper_door_bottom.png"
+            path: "mc: textures/block/waxed_oxidized_copper_door_bottom.png"
             transparent: false
   title: Waxed Oxidized Copper Door
   type: DECORATION

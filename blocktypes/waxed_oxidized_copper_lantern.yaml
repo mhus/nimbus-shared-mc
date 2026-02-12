@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: "GENERATE: textures/block/waxed_oxidized_copper_lantern.png"
+            path: "mc: textures/block/waxed_oxidized_copper_lantern.png"
             transparent: false
   title: Waxed Oxidized Copper Lantern
   type: UTILITY

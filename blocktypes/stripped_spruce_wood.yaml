@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/stripped_spruce_log_side.png
+            path: mc:textures/block/stripped_spruce_log_side.png
             transparent: false
   title: Stripped Spruce Wood
   type: DECORATION

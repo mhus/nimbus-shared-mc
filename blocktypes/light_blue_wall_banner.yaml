@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/entity/banner/light_blue.png
+            path: mc:textures/entity/banner/light_blue.png
             transparent: false
   title: Light Blue Wall Banner
   type: DECORATION

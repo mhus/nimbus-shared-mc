@@ -20,15 +20,15 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/tall_seagrass_bottom.png
+            path: mc:textures/block/tall_seagrass_bottom.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/tall_seagrass_top.png
+            path: mc:textures/block/tall_seagrass_top.png
             transparent: false
           "2":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/tall_seagrass_bottom.png
+            path: mc:textures/block/tall_seagrass_bottom.png
             transparent: false
   title: Tall Seagrass
   type: PLANT

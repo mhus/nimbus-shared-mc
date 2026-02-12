@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/suspicious_sand.png
+            path: mc:textures/block/suspicious_sand.png
             transparent: false
   title: Suspicious Sand
   type: GROUND

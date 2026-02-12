@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/fire_coral_block.png
+            path: mc:textures/block/fire_coral_block.png
             transparent: false
   title: Fire Coral Block
   type: BLOCK

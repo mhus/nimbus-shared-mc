@@ -20,15 +20,15 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/light_gray_carpet_side.png
+            path: mc:textures/block/light_gray_carpet_side.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: GENERATE:textures/block/light_gray_wool.png
+            path: mc:textures/block/light_gray_wool.png
             transparent: false
           "2":
             backFaceCulling: true
-            path: GENERATE:textures/block/light_gray_wool.png
+            path: mc:textures/block/light_gray_wool.png
             transparent: false
   title: Light Gray Carpet
   type: DECORATION

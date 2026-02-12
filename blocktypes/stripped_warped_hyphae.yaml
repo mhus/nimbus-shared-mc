@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/stripped_warped_stem_side.png
+            path: mc:textures/block/stripped_warped_stem_side.png
             transparent: false
   title: Stripped Warped Hyphae
   type: DECORATION

@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/fire_coral_fan.png
+            path: mc:textures/block/fire_coral_fan.png
             transparent: false
   title: Fire Coral Fan
   type: BLOCK

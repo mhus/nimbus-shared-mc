@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/warped_roots.png
+            path: mc:textures/block/warped_roots.png
             transparent: false
   title: Warped Roots
   type: PLANT

@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/light_blue_glazed_terracotta.png
+            path: mc:textures/block/light_blue_glazed_terracotta.png
             transparent: false
   title: Light Blue Glazed Terracotta
   type: DECORATION

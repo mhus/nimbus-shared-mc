@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/light_gray_bed_foot_end.png
+            path: mc:textures/block/light_gray_bed_foot_end.png
             transparent: false
   title: Light Gray Bed
   type: UTILITY

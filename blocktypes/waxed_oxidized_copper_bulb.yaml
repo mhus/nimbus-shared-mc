@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: "GENERATE: textures/block/waxed_oxidized_copper_bulb.png"
+            path: "mc: textures/block/waxed_oxidized_copper_bulb.png"
             transparent: false
   title: Waxed Oxidized Copper Bulb
   type: UTILITY

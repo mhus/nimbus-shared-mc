@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/structure_void.png
+            path: mc:textures/block/structure_void.png
             transparent: false
   title: Structure Void
   type: STRUCTURE

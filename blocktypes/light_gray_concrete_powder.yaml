@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/light_gray_concrete_powder.png
+            path: mc:textures/block/light_gray_concrete_powder.png
             transparent: false
   title: Light Gray Concrete Powder
   type: GROUND

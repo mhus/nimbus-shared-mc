@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/light_blue_wool.png
+            path: mc:textures/block/light_blue_wool.png
             transparent: false
   title: Light Blue Wool
   type: STRUCTURE

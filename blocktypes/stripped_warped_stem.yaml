@@ -20,15 +20,15 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/stripped_warped_stem_side.png
+            path: mc:textures/block/stripped_warped_stem_side.png
             transparent: false
           "1":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/stripped_warped_stem_top.png
+            path: mc:textures/block/stripped_warped_stem_top.png
             transparent: false
           "2":
             backFaceCulling: true
-            path: GENERATE:mc:textures/block/stripped_warped_stem_top.png
+            path: mc:textures/block/stripped_warped_stem_top.png
             transparent: false
   title: Stripped Warped Stem
   type: DECORATION

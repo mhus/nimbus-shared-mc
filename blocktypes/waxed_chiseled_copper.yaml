@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/chiseled_copper.png
+            path: mc:textures/block/chiseled_copper.png
             transparent: false
   title: Waxed Chiseled Copper
   type: STRUCTURE

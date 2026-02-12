@@ -20,7 +20,7 @@ publicData:
         textures:
           "0":
             backFaceCulling: true
-            path: GENERATE:textures/block/light_blue_stained_glass.png
+            path: mc:textures/block/light_blue_stained_glass.png
             transparent: false
   title: Light Blue Stained Glass
   type: STRUCTURE
